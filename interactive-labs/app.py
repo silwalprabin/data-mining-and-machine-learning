@@ -28,7 +28,7 @@ def home():
     )
     st.markdown(
         "**How to use a lab:** guess first, change one thing at a time, and write down what you saw. "
-        "Each lab has a *Things to try* box."
+        "**New here?** Open a lab and click case 1 in *Things to try*. It fills in every control and explains one idea in plain words."
     )
     columns = st.columns(2)
     for i, (page, lab) in enumerate(zip(pages, LABS)):

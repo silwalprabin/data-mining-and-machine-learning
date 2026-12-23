@@ -38,7 +38,14 @@ streamlit run interactive-labs/clustering/app.py
 2. **Change one thing.** Two changes at once cannot be told apart.
 3. **Explain.** If the result surprised you, find out why before moving on.
 
-Every lab has a *Things to try* box with guided experiments. For class, each lab has its own [PowerPoint slides](../slides/README.md) with the steps.
+Every lab opens with a **Things to try** box. Click a case and the lab fills in every control, runs the model and explains one idea in plain words:
+
+- **Input, processing, output:** what goes in, what the algorithm does with it and what comes out.
+- **Look at:** what to notice on the page, and why it happens.
+- **Best practice:** what to do in a real project.
+- **Now you change one thing:** one more step to try alone. Click the case again to put everything back.
+
+Case 1 in every lab is the place to start. For class, each lab has its own [PowerPoint slides](../slides/README.md) with the steps.
 
 ## Limits
 
@@ -58,4 +65,8 @@ This route has not been tested yet.
 
 ## For contributors
 
-Each lab is one `app.py` file. Shared charts and data are in `src/dmml/labs.py`. The tests in `tests/test_labs.py` open every lab, move every control and fail if a control changes nothing.
+Each lab is one `app.py` file. Shared charts and data are in `src/dmml/labs.py`.
+
+To add or change a case, edit the `CASES` list near the top of the lab. Each `labs.Case` has its texts and a `settings` dictionary. The names in `settings` are those in `DEFAULTS` just above it, and any control you leave out goes back to its default. If you add a control to a lab, give it a key (the lab's short name, an underscore and the control's name) and a line in `DEFAULTS`. The texts quote results, so run the case and check them after you change its settings.
+
+The tests in `tests/test_labs.py` open every lab, move every control and fail if a control changes nothing.

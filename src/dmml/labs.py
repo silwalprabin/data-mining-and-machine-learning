@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from dataclasses import dataclass, field
+
 import numpy as np
 import plotly.graph_objects as go
 import streamlit as st
@@ -25,9 +27,107 @@ def page(title: str, week: str, goal: str) -> None:
     st.markdown(f"**Goal:** {goal}")
 
 
-def things_to_try(items: list[str]) -> None:
-    with st.expander("Things to try", expanded=False):
-        st.markdown("\n".join(f"{i}. {t}" for i, t in enumerate(items, 1)))
+@dataclass(frozen=True)
+class Case:
+    """One guided experiment: what it teaches and the settings it fills in.
+
+    ``settings`` uses the short control names from the lab's ``DEFAULTS``. Leave
+    out a control and the case puts it back to its default, so a case always
+    gives the same page whatever the student changed before.
+    """
+
+    title: str
+    idea: str  # the concept, in plain words
+    data_in: str  # input: what the algorithm is given
+    process: str  # processing: what it does with it
+    output: str  # output: what comes out
+    look: str  # what to look at on the page, and why it happens
+    practice: str  # what to do in a real project
+    then: str  # one more change for the student to make alone
+    settings: dict = field(default_factory=dict)
+
+
+def _fill(lab: str, values: dict) -> None:
+    for name, value in values.items():
+        st.session_state[f"{lab}_{name}"] = value
+    st.session_state.pop(lab, None)  # labs with a "Train model" button train again straight away
+
+
+def _open_case(lab: str, defaults: dict, case: Case, number: int) -> None:
+    _fill(lab, defaults | case.settings)
+    st.session_state[f"{lab}_case"] = number
+    st.session_state[f"{lab}_clicks"] = st.session_state.get(f"{lab}_clicks", 0) + 1
+
+
+def things_to_try(lab: str, defaults: dict, cases: list[Case]) -> None:
+    """List the cases. A click fills in every control and explains the idea.
+
+    Call this before any control is drawn. Each control takes its value from
+    ``defaults`` through its key, which is ``lab``, an underscore and the short
+    name. The first name in ``defaults`` must belong to a control that is always
+    on the page.
+    """
+    for case in cases:
+        if unknown := set(case.settings) - set(defaults):
+            raise KeyError(f"{case.title}: no control called {sorted(unknown)}")
+    chosen = st.session_state.get(f"{lab}_case")
+    if f"{lab}_{next(iter(defaults))}" not in st.session_state:
+        # First visit, or back from another page, where Streamlit has cleared the controls
+        _fill(lab, defaults | (cases[chosen - 1].settings if chosen else {}))
+    for name, value in defaults.items():  # controls that were hidden until now
+        st.session_state.setdefault(f"{lab}_{name}", value)
+
+    with st.expander("Things to try", expanded=True, icon=":material/science:"):
+        st.markdown("**Click a case.** It fills in every control for you, runs the model and explains one idea.")
+        menu, lesson = st.columns([2, 5], gap="medium")
+        with menu:
+            for i, case in enumerate(cases, 1):
+                st.button(
+                    f"{i}\\. {case.title}",  # without the backslash, some versions read "1." as a list and hide it
+                    key=f"{lab}_case{i}",
+                    type="primary" if i == chosen else "secondary",
+                    width="stretch",
+                    on_click=_open_case,
+                    args=(lab, defaults, case, i),
+                )
+        with lesson:
+            if chosen:
+                _explain(cases[chosen - 1])
+            else:
+                st.info("Nothing chosen yet. Start with case 1, then work down the list.")
+
+
+def _explain(case: Case) -> None:
+    st.markdown(f"#### {case.title}")
+    st.markdown(case.idea)
+    for column, name, text in zip(
+        st.columns(3),
+        ("1. Input", "2. Processing", "3. Output"),
+        (case.data_in, case.process, case.output),
+    ):
+        with column.container(border=True):
+            st.markdown(f"**{name}**")
+            st.markdown(text)
+    st.markdown(f"**Look at:** {case.look}")
+    st.success(f"**Best practice:** {case.practice}", icon=":material/check_circle:")
+    st.markdown(f"**Now you change one thing:** {case.then}")
+    st.caption("Lost? Click the case again to put all its settings back.")
+
+
+def tabs(lab: str, names: list[str]):
+    """Tabs that a case can open, through a setting called ``tab``.
+
+    Streamlit reads the default tab only when it first draws the tabs, and it
+    reuses tabs it finds in the same place. So after each click they move into
+    a container, or back out of it, which makes Streamlit draw them afresh.
+    """
+    clicks = st.session_state.get(f"{lab}_clicks", 0)
+    drawn, inside = st.session_state.get(f"{lab}_tabs_drawn", (0, False))
+    if clicks != drawn:
+        inside = not inside
+        st.session_state[f"{lab}_tabs_drawn"] = (clicks, inside)
+    place = st.container() if inside else st
+    return place.tabs(names, default=st.session_state[f"{lab}_tab"])
 
 
 def trained(key: str, settings: dict) -> dict:

@@ -26,22 +26,112 @@ TINY = [
     ["Rice", "Lentils", "Oil", "Tea"],
 ]
 NEPAL, REAL, SMALL = "Nepal supermarket (synthetic)", "Groceries, Germany (real, downloads once)", "Six receipts (check by hand)"
+SHORT = {NEPAL: "nepal", REAL: "real", SMALL: "small"}  # each source has its own limits, so its own controls
 
 labs.page(
     "Association rules lab",
     "Week 7",
     "find rules that are frequent enough to matter, reliable enough to use, and not just coincidence.",
 )
-labs.things_to_try(
-    [
-        "Open *Six receipts* and work out the support, confidence and lift of one rule by hand. Check it in the table.",
-        "*Nepal supermarket*: seven shopping habits were planted in this data. How many can you find?",
-        "Set minimum lift to 0 and look for rules with high confidence but lift near 1. Why are they useless?",
-        "Lower the support step by step. Watch the number of itemsets and the time for Apriori and FP-Growth.",
-    ]
-)
+DEFAULTS = dict(
+    source=NEPAL, rows_nepal=3000, rows_real=3000, algorithm="Apriori",
+    support_nepal=0.05, support_real=0.02, support_small=0.3,
+    confidence_nepal=0.5, confidence_real=0.3, confidence_small=0.5, lift=1.1,
+)  # fmt: skip
+CASES = [
+    labs.Case(
+        title="Start here: a rule by hand",
+        idea="**Association rules** find things that are bought together: *if lentils, then rice*. Nobody tells the computer what to look for, so this is unsupervised learning.",
+        data_in="Only 6 receipts: (Rice, Lentils, Oil), (Rice, Lentils), (Rice, Tea), (Tea, Sugar, Milk), (Tea, Sugar) and (Rice, Lentils, Oil, Tea).",
+        process="Count. Lentils and rice are together on 3 of 6 receipts. Lentils are on 3 receipts, and all 3 also have rice. Rice is on 4 of 6.",
+        output="**Support** = 3/6 = 0.50. **Confidence** = 3/3 = 1.00. **Lift** = 1.00 ÷ (4/6) = 1.50.",
+        look="Find *Lentils → Rice* in the rules table and check the three numbers. Lift 1.5 means: with lentils in the basket, rice is 1.5 times as likely as usual.",
+        practice="Do one small example by hand before you trust a tool on thousands of rows.",
+        then="raise **Minimum support** to 0.50. Only items and pairs on at least 3 receipts survive. Which ones are they?",
+        settings=dict(source=SMALL),
+    ),
+    labs.Case(
+        title="The confidence trap: use lift",
+        idea="Half of the people who buy rice also buy tea. Is that a link? No! Tea is on 4 of 6 receipts anyway. Rice buyers buy tea **less** often than others do.",
+        data_in="The same 6 receipts. We removed the lift limit, so weak rules are shown too.",
+        process="**Lift** compares the confidence with how common the item is anyway: 0.50 ÷ 0.67 = 0.75.",
+        output="A longer list of rules. The bad ones are at the bottom.",
+        look="*Rice → Tea* at the end of the table: confidence 0.50, but lift **0.75**. Above 1 they attract each other, near 1 there is no link, and below 1 they avoid each other.",
+        practice="Never report confidence alone. Popular items look connected to everything.",
+        then="raise **Minimum lift** to 1.1. The misleading rules disappear.",
+        settings=dict(source=SMALL, lift=0.0),
+    ),
+    labs.Case(
+        title="Discover the shopping habits",
+        idea="With thousands of receipts, nobody can see the habits by eye. A rule miner finds them in less than a second.",
+        data_in="3,000 supermarket receipts (synthetic). We hid **7 shopping habits** in this data. Can the computer find them?",
+        process="Keep items that appear together on at least 2% of the receipts, then keep rules with confidence of at least 0.35 and lift of at least 2.",
+        output="About 146 rules. The network chart on the right joins the products that belong together.",
+        look="Count the islands in the network (drag over one to zoom in and read the names): rice with lentils, vegetables, soap with shampoo, and more. One big island holds three habits, because Milk and Eggs belong to several.",
+        practice="A chart of the rules is easier to read than a long table. Use it to choose the few rules worth discussing.",
+        then="raise **Minimum confidence** to 0.50. Two of the smaller islands disappear, because those habits are weaker.",
+        settings=dict(support_nepal=0.02, confidence_nepal=0.35, lift=2.0),
+    ),
+    labs.Case(
+        title="Support too high: nothing to see",
+        idea="**Support** is how often something appears. If you accept only very common things, you will find only what everybody already knows.",
+        data_in="The same 3,000 supermarket receipts.",
+        process="Keep only what appears on at least **20%** of receipts. That is 600 receipts.",
+        output="3 single items (milk, rice and sugar) and **no rules at all**.",
+        look="No *pair* of products is on 600 receipts. A rule needs at least two items, so there is nothing to build.",
+        practice="Start high and lower the support step by step, until you have a list that a person can read.",
+        then="lower **Minimum support** to 0.10, then to 0.05, and watch the first rules appear.",
+        settings=dict(support_nepal=0.2),
+    ),
+    labs.Case(
+        title="Support too low: too many rules",
+        idea="If you accept rare things too, the number of combinations **explodes**. The useful rules are in there, but who will read them all?",
+        data_in="The same 3,000 receipts.",
+        process="Keep everything that appears on at least **1%** of receipts (30 receipts).",
+        output="Nearly 200 itemsets and more than 130 rules.",
+        look="The table *How Apriori worked*. There are only 24 products, but 276 pairs and 431 triples had to be counted. Real shops have thousands of products.",
+        practice="A low support costs time and attention. Use it only when rare combinations matter, for example with expensive products.",
+        then="raise **Minimum support** to 0.05. Fewer than 50 rules remain. Did you lose anything important?",
+        settings=dict(support_nepal=0.01),
+    ),
+    labs.Case(
+        title="Too few receipts: pure luck",
+        idea="With little data, pure **chance** looks like a pattern. If two people happen to buy the same odd mix, the computer calls it a rule.",
+        data_in="Only **200** receipts instead of 3,000.",
+        process="Minimum support is 1%, which now means just **2 receipts**.",
+        output="About 180 rules. Many have a confidence of 1.00 and a huge lift.",
+        look="The first rule has a lift above 60. It looks amazing, but it comes from 2 receipts. Would you change your shop because of 2 customers?",
+        practice="Look at the **number of receipts** behind a rule, not only the percentages. Then check the rule on new receipts from another month.",
+        then="raise **Number of receipts to use** to 3000. Most of the amazing rules vanish. The ones that stay are real.",
+        settings=dict(rows_nepal=200, support_nepal=0.01, confidence_nepal=0.8, lift=2.0),
+    ),
+    labs.Case(
+        title="Real use: a list for the manager",
+        idea="A manager can act on 10 rules, not on 100. Set all three limits together to keep only rules that are **frequent, reliable and surprising**.",
+        data_in="All 3,000 receipts.",
+        process="Support at least 5% (frequent), confidence at least 0.70 (reliable) and lift at least 2 (surprising).",
+        output="About 15 strong rules.",
+        look="*Potatoes, Tomatoes → Onions* is at the top. Ideas: put them side by side, or make sure onions never run out when potatoes are on sale.",
+        practice="A rule says that things sell **together**. It does not say that one causes the other. Test an idea in one shop before you change them all.",
+        then="raise **Minimum confidence** to 0.80. Only about 5 rules are left. Is that too strict?",
+        settings=dict(support_nepal=0.05, confidence_nepal=0.7, lift=2.0),
+    ),
+    labs.Case(
+        title="Same answer, faster: FP-Growth",
+        idea="**Apriori** guesses combinations and checks each guess against all receipts. **FP-Growth** first folds the receipts into a compact tree and reads the answers from it.",
+        data_in="The same 3,000 receipts and the same 1% support as in case 5.",
+        process="FP-Growth reads the receipts only twice: once to count the items and once to build the tree. It guesses nothing.",
+        output="**Exactly** the same itemsets and rules as Apriori.",
+        look="Compare the *time* box with case 5. The itemsets and rules are identical, and only the work differs.",
+        practice="Both are correct. Choose FP-Growth for big data or low support, and Apriori when you want to explain every step.",
+        then="switch **Algorithm** back to *Apriori*. The numbers stay the same, but it usually needs longer.",
+        settings=dict(support_nepal=0.01, algorithm="FP-Growth"),
+    ),
+]
+labs.things_to_try("rules", DEFAULTS, CASES)
 side = st.sidebar
-source = side.selectbox("Transactions", [NEPAL, REAL, SMALL])
+source = side.selectbox("Transactions", [NEPAL, REAL, SMALL], key="rules_source")
+short = SHORT[source]
 
 
 @st.cache_data(show_spinner="Loading receipts")
@@ -55,14 +145,12 @@ except RuntimeError as err:
     st.error(str(err))
     st.stop()
 if source != SMALL:
-    data = data[: side.slider("Number of receipts to use", 200, len(data), min(3000, len(data)), 100)]
-algorithm = side.radio("Algorithm", ["Apriori", "FP-Growth"], horizontal=True)
-low, start = (0.15, 0.3) if source == SMALL else (0.01, 0.05 if source == NEPAL else 0.02)
-support = side.slider(
-    "Minimum support", low, 0.6 if source == SMALL else 0.2, start, 0.05 if source == SMALL else 0.005, format="%.3f"
-)
-confidence = side.slider("Minimum confidence", 0.05, 1.0, 0.5 if source != REAL else 0.3, 0.05)
-lift = side.slider("Minimum lift", 0.0, 6.0, 1.1, 0.1)
+    data = data[: side.slider("Number of receipts to use", 200, len(data), step=100, key=f"rules_rows_{short}")]
+algorithm = side.radio("Algorithm", ["Apriori", "FP-Growth"], horizontal=True, key="rules_algorithm")
+low, high, step = (0.15, 0.6, 0.05) if source == SMALL else (0.01, 0.2, 0.005)
+support = side.slider("Minimum support", low, high, step=step, format="%.3f", key=f"rules_support_{short}")
+confidence = side.slider("Minimum confidence", 0.05, 1.0, step=0.05, key=f"rules_confidence_{short}")
+lift = side.slider("Minimum lift", 0.0, 6.0, step=0.1, key="rules_lift")
 
 
 @st.cache_data(show_spinner="Mining", max_entries=60)
