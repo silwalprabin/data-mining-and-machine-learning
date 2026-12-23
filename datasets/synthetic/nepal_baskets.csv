@@ -1,0 +1,9612 @@
+receipt_id,item
+1,Crisps
+1,Onions
+1,Potatoes
+1,Tomatoes
+2,Lentils
+2,Milk
+2,Mustard oil
+2,Rice
+2,Salt
+3,Onions
+3,Potatoes
+3,Tomatoes
+4,Detergent
+4,Mustard oil
+4,Shampoo
+4,Soap
+4,Sugar
+5,Biscuits
+5,Milk
+5,Sugar
+6,Biscuits
+6,Milk
+6,Sugar
+6,Tea
+7,Lentils
+7,Rice
+7,Turmeric
+8,Bread
+8,Eggs
+8,Milk
+8,Soap
+8,Sugar
+9,Bread
+9,Milk
+10,Milk
+11,Crisps
+11,Instant noodles
+11,Soft drink
+12,Mustard oil
+12,Onions
+12,Soap
+13,Beaten rice
+13,Bread
+13,Lentils
+13,Mustard oil
+13,Potatoes
+13,Rice
+13,Turmeric
+14,Onions
+14,Potatoes
+15,Lentils
+15,Milk
+15,Rice
+15,Salt
+15,Turmeric
+16,Soft drink
+16,Tomatoes
+16,Turmeric
+17,Biscuits
+17,Instant noodles
+17,Milk
+17,Sugar
+18,Biscuits
+18,Sugar
+18,Tea
+19,Detergent
+19,Instant noodles
+19,Shampoo
+20,Eggs
+21,Beaten rice
+21,Shampoo
+22,Onions
+22,Tomatoes
+23,Bread
+23,Butter
+23,Eggs
+23,Milk
+24,Crisps
+24,Potatoes
+24,Soft drink
+24,Tomatoes
+25,Sugar
+25,Tea
+26,Bread
+26,Butter
+26,Eggs
+27,Mustard oil
+28,Mustard oil
+28,Sugar
+28,Tea
+29,Crisps
+29,Instant noodles
+29,Onions
+29,Soap
+29,Soft drink
+30,Instant noodles
+31,Detergent
+31,Shampoo
+31,Soap
+32,Lentils
+32,Rice
+32,Turmeric
+33,Eggs
+33,Lentils
+33,Mustard oil
+33,Rice
+33,Turmeric
+33,Yoghurt
+34,Tomatoes
+35,Eggs
+35,Turmeric
+36,Milk
+36,Soap
+36,Tea
+37,Eggs
+37,Instant noodles
+37,Mustard oil
+38,Crisps
+38,Instant noodles
+38,Soft drink
+39,Bread
+39,Milk
+39,Sugar
+40,Biscuits
+40,Milk
+40,Sugar
+40,Tea
+41,Instant noodles
+41,Lentils
+41,Mustard oil
+41,Rice
+42,Bread
+42,Butter
+42,Eggs
+42,Milk
+42,Tomatoes
+43,Lentils
+43,Rice
+43,Salt
+43,Tea
+43,Tomatoes
+44,Onions
+44,Potatoes
+44,Tomatoes
+44,Yoghurt
+45,Onions
+45,Sugar
+45,Tea
+46,Biscuits
+46,Instant noodles
+46,Lentils
+46,Mustard oil
+46,Rice
+47,Rice
+48,Biscuits
+48,Yoghurt
+49,Beaten rice
+49,Lentils
+50,Detergent
+50,Ghee
+50,Lentils
+50,Mustard oil
+50,Salt
+50,Tomatoes
+50,Turmeric
+51,Onions
+51,Potatoes
+51,Tomatoes
+52,Biscuits
+52,Lentils
+52,Soap
+52,Sugar
+52,Tea
+52,Tomatoes
+53,Potatoes
+53,Soft drink
+54,Milk
+55,Lentils
+55,Rice
+55,Turmeric
+55,Yoghurt
+56,Potatoes
+56,Tomatoes
+57,Biscuits
+57,Bread
+57,Lentils
+57,Onions
+57,Yoghurt
+58,Biscuits
+58,Yoghurt
+59,Tomatoes
+60,Instant noodles
+60,Lentils
+60,Mustard oil
+60,Rice
+61,Biscuits
+61,Lentils
+61,Milk
+61,Mustard oil
+61,Rice
+61,Salt
+61,Turmeric
+62,Onions
+62,Potatoes
+63,Instant noodles
+63,Soft drink
+64,Bread
+64,Detergent
+64,Eggs
+64,Instant noodles
+64,Milk
+65,Beaten rice
+65,Rice
+65,Salt
+65,Tea
+65,Yoghurt
+66,Lentils
+66,Mustard oil
+66,Turmeric
+67,Eggs
+67,Lentils
+67,Rice
+67,Salt
+67,Tomatoes
+68,Instant noodles
+68,Milk
+68,Mustard oil
+68,Rice
+68,Salt
+69,Eggs
+69,Soft drink
+70,Potatoes
+70,Tomatoes
+71,Butter
+71,Lentils
+71,Mustard oil
+71,Rice
+71,Salt
+71,Turmeric
+72,Biscuits
+72,Rice
+72,Sugar
+73,Onions
+73,Potatoes
+73,Sugar
+73,Tomatoes
+74,Bread
+74,Butter
+74,Eggs
+74,Milk
+75,Bread
+75,Rice
+75,Shampoo
+75,Soap
+76,Detergent
+76,Instant noodles
+76,Shampoo
+76,Sugar
+77,Eggs
+77,Lentils
+77,Milk
+77,Mustard oil
+77,Rice
+78,Onions
+78,Potatoes
+78,Soap
+79,Bread
+79,Butter
+79,Crisps
+79,Instant noodles
+80,Lentils
+80,Milk
+80,Mustard oil
+80,Rice
+81,Milk
+81,Onions
+81,Potatoes
+82,Mustard oil
+83,Lentils
+83,Mustard oil
+83,Tea
+83,Turmeric
+84,Detergent
+84,Shampoo
+84,Soap
+85,Milk
+86,Milk
+87,Soft drink
+88,Crisps
+88,Lentils
+88,Rice
+89,Detergent
+89,Milk
+89,Mustard oil
+89,Onions
+90,Lentils
+90,Mustard oil
+90,Potatoes
+90,Rice
+91,Ghee
+91,Rice
+91,Salt
+91,Turmeric
+92,Biscuits
+92,Milk
+92,Sugar
+93,Lentils
+93,Milk
+94,Beaten rice
+94,Biscuits
+94,Milk
+94,Onions
+94,Potatoes
+94,Tomatoes
+95,Lentils
+95,Mustard oil
+95,Rice
+96,Potatoes
+96,Tomatoes
+97,Onions
+97,Potatoes
+97,Tomatoes
+98,Biscuits
+98,Bread
+98,Butter
+98,Milk
+98,Onions
+98,Sugar
+99,Lentils
+99,Mustard oil
+99,Rice
+99,Salt
+100,Detergent
+100,Instant noodles
+100,Potatoes
+100,Shampoo
+100,Soap
+101,Biscuits
+101,Instant noodles
+101,Lentils
+101,Rice
+101,Salt
+102,Onions
+102,Potatoes
+102,Soap
+102,Tomatoes
+103,Crisps
+103,Instant noodles
+103,Rice
+104,Detergent
+104,Shampoo
+104,Soap
+105,Biscuits
+105,Crisps
+105,Lentils
+105,Milk
+105,Mustard oil
+105,Sugar
+105,Tea
+105,Tomatoes
+106,Detergent
+106,Lentils
+106,Rice
+106,Salt
+106,Tomatoes
+107,Rice
+107,Shampoo
+107,Soap
+108,Onions
+108,Yoghurt
+109,Eggs
+109,Instant noodles
+109,Tea
+110,Milk
+110,Onions
+110,Sugar
+111,Beaten rice
+111,Bread
+111,Butter
+111,Eggs
+111,Milk
+112,Bread
+112,Crisps
+112,Instant noodles
+113,Beaten rice
+113,Bread
+113,Sugar
+113,Yoghurt
+114,Rice
+114,Tea
+115,Biscuits
+115,Lentils
+115,Mustard oil
+115,Rice
+116,Crisps
+116,Lentils
+116,Mustard oil
+116,Rice
+116,Salt
+116,Sugar
+117,Crisps
+117,Eggs
+117,Instant noodles
+118,Biscuits
+118,Milk
+118,Sugar
+118,Tea
+119,Bread
+119,Butter
+120,Milk
+120,Sugar
+120,Tea
+121,Soft drink
+121,Turmeric
+122,Lentils
+122,Mustard oil
+122,Rice
+123,Bread
+124,Mustard oil
+124,Rice
+124,Salt
+124,Sugar
+124,Turmeric
+125,Bread
+125,Butter
+125,Milk
+126,Butter
+126,Onions
+126,Potatoes
+126,Tomatoes
+127,Biscuits
+127,Eggs
+127,Instant noodles
+127,Milk
+127,Sugar
+127,Tea
+128,Detergent
+128,Eggs
+128,Salt
+128,Soap
+129,Lentils
+129,Mustard oil
+129,Onions
+129,Salt
+130,Lentils
+130,Mustard oil
+130,Rice
+130,Salt
+131,Bread
+131,Detergent
+131,Eggs
+131,Milk
+131,Onions
+132,Milk
+133,Detergent
+133,Sugar
+133,Tea
+134,Lentils
+135,Milk
+135,Sugar
+136,Biscuits
+136,Milk
+136,Tea
+137,Crisps
+137,Milk
+137,Sugar
+137,Tea
+138,Eggs
+138,Instant noodles
+138,Mustard oil
+138,Soft drink
+138,Tomatoes
+139,Beaten rice
+139,Rice
+139,Sugar
+140,Biscuits
+140,Milk
+140,Tea
+141,Detergent
+142,Mustard oil
+142,Rice
+142,Turmeric
+143,Onions
+143,Potatoes
+143,Tomatoes
+144,Lentils
+144,Mustard oil
+144,Rice
+144,Soft drink
+144,Turmeric
+145,Milk
+145,Sugar
+146,Lentils
+146,Milk
+146,Mustard oil
+146,Rice
+146,Salt
+147,Crisps
+147,Eggs
+147,Instant noodles
+148,Biscuits
+148,Onions
+148,Potatoes
+148,Sugar
+148,Tomatoes
+149,Detergent
+149,Tea
+150,Milk
+150,Soft drink
+150,Sugar
+150,Tea
+151,Milk
+151,Sugar
+151,Tea
+152,Biscuits
+152,Milk
+152,Sugar
+152,Tea
+153,Milk
+154,Milk
+154,Shampoo
+154,Sugar
+154,Tea
+155,Crisps
+155,Soft drink
+156,Mustard oil
+156,Rice
+156,Soap
+157,Beaten rice
+157,Soft drink
+157,Sugar
+157,Yoghurt
+158,Milk
+159,Instant noodles
+159,Potatoes
+159,Tomatoes
+160,Crisps
+160,Eggs
+160,Instant noodles
+160,Milk
+161,Biscuits
+161,Lentils
+161,Onions
+162,Onions
+162,Potatoes
+163,Milk
+163,Tea
+164,Lentils
+164,Onions
+164,Rice
+164,Salt
+165,Beaten rice
+165,Biscuits
+165,Milk
+165,Rice
+165,Sugar
+165,Tea
+166,Milk
+167,Lentils
+168,Salt
+168,Sugar
+168,Tomatoes
+169,Eggs
+169,Lentils
+169,Mustard oil
+169,Rice
+170,Lentils
+170,Mustard oil
+170,Rice
+170,Sugar
+171,Bread
+171,Butter
+171,Eggs
+171,Onions
+171,Shampoo
+171,Soap
+171,Yoghurt
+172,Potatoes
+173,Instant noodles
+173,Onions
+173,Potatoes
+173,Sugar
+173,Tomatoes
+173,Yoghurt
+174,Lentils
+174,Milk
+174,Onions
+174,Shampoo
+174,Tea
+175,Bread
+175,Butter
+175,Eggs
+175,Instant noodles
+175,Milk
+175,Soft drink
+176,Onions
+176,Potatoes
+176,Tomatoes
+177,Beaten rice
+177,Milk
+178,Lentils
+178,Milk
+178,Mustard oil
+179,Bread
+179,Eggs
+179,Sugar
+180,Beaten rice
+180,Potatoes
+180,Yoghurt
+181,Milk
+182,Lentils
+182,Milk
+182,Mustard oil
+182,Rice
+182,Turmeric
+183,Butter
+183,Lentils
+183,Milk
+183,Sugar
+183,Tea
+184,Rice
+184,Shampoo
+185,Soft drink
+186,Lentils
+186,Mustard oil
+186,Rice
+186,Turmeric
+187,Lentils
+187,Mustard oil
+187,Rice
+188,Instant noodles
+188,Milk
+188,Soft drink
+188,Sugar
+188,Tea
+189,Beaten rice
+189,Instant noodles
+189,Salt
+189,Shampoo
+189,Soap
+190,Lentils
+190,Mustard oil
+190,Rice
+190,Salt
+191,Milk
+191,Sugar
+191,Tea
+192,Biscuits
+192,Onions
+192,Salt
+192,Tea
+193,Bread
+193,Onions
+193,Potatoes
+193,Tomatoes
+194,Sugar
+195,Biscuits
+195,Bread
+195,Eggs
+196,Instant noodles
+197,Bread
+197,Eggs
+197,Instant noodles
+197,Potatoes
+197,Tomatoes
+198,Lentils
+198,Mustard oil
+198,Salt
+199,Bread
+199,Eggs
+200,Instant noodles
+201,Soft drink
+202,Lentils
+202,Milk
+202,Rice
+202,Tea
+203,Milk
+203,Sugar
+203,Tea
+203,Tomatoes
+204,Onions
+204,Tomatoes
+205,Onions
+205,Potatoes
+205,Tomatoes
+206,Rice
+207,Milk
+207,Mustard oil
+207,Potatoes
+207,Tomatoes
+208,Milk
+209,Mustard oil
+209,Rice
+209,Salt
+209,Turmeric
+210,Potatoes
+210,Rice
+210,Tomatoes
+210,Yoghurt
+211,Bread
+211,Butter
+211,Eggs
+211,Milk
+212,Biscuits
+212,Tea
+212,Tomatoes
+213,Bread
+213,Butter
+213,Eggs
+213,Milk
+213,Soft drink
+214,Tea
+215,Bread
+215,Butter
+215,Eggs
+215,Tea
+216,Milk
+216,Potatoes
+216,Sugar
+216,Tea
+217,Butter
+217,Eggs
+217,Salt
+218,Instant noodles
+218,Rice
+219,Bread
+219,Eggs
+219,Milk
+220,Instant noodles
+220,Milk
+220,Potatoes
+220,Tomatoes
+221,Milk
+221,Sugar
+221,Tea
+222,Shampoo
+222,Soap
+222,Tomatoes
+222,Yoghurt
+223,Mustard oil
+224,Milk
+224,Soap
+224,Sugar
+224,Tea
+225,Onions
+225,Potatoes
+225,Tomatoes
+226,Milk
+227,Potatoes
+228,Soap
+229,Salt
+229,Shampoo
+229,Soft drink
+230,Milk
+231,Bread
+231,Crisps
+231,Instant noodles
+231,Soft drink
+232,Biscuits
+232,Onions
+232,Potatoes
+232,Tomatoes
+233,Crisps
+233,Mustard oil
+233,Onions
+233,Potatoes
+233,Soft drink
+233,Tomatoes
+234,Crisps
+234,Instant noodles
+234,Lentils
+235,Instant noodles
+236,Rice
+237,Biscuits
+237,Lentils
+237,Milk
+237,Rice
+237,Salt
+237,Yoghurt
+238,Lentils
+238,Rice
+239,Biscuits
+239,Eggs
+239,Onions
+239,Potatoes
+239,Tea
+239,Tomatoes
+240,Lentils
+240,Mustard oil
+240,Rice
+240,Turmeric
+241,Milk
+241,Sugar
+241,Tea
+242,Milk
+243,Bread
+243,Butter
+243,Instant noodles
+243,Milk
+243,Potatoes
+243,Tomatoes
+244,Biscuits
+244,Lentils
+244,Mustard oil
+244,Onions
+244,Rice
+244,Salt
+245,Milk
+245,Tea
+246,Bread
+246,Eggs
+246,Milk
+247,Onions
+247,Potatoes
+247,Tomatoes
+248,Lentils
+248,Mustard oil
+248,Rice
+248,Salt
+248,Turmeric
+249,Onions
+249,Potatoes
+249,Tomatoes
+250,Eggs
+250,Instant noodles
+250,Soft drink
+250,Turmeric
+251,Tea
+252,Bread
+252,Butter
+252,Eggs
+253,Lentils
+253,Milk
+253,Mustard oil
+253,Rice
+254,Rice
+254,Turmeric
+255,Beaten rice
+255,Biscuits
+255,Mustard oil
+255,Sugar
+255,Tea
+256,Instant noodles
+256,Lentils
+256,Mustard oil
+257,Potatoes
+257,Tomatoes
+258,Potatoes
+258,Sugar
+258,Tea
+259,Bread
+259,Butter
+259,Milk
+259,Tea
+260,Bread
+260,Lentils
+260,Mustard oil
+260,Rice
+260,Salt
+260,Tea
+261,Bread
+261,Butter
+261,Eggs
+262,Bread
+262,Potatoes
+262,Tomatoes
+263,Milk
+263,Yoghurt
+264,Mustard oil
+264,Onions
+264,Soft drink
+264,Tomatoes
+265,Bread
+265,Milk
+265,Tea
+266,Bread
+266,Eggs
+266,Onions
+266,Soap
+267,Beaten rice
+267,Biscuits
+267,Eggs
+267,Sugar
+267,Yoghurt
+268,Butter
+268,Lentils
+268,Mustard oil
+268,Rice
+268,Salt
+269,Crisps
+269,Eggs
+269,Potatoes
+270,Instant noodles
+270,Soft drink
+271,Bread
+271,Butter
+271,Eggs
+272,Milk
+272,Rice
+272,Sugar
+272,Tea
+273,Biscuits
+273,Milk
+273,Sugar
+273,Tea
+274,Instant noodles
+274,Soft drink
+275,Detergent
+275,Shampoo
+275,Soap
+275,Soft drink
+276,Biscuits
+276,Onions
+276,Potatoes
+276,Tomatoes
+277,Butter
+277,Sugar
+277,Tea
+278,Tea
+278,Yoghurt
+279,Instant noodles
+279,Sugar
+279,Tea
+279,Yoghurt
+280,Mustard oil
+280,Sugar
+280,Tea
+281,Milk
+282,Bread
+282,Butter
+283,Bread
+283,Eggs
+283,Soft drink
+284,Biscuits
+284,Milk
+284,Sugar
+284,Tea
+285,Mustard oil
+285,Rice
+286,Instant noodles
+286,Sugar
+286,Tea
+287,Onions
+287,Potatoes
+287,Tomatoes
+288,Milk
+288,Mustard oil
+288,Sugar
+288,Tea
+289,Crisps
+289,Detergent
+289,Eggs
+289,Onions
+289,Shampoo
+289,Soap
+290,Eggs
+290,Mustard oil
+290,Rice
+290,Sugar
+290,Tea
+290,Turmeric
+291,Lentils
+291,Rice
+292,Bread
+292,Eggs
+292,Milk
+292,Potatoes
+292,Tea
+293,Bread
+293,Eggs
+293,Mustard oil
+294,Instant noodles
+294,Onions
+294,Potatoes
+294,Tomatoes
+295,Butter
+295,Detergent
+295,Milk
+295,Shampoo
+295,Soap
+295,Tomatoes
+296,Bread
+296,Soft drink
+297,Bread
+297,Butter
+297,Detergent
+297,Eggs
+297,Sugar
+298,Instant noodles
+298,Potatoes
+299,Bread
+299,Eggs
+300,Onions
+300,Potatoes
+300,Tomatoes
+301,Bread
+301,Butter
+301,Eggs
+301,Lentils
+301,Milk
+302,Milk
+302,Sugar
+302,Tea
+303,Crisps
+303,Eggs
+304,Bread
+305,Biscuits
+305,Crisps
+305,Detergent
+305,Onions
+305,Shampoo
+305,Soap
+306,Crisps
+306,Mustard oil
+307,Biscuits
+307,Lentils
+307,Potatoes
+307,Tomatoes
+308,Biscuits
+308,Lentils
+308,Mustard oil
+308,Salt
+309,Biscuits
+309,Milk
+309,Sugar
+309,Tea
+310,Soft drink
+310,Sugar
+310,Tea
+310,Tomatoes
+311,Milk
+312,Crisps
+312,Eggs
+312,Instant noodles
+312,Soft drink
+312,Yoghurt
+313,Soft drink
+314,Biscuits
+314,Milk
+314,Sugar
+314,Tea
+314,Tomatoes
+315,Beaten rice
+315,Crisps
+315,Eggs
+315,Instant noodles
+316,Crisps
+316,Eggs
+316,Instant noodles
+316,Soft drink
+317,Lentils
+317,Milk
+317,Rice
+317,Salt
+318,Eggs
+318,Rice
+319,Bread
+319,Eggs
+319,Mustard oil
+319,Sugar
+320,Milk
+320,Rice
+320,Sugar
+320,Tea
+321,Potatoes
+321,Tomatoes
+322,Soft drink
+323,Onions
+323,Potatoes
+323,Tomatoes
+324,Beaten rice
+324,Sugar
+324,Yoghurt
+325,Instant noodles
+325,Potatoes
+326,Beaten rice
+326,Instant noodles
+326,Rice
+326,Yoghurt
+327,Biscuits
+327,Milk
+327,Mustard oil
+327,Sugar
+327,Tea
+328,Lentils
+328,Mustard oil
+328,Rice
+328,Turmeric
+329,Milk
+330,Milk
+330,Potatoes
+330,Tomatoes
+331,Lentils
+331,Milk
+332,Crisps
+332,Soft drink
+333,Lentils
+333,Mustard oil
+333,Rice
+333,Salt
+334,Mustard oil
+334,Sugar
+335,Shampoo
+335,Soap
+336,Milk
+336,Onions
+336,Tea
+337,Rice
+338,Biscuits
+338,Bread
+338,Butter
+338,Milk
+338,Rice
+338,Soap
+339,Onions
+339,Tomatoes
+340,Lentils
+340,Mustard oil
+340,Rice
+340,Sugar
+341,Soap
+342,Beaten rice
+342,Milk
+342,Soft drink
+342,Sugar
+343,Crisps
+343,Milk
+343,Potatoes
+344,Bread
+344,Butter
+344,Eggs
+344,Milk
+345,Lentils
+345,Salt
+346,Detergent
+346,Salt
+346,Soap
+346,Soft drink
+347,Biscuits
+347,Shampoo
+348,Beaten rice
+348,Lentils
+348,Mustard oil
+348,Rice
+349,Soap
+350,Tomatoes
+351,Instant noodles
+351,Onions
+351,Potatoes
+351,Soft drink
+351,Tomatoes
+352,Instant noodles
+353,Biscuits
+354,Beaten rice
+354,Sugar
+354,Yoghurt
+355,Bread
+355,Milk
+355,Sugar
+356,Beaten rice
+356,Sugar
+356,Yoghurt
+357,Crisps
+357,Instant noodles
+357,Shampoo
+357,Soap
+358,Instant noodles
+358,Soft drink
+359,Biscuits
+359,Milk
+359,Sugar
+359,Tea
+360,Crisps
+360,Eggs
+360,Instant noodles
+360,Rice
+361,Milk
+362,Instant noodles
+362,Lentils
+362,Rice
+362,Salt
+363,Onions
+363,Salt
+364,Bread
+364,Onions
+364,Potatoes
+364,Tomatoes
+365,Mustard oil
+365,Rice
+365,Salt
+365,Sugar
+365,Turmeric
+366,Onions
+366,Potatoes
+366,Tomatoes
+366,Yoghurt
+367,Lentils
+367,Rice
+367,Turmeric
+368,Bread
+368,Butter
+368,Eggs
+368,Milk
+368,Mustard oil
+369,Bread
+369,Butter
+369,Ghee
+369,Milk
+369,Potatoes
+370,Onions
+370,Potatoes
+371,Biscuits
+371,Sugar
+371,Tea
+372,Eggs
+372,Onions
+372,Tomatoes
+372,Turmeric
+373,Lentils
+373,Mustard oil
+374,Milk
+374,Sugar
+374,Tea
+375,Butter
+375,Lentils
+375,Mustard oil
+375,Rice
+375,Tomatoes
+376,Mustard oil
+376,Sugar
+376,Tea
+377,Rice
+378,Milk
+379,Lentils
+379,Rice
+379,Sugar
+380,Lentils
+380,Salt
+381,Lentils
+381,Rice
+381,Turmeric
+382,Biscuits
+382,Milk
+382,Sugar
+382,Tea
+383,Lentils
+383,Mustard oil
+383,Potatoes
+383,Rice
+383,Salt
+383,Turmeric
+384,Lentils
+384,Mustard oil
+384,Rice
+384,Salt
+385,Biscuits
+385,Milk
+385,Potatoes
+385,Soap
+385,Sugar
+385,Tea
+386,Lentils
+386,Mustard oil
+386,Rice
+386,Salt
+387,Beaten rice
+387,Yoghurt
+388,Onions
+388,Potatoes
+389,Biscuits
+389,Bread
+389,Milk
+389,Sugar
+389,Tea
+390,Rice
+390,Tomatoes
+391,Lentils
+391,Mustard oil
+391,Rice
+391,Tea
+392,Onions
+392,Potatoes
+393,Beaten rice
+393,Sugar
+393,Yoghurt
+394,Instant noodles
+394,Mustard oil
+394,Rice
+395,Biscuits
+395,Onions
+395,Potatoes
+395,Tomatoes
+396,Beaten rice
+396,Biscuits
+396,Detergent
+396,Soap
+397,Lentils
+397,Mustard oil
+397,Rice
+397,Salt
+397,Soft drink
+398,Lentils
+398,Mustard oil
+398,Rice
+398,Turmeric
+399,Bread
+399,Lentils
+399,Mustard oil
+399,Salt
+399,Tea
+400,Bread
+400,Butter
+400,Sugar
+401,Lentils
+401,Mustard oil
+401,Rice
+402,Milk
+403,Beaten rice
+403,Sugar
+404,Bread
+404,Butter
+404,Eggs
+405,Eggs
+405,Mustard oil
+405,Rice
+405,Turmeric
+406,Beaten rice
+406,Sugar
+407,Biscuits
+407,Milk
+407,Onions
+407,Rice
+407,Sugar
+407,Tea
+407,Turmeric
+408,Lentils
+408,Onions
+408,Potatoes
+408,Tomatoes
+409,Beaten rice
+409,Bread
+409,Salt
+409,Yoghurt
+410,Lentils
+410,Mustard oil
+410,Rice
+411,Onions
+412,Biscuits
+412,Eggs
+412,Milk
+412,Rice
+412,Sugar
+412,Tea
+413,Sugar
+413,Yoghurt
+414,Ghee
+414,Lentils
+414,Mustard oil
+414,Salt
+415,Detergent
+415,Milk
+415,Shampoo
+415,Soap
+416,Lentils
+416,Mustard oil
+416,Rice
+416,Salt
+416,Turmeric
+417,Lentils
+417,Mustard oil
+417,Rice
+418,Lentils
+418,Mustard oil
+418,Rice
+419,Biscuits
+419,Bread
+419,Butter
+419,Milk
+419,Potatoes
+420,Lentils
+420,Rice
+420,Salt
+420,Tomatoes
+420,Turmeric
+420,Yoghurt
+421,Milk
+421,Sugar
+421,Tea
+422,Onions
+422,Potatoes
+422,Tomatoes
+423,Tea
+424,Milk
+424,Soft drink
+424,Sugar
+425,Eggs
+425,Instant noodles
+425,Soft drink
+426,Lentils
+426,Mustard oil
+426,Rice
+426,Turmeric
+427,Bread
+427,Eggs
+427,Milk
+427,Sugar
+428,Eggs
+428,Instant noodles
+428,Soft drink
+429,Eggs
+429,Lentils
+429,Mustard oil
+429,Rice
+429,Salt
+429,Turmeric
+430,Beaten rice
+430,Milk
+430,Sugar
+431,Detergent
+432,Soft drink
+433,Beaten rice
+433,Eggs
+433,Sugar
+433,Yoghurt
+434,Lentils
+434,Mustard oil
+434,Rice
+435,Beaten rice
+435,Butter
+435,Eggs
+436,Instant noodles
+436,Mustard oil
+436,Soft drink
+437,Eggs
+437,Instant noodles
+437,Tea
+438,Instant noodles
+438,Lentils
+438,Mustard oil
+438,Rice
+439,Instant noodles
+439,Milk
+439,Sugar
+439,Tea
+440,Potatoes
+440,Tomatoes
+441,Biscuits
+441,Sugar
+441,Tea
+442,Bread
+442,Butter
+442,Eggs
+442,Milk
+443,Beaten rice
+443,Biscuits
+443,Milk
+443,Salt
+443,Sugar
+443,Tea
+444,Biscuits
+444,Instant noodles
+444,Lentils
+444,Mustard oil
+444,Rice
+445,Crisps
+445,Instant noodles
+445,Milk
+445,Soft drink
+445,Tomatoes
+446,Lentils
+446,Rice
+446,Turmeric
+447,Eggs
+447,Mustard oil
+448,Lentils
+448,Mustard oil
+448,Onions
+448,Sugar
+448,Turmeric
+449,Mustard oil
+449,Rice
+449,Salt
+450,Bread
+450,Lentils
+450,Onions
+450,Potatoes
+450,Tomatoes
+451,Lentils
+451,Mustard oil
+451,Rice
+452,Soap
+452,Sugar
+453,Milk
+454,Eggs
+454,Instant noodles
+454,Yoghurt
+455,Eggs
+455,Instant noodles
+455,Mustard oil
+456,Onions
+456,Potatoes
+456,Tomatoes
+457,Crisps
+457,Eggs
+457,Instant noodles
+457,Milk
+457,Potatoes
+457,Soft drink
+458,Crisps
+459,Bread
+459,Detergent
+459,Eggs
+459,Milk
+460,Bread
+460,Eggs
+460,Tea
+461,Bread
+461,Butter
+461,Eggs
+461,Ghee
+461,Salt
+462,Detergent
+462,Mustard oil
+462,Shampoo
+462,Soap
+463,Biscuits
+463,Lentils
+463,Mustard oil
+463,Rice
+464,Bread
+464,Lentils
+464,Rice
+464,Salt
+464,Turmeric
+465,Milk
+465,Salt
+465,Sugar
+465,Tea
+466,Onions
+466,Potatoes
+466,Tomatoes
+467,Bread
+467,Butter
+467,Eggs
+467,Milk
+467,Mustard oil
+468,Instant noodles
+468,Mustard oil
+468,Rice
+468,Salt
+468,Soft drink
+469,Detergent
+469,Instant noodles
+469,Lentils
+469,Rice
+469,Salt
+470,Instant noodles
+471,Sugar
+472,Lentils
+472,Rice
+472,Turmeric
+473,Rice
+473,Salt
+473,Turmeric
+474,Bread
+474,Butter
+474,Eggs
+474,Yoghurt
+475,Milk
+476,Bread
+476,Butter
+476,Eggs
+476,Milk
+477,Lentils
+477,Mustard oil
+477,Turmeric
+478,Biscuits
+478,Detergent
+478,Milk
+478,Sugar
+479,Instant noodles
+479,Soft drink
+480,Lentils
+480,Mustard oil
+480,Sugar
+481,Mustard oil
+481,Rice
+481,Salt
+482,Bread
+482,Butter
+482,Instant noodles
+483,Instant noodles
+483,Onions
+484,Biscuits
+484,Bread
+484,Instant noodles
+484,Rice
+484,Sugar
+485,Crisps
+485,Eggs
+485,Instant noodles
+486,Sugar
+486,Tea
+487,Biscuits
+487,Milk
+487,Onions
+487,Potatoes
+487,Tomatoes
+488,Milk
+489,Onions
+489,Tomatoes
+490,Beaten rice
+490,Instant noodles
+490,Sugar
+490,Turmeric
+490,Yoghurt
+491,Rice
+491,Tea
+491,Turmeric
+492,Detergent
+492,Eggs
+492,Milk
+492,Shampoo
+492,Soap
+493,Biscuits
+493,Milk
+493,Sugar
+493,Tea
+494,Beaten rice
+494,Detergent
+494,Lentils
+494,Potatoes
+494,Shampoo
+494,Soap
+495,Beaten rice
+495,Biscuits
+496,Butter
+496,Potatoes
+496,Soft drink
+497,Detergent
+497,Soap
+498,Milk
+499,Lentils
+500,Instant noodles
+501,Onions
+501,Potatoes
+501,Soft drink
+501,Tomatoes
+502,Lentils
+502,Mustard oil
+502,Rice
+502,Salt
+502,Turmeric
+503,Instant noodles
+503,Rice
+503,Soft drink
+504,Onions
+504,Potatoes
+504,Shampoo
+504,Tomatoes
+505,Milk
+505,Sugar
+505,Tea
+506,Detergent
+506,Onions
+506,Potatoes
+507,Shampoo
+507,Soap
+508,Sugar
+508,Tea
+509,Bread
+509,Butter
+509,Soap
+510,Bread
+510,Crisps
+510,Mustard oil
+510,Rice
+511,Biscuits
+511,Crisps
+512,Beaten rice
+512,Biscuits
+512,Instant noodles
+512,Lentils
+512,Mustard oil
+512,Salt
+513,Eggs
+513,Onions
+513,Potatoes
+513,Tomatoes
+514,Biscuits
+514,Soft drink
+515,Beaten rice
+515,Rice
+515,Salt
+515,Sugar
+516,Crisps
+516,Eggs
+516,Instant noodles
+516,Potatoes
+517,Crisps
+518,Crisps
+518,Instant noodles
+518,Soft drink
+518,Sugar
+519,Onions
+519,Potatoes
+519,Tomatoes
+520,Bread
+520,Eggs
+520,Milk
+521,Lentils
+522,Lentils
+522,Mustard oil
+522,Rice
+523,Lentils
+523,Milk
+523,Rice
+523,Tomatoes
+524,Beaten rice
+524,Yoghurt
+525,Crisps
+525,Instant noodles
+525,Salt
+525,Soft drink
+526,Onions
+526,Potatoes
+526,Rice
+526,Tomatoes
+527,Lentils
+527,Onions
+527,Potatoes
+527,Tomatoes
+528,Bread
+528,Crisps
+528,Milk
+528,Rice
+528,Tomatoes
+529,Beaten rice
+529,Eggs
+529,Soap
+529,Yoghurt
+530,Detergent
+530,Eggs
+530,Potatoes
+530,Shampoo
+530,Soap
+531,Biscuits
+531,Instant noodles
+531,Milk
+531,Potatoes
+532,Lentils
+532,Soft drink
+533,Onions
+533,Potatoes
+534,Butter
+534,Instant noodles
+534,Soft drink
+535,Onions
+536,Bread
+536,Onions
+536,Potatoes
+536,Tomatoes
+537,Instant noodles
+537,Lentils
+537,Mustard oil
+537,Rice
+537,Salt
+538,Eggs
+538,Instant noodles
+538,Milk
+538,Tea
+539,Beaten rice
+539,Detergent
+539,Soap
+540,Crisps
+540,Instant noodles
+540,Soft drink
+541,Tea
+542,Crisps
+542,Potatoes
+542,Rice
+543,Bread
+543,Butter
+543,Eggs
+543,Soap
+544,Bread
+544,Butter
+544,Eggs
+545,Beaten rice
+545,Soft drink
+545,Yoghurt
+546,Biscuits
+546,Milk
+546,Rice
+547,Potatoes
+547,Tomatoes
+548,Onions
+548,Potatoes
+548,Tomatoes
+549,Biscuits
+549,Milk
+549,Sugar
+549,Tea
+550,Biscuits
+550,Milk
+550,Sugar
+551,Detergent
+551,Onions
+551,Potatoes
+551,Tomatoes
+552,Beaten rice
+552,Biscuits
+552,Eggs
+552,Mustard oil
+552,Yoghurt
+553,Bread
+553,Soft drink
+554,Onions
+554,Potatoes
+555,Biscuits
+555,Instant noodles
+555,Milk
+555,Tea
+556,Milk
+557,Onions
+557,Potatoes
+558,Lentils
+558,Mustard oil
+558,Rice
+558,Turmeric
+559,Onions
+559,Tomatoes
+560,Mustard oil
+560,Tomatoes
+561,Shampoo
+561,Soap
+562,Biscuits
+562,Bread
+562,Milk
+562,Sugar
+562,Tea
+562,Tomatoes
+563,Milk
+564,Eggs
+564,Lentils
+564,Rice
+564,Salt
+564,Soft drink
+564,Turmeric
+565,Biscuits
+565,Instant noodles
+565,Onions
+565,Sugar
+565,Tea
+565,Yoghurt
+566,Detergent
+566,Instant noodles
+566,Shampoo
+567,Detergent
+567,Soap
+568,Biscuits
+568,Milk
+568,Tea
+569,Eggs
+569,Instant noodles
+569,Soft drink
+570,Crisps
+570,Lentils
+571,Crisps
+571,Instant noodles
+571,Yoghurt
+572,Eggs
+572,Milk
+572,Rice
+572,Tea
+573,Milk
+573,Sugar
+573,Tea
+574,Onions
+574,Tomatoes
+575,Biscuits
+575,Sugar
+576,Eggs
+576,Potatoes
+576,Sugar
+576,Tea
+577,Beaten rice
+577,Eggs
+577,Mustard oil
+578,Milk
+578,Sugar
+579,Beaten rice
+579,Crisps
+579,Instant noodles
+579,Onions
+579,Yoghurt
+580,Onions
+580,Potatoes
+580,Tomatoes
+581,Ghee
+582,Biscuits
+582,Crisps
+582,Mustard oil
+582,Rice
+582,Salt
+582,Turmeric
+583,Milk
+584,Crisps
+584,Lentils
+584,Mustard oil
+584,Rice
+584,Turmeric
+585,Shampoo
+585,Soft drink
+586,Milk
+587,Biscuits
+587,Milk
+587,Sugar
+587,Tea
+588,Yoghurt
+589,Potatoes
+590,Detergent
+590,Eggs
+590,Lentils
+590,Mustard oil
+590,Rice
+590,Sugar
+591,Lentils
+591,Mustard oil
+591,Rice
+591,Salt
+592,Tea
+593,Milk
+594,Biscuits
+594,Bread
+594,Crisps
+594,Eggs
+594,Milk
+595,Instant noodles
+596,Biscuits
+596,Milk
+596,Onions
+596,Potatoes
+596,Soft drink
+596,Tomatoes
+597,Potatoes
+597,Sugar
+597,Tea
+598,Biscuits
+598,Milk
+598,Sugar
+598,Tea
+599,Beaten rice
+599,Biscuits
+599,Soft drink
+599,Tea
+600,Biscuits
+600,Butter
+600,Instant noodles
+600,Milk
+600,Rice
+600,Shampoo
+600,Sugar
+600,Tea
+601,Lentils
+601,Mustard oil
+601,Rice
+601,Turmeric
+602,Milk
+603,Bread
+603,Onions
+603,Salt
+603,Tomatoes
+604,Milk
+604,Sugar
+604,Tea
+604,Yoghurt
+605,Beaten rice
+605,Biscuits
+605,Soft drink
+605,Sugar
+606,Onions
+606,Salt
+606,Turmeric
+607,Biscuits
+607,Instant noodles
+607,Rice
+607,Turmeric
+608,Lentils
+608,Mustard oil
+608,Rice
+608,Salt
+609,Bread
+609,Eggs
+609,Lentils
+610,Lentils
+610,Onions
+610,Potatoes
+610,Tomatoes
+611,Crisps
+611,Yoghurt
+612,Beaten rice
+613,Shampoo
+613,Soap
+613,Soft drink
+614,Onions
+614,Tomatoes
+615,Beaten rice
+615,Onions
+615,Potatoes
+616,Onions
+616,Potatoes
+616,Tomatoes
+617,Milk
+617,Sugar
+618,Onions
+618,Rice
+618,Tomatoes
+619,Lentils
+619,Milk
+619,Mustard oil
+619,Rice
+619,Salt
+619,Tomatoes
+620,Bread
+620,Lentils
+620,Mustard oil
+620,Rice
+620,Salt
+620,Turmeric
+621,Lentils
+621,Mustard oil
+621,Rice
+621,Salt
+622,Lentils
+622,Mustard oil
+623,Crisps
+623,Instant noodles
+623,Soft drink
+623,Tea
+624,Instant noodles
+624,Soft drink
+625,Biscuits
+625,Milk
+625,Shampoo
+625,Tea
+626,Bread
+626,Butter
+626,Eggs
+626,Mustard oil
+626,Onions
+626,Soft drink
+627,Beaten rice
+627,Sugar
+627,Yoghurt
+628,Beaten rice
+628,Detergent
+628,Milk
+628,Shampoo
+628,Soap
+629,Milk
+629,Tomatoes
+630,Mustard oil
+630,Potatoes
+630,Rice
+630,Tomatoes
+630,Turmeric
+631,Milk
+632,Soft drink
+633,Lentils
+633,Mustard oil
+633,Rice
+634,Biscuits
+634,Lentils
+634,Mustard oil
+634,Rice
+634,Salt
+634,Turmeric
+635,Butter
+635,Eggs
+635,Milk
+635,Salt
+636,Potatoes
+636,Tomatoes
+637,Potatoes
+637,Soap
+638,Beaten rice
+638,Detergent
+638,Instant noodles
+638,Mustard oil
+639,Lentils
+639,Mustard oil
+639,Rice
+640,Instant noodles
+640,Onions
+641,Soap
+641,Sugar
+642,Biscuits
+642,Milk
+642,Sugar
+642,Yoghurt
+643,Eggs
+643,Onions
+643,Rice
+644,Tea
+645,Mustard oil
+646,Tomatoes
+647,Biscuits
+647,Milk
+647,Sugar
+647,Tea
+648,Bread
+648,Eggs
+649,Milk
+649,Mustard oil
+649,Rice
+649,Turmeric
+650,Onions
+651,Detergent
+651,Lentils
+651,Mustard oil
+651,Rice
+651,Salt
+652,Crisps
+652,Eggs
+652,Instant noodles
+652,Soft drink
+653,Bread
+653,Butter
+653,Eggs
+653,Salt
+654,Beaten rice
+654,Crisps
+654,Potatoes
+654,Yoghurt
+655,Bread
+655,Milk
+656,Biscuits
+656,Milk
+656,Sugar
+656,Tea
+657,Lentils
+657,Rice
+657,Salt
+657,Turmeric
+658,Lentils
+658,Mustard oil
+658,Rice
+658,Salt
+659,Crisps
+659,Instant noodles
+659,Soft drink
+660,Eggs
+660,Lentils
+660,Mustard oil
+660,Rice
+660,Turmeric
+661,Tomatoes
+662,Milk
+663,Instant noodles
+663,Lentils
+663,Milk
+663,Soft drink
+664,Milk
+664,Sugar
+665,Biscuits
+665,Lentils
+665,Mustard oil
+665,Potatoes
+665,Salt
+665,Turmeric
+666,Bread
+666,Eggs
+666,Potatoes
+667,Onions
+667,Shampoo
+667,Tea
+668,Lentils
+668,Rice
+669,Biscuits
+669,Milk
+669,Soft drink
+669,Sugar
+669,Tea
+670,Biscuits
+670,Instant noodles
+670,Milk
+670,Tea
+670,Tomatoes
+671,Crisps
+671,Rice
+671,Shampoo
+671,Sugar
+671,Tea
+672,Beaten rice
+672,Salt
+672,Sugar
+672,Yoghurt
+673,Rice
+673,Salt
+673,Turmeric
+673,Yoghurt
+674,Milk
+674,Onions
+674,Potatoes
+675,Bread
+675,Butter
+675,Eggs
+675,Instant noodles
+675,Potatoes
+676,Beaten rice
+677,Onions
+677,Rice
+677,Tomatoes
+678,Beaten rice
+678,Yoghurt
+679,Beaten rice
+679,Eggs
+679,Mustard oil
+679,Yoghurt
+680,Biscuits
+680,Bread
+680,Butter
+680,Instant noodles
+681,Bread
+682,Crisps
+682,Lentils
+682,Mustard oil
+682,Rice
+682,Tea
+683,Biscuits
+683,Rice
+683,Sugar
+683,Tea
+683,Turmeric
+684,Onions
+684,Potatoes
+684,Tomatoes
+685,Biscuits
+685,Tea
+686,Lentils
+686,Salt
+686,Soft drink
+686,Sugar
+686,Tea
+687,Beaten rice
+687,Onions
+687,Potatoes
+688,Bread
+688,Eggs
+688,Ghee
+688,Milk
+688,Shampoo
+689,Lentils
+689,Mustard oil
+689,Rice
+689,Salt
+690,Detergent
+690,Instant noodles
+690,Milk
+690,Onions
+691,Bread
+691,Sugar
+692,Bread
+692,Butter
+692,Milk
+693,Potatoes
+693,Rice
+694,Instant noodles
+694,Onions
+694,Potatoes
+694,Tomatoes
+695,Bread
+695,Crisps
+695,Instant noodles
+696,Beaten rice
+696,Instant noodles
+696,Potatoes
+696,Sugar
+696,Yoghurt
+697,Onions
+697,Potatoes
+697,Tomatoes
+698,Lentils
+698,Mustard oil
+698,Salt
+699,Crisps
+699,Eggs
+699,Instant noodles
+699,Soap
+700,Bread
+700,Crisps
+700,Milk
+700,Sugar
+700,Tea
+701,Beaten rice
+701,Biscuits
+701,Tomatoes
+701,Yoghurt
+702,Lentils
+702,Mustard oil
+703,Lentils
+703,Mustard oil
+703,Rice
+704,Onions
+704,Potatoes
+704,Tomatoes
+705,Instant noodles
+706,Eggs
+706,Instant noodles
+706,Soap
+707,Instant noodles
+707,Soft drink
+708,Onions
+709,Milk
+710,Lentils
+710,Mustard oil
+710,Rice
+710,Salt
+710,Turmeric
+711,Bread
+711,Instant noodles
+712,Biscuits
+712,Milk
+712,Rice
+712,Sugar
+713,Biscuits
+713,Milk
+713,Sugar
+713,Tea
+714,Onions
+714,Potatoes
+714,Tea
+714,Tomatoes
+715,Instant noodles
+716,Crisps
+716,Instant noodles
+716,Soft drink
+717,Mustard oil
+717,Rice
+717,Turmeric
+718,Beaten rice
+718,Butter
+718,Onions
+718,Sugar
+718,Yoghurt
+719,Beaten rice
+719,Bread
+719,Yoghurt
+720,Eggs
+720,Milk
+720,Mustard oil
+721,Bread
+721,Butter
+721,Eggs
+721,Turmeric
+722,Instant noodles
+723,Beaten rice
+723,Onions
+723,Potatoes
+723,Shampoo
+723,Tomatoes
+724,Lentils
+724,Mustard oil
+724,Rice
+724,Tea
+725,Bread
+725,Lentils
+725,Mustard oil
+725,Rice
+726,Onions
+726,Tomatoes
+727,Biscuits
+727,Eggs
+727,Milk
+727,Sugar
+727,Tea
+728,Crisps
+728,Potatoes
+728,Soft drink
+729,Bread
+729,Butter
+729,Lentils
+730,Eggs
+730,Instant noodles
+730,Milk
+730,Onions
+730,Soft drink
+731,Milk
+731,Rice
+731,Sugar
+731,Tea
+732,Beaten rice
+732,Bread
+732,Soap
+732,Tea
+732,Yoghurt
+733,Instant noodles
+733,Onions
+733,Potatoes
+733,Rice
+733,Tomatoes
+734,Biscuits
+734,Turmeric
+735,Mustard oil
+735,Rice
+735,Turmeric
+736,Crisps
+736,Lentils
+736,Mustard oil
+736,Rice
+736,Turmeric
+737,Lentils
+737,Mustard oil
+737,Rice
+738,Onions
+738,Tomatoes
+739,Milk
+739,Sugar
+739,Tea
+740,Biscuits
+740,Lentils
+741,Bread
+741,Lentils
+741,Mustard oil
+741,Rice
+741,Salt
+741,Soap
+742,Shampoo
+742,Soap
+743,Eggs
+743,Milk
+744,Milk
+744,Shampoo
+744,Sugar
+744,Tea
+744,Turmeric
+745,Bread
+745,Crisps
+745,Eggs
+745,Milk
+745,Rice
+746,Beaten rice
+746,Sugar
+746,Yoghurt
+747,Eggs
+747,Tomatoes
+748,Lentils
+748,Mustard oil
+748,Rice
+748,Salt
+748,Soap
+749,Onions
+749,Potatoes
+749,Tomatoes
+750,Instant noodles
+751,Bread
+751,Butter
+751,Shampoo
+751,Tomatoes
+752,Mustard oil
+752,Rice
+752,Soap
+752,Tomatoes
+753,Milk
+754,Crisps
+754,Lentils
+754,Mustard oil
+754,Rice
+754,Salt
+754,Sugar
+755,Biscuits
+755,Onions
+755,Potatoes
+755,Tomatoes
+756,Bread
+756,Crisps
+756,Eggs
+756,Onions
+757,Instant noodles
+758,Rice
+758,Tea
+759,Bread
+759,Eggs
+760,Detergent
+760,Shampoo
+760,Soap
+761,Crisps
+761,Instant noodles
+762,Instant noodles
+762,Lentils
+762,Mustard oil
+762,Salt
+762,Turmeric
+763,Bread
+763,Butter
+763,Eggs
+764,Biscuits
+764,Potatoes
+764,Sugar
+764,Tea
+765,Mustard oil
+765,Rice
+765,Salt
+765,Soap
+766,Biscuits
+766,Milk
+766,Sugar
+766,Tea
+767,Biscuits
+767,Milk
+767,Sugar
+767,Tea
+767,Yoghurt
+768,Biscuits
+768,Bread
+768,Eggs
+768,Tomatoes
+768,Turmeric
+769,Crisps
+769,Instant noodles
+769,Soft drink
+769,Tea
+770,Mustard oil
+771,Instant noodles
+771,Milk
+771,Rice
+771,Tea
+772,Bread
+772,Eggs
+773,Onions
+773,Potatoes
+773,Tomatoes
+774,Biscuits
+774,Milk
+774,Sugar
+774,Tea
+775,Biscuits
+775,Eggs
+775,Milk
+775,Potatoes
+775,Sugar
+775,Tea
+776,Biscuits
+776,Milk
+776,Tea
+777,Tomatoes
+778,Biscuits
+778,Butter
+778,Lentils
+779,Detergent
+780,Eggs
+781,Milk
+782,Beaten rice
+782,Lentils
+782,Milk
+782,Yoghurt
+783,Sugar
+783,Tea
+784,Potatoes
+784,Tomatoes
+785,Biscuits
+785,Milk
+785,Sugar
+785,Tea
+786,Soap
+787,Biscuits
+787,Eggs
+787,Sugar
+787,Tea
+788,Detergent
+789,Sugar
+789,Tea
+790,Eggs
+790,Lentils
+790,Mustard oil
+790,Rice
+791,Soft drink
+791,Sugar
+791,Tea
+792,Biscuits
+792,Eggs
+792,Milk
+792,Potatoes
+792,Tea
+793,Biscuits
+793,Bread
+793,Eggs
+793,Milk
+794,Biscuits
+794,Sugar
+795,Bread
+795,Eggs
+796,Bread
+796,Butter
+796,Eggs
+796,Milk
+796,Onions
+796,Potatoes
+797,Butter
+797,Eggs
+797,Milk
+797,Tomatoes
+798,Crisps
+798,Instant noodles
+798,Milk
+798,Soft drink
+799,Biscuits
+799,Milk
+799,Sugar
+800,Instant noodles
+800,Soft drink
+800,Tea
+801,Bread
+801,Eggs
+801,Milk
+802,Eggs
+802,Lentils
+802,Mustard oil
+802,Rice
+802,Salt
+802,Turmeric
+803,Instant noodles
+803,Lentils
+803,Mustard oil
+803,Rice
+803,Salt
+803,Turmeric
+804,Detergent
+804,Yoghurt
+805,Biscuits
+805,Milk
+805,Sugar
+805,Tea
+806,Lentils
+806,Mustard oil
+806,Rice
+806,Salt
+807,Biscuits
+807,Lentils
+807,Mustard oil
+808,Onions
+808,Tomatoes
+809,Rice
+809,Turmeric
+810,Onions
+810,Potatoes
+810,Tomatoes
+811,Beaten rice
+811,Salt
+811,Yoghurt
+812,Lentils
+812,Mustard oil
+812,Rice
+813,Lentils
+813,Milk
+813,Sugar
+814,Sugar
+815,Milk
+816,Milk
+816,Tea
+817,Salt
+817,Shampoo
+817,Soap
+818,Lentils
+818,Rice
+818,Tomatoes
+819,Beaten rice
+819,Mustard oil
+819,Potatoes
+819,Sugar
+820,Instant noodles
+820,Lentils
+820,Mustard oil
+820,Rice
+820,Soap
+820,Tomatoes
+821,Bread
+821,Lentils
+821,Mustard oil
+821,Rice
+822,Biscuits
+822,Crisps
+822,Instant noodles
+822,Tea
+823,Beaten rice
+823,Bread
+823,Milk
+823,Soap
+823,Turmeric
+823,Yoghurt
+824,Lentils
+824,Mustard oil
+824,Rice
+825,Beaten rice
+825,Butter
+825,Potatoes
+825,Rice
+825,Tea
+826,Bread
+826,Butter
+826,Milk
+826,Sugar
+827,Lentils
+827,Mustard oil
+827,Rice
+828,Biscuits
+828,Crisps
+828,Tea
+829,Lentils
+829,Shampoo
+829,Soap
+830,Biscuits
+830,Sugar
+831,Milk
+832,Milk
+832,Soft drink
+832,Sugar
+832,Tea
+832,Yoghurt
+833,Milk
+833,Mustard oil
+833,Rice
+834,Biscuits
+834,Milk
+834,Tea
+835,Milk
+835,Rice
+835,Sugar
+835,Tea
+836,Milk
+836,Sugar
+837,Tomatoes
+838,Onions
+838,Potatoes
+839,Detergent
+839,Ghee
+839,Rice
+839,Shampoo
+839,Soap
+840,Biscuits
+840,Lentils
+840,Sugar
+840,Tea
+840,Tomatoes
+841,Lentils
+841,Mustard oil
+841,Rice
+842,Biscuits
+842,Rice
+843,Eggs
+843,Onions
+843,Potatoes
+843,Tea
+843,Tomatoes
+844,Beaten rice
+844,Bread
+844,Butter
+845,Lentils
+845,Rice
+846,Instant noodles
+846,Soap
+847,Crisps
+847,Eggs
+847,Instant noodles
+848,Detergent
+848,Lentils
+848,Mustard oil
+848,Rice
+849,Milk
+850,Eggs
+850,Onions
+850,Potatoes
+850,Sugar
+850,Tomatoes
+851,Bread
+851,Eggs
+851,Milk
+851,Tea
+852,Bread
+853,Onions
+853,Potatoes
+853,Tomatoes
+854,Potatoes
+855,Biscuits
+855,Milk
+855,Sugar
+856,Lentils
+856,Milk
+856,Mustard oil
+856,Rice
+857,Potatoes
+858,Biscuits
+858,Milk
+858,Sugar
+858,Tomatoes
+859,Biscuits
+859,Milk
+859,Sugar
+859,Tea
+860,Beaten rice
+860,Milk
+860,Sugar
+861,Crisps
+861,Instant noodles
+861,Soft drink
+862,Biscuits
+862,Eggs
+862,Instant noodles
+862,Shampoo
+863,Mustard oil
+863,Rice
+863,Salt
+863,Soft drink
+863,Tea
+864,Bread
+865,Biscuits
+865,Milk
+865,Onions
+865,Rice
+865,Sugar
+865,Tea
+866,Biscuits
+866,Milk
+866,Onions
+866,Sugar
+867,Onions
+867,Potatoes
+868,Bread
+868,Instant noodles
+869,Crisps
+869,Ghee
+869,Instant noodles
+870,Instant noodles
+870,Mustard oil
+870,Shampoo
+870,Tomatoes
+871,Milk
+871,Sugar
+871,Tea
+872,Biscuits
+872,Eggs
+872,Onions
+872,Potatoes
+872,Tomatoes
+873,Detergent
+873,Sugar
+873,Tea
+874,Bread
+875,Detergent
+876,Detergent
+876,Instant noodles
+877,Milk
+878,Milk
+878,Rice
+878,Sugar
+878,Tea
+878,Turmeric
+878,Yoghurt
+879,Mustard oil
+879,Rice
+880,Lentils
+880,Potatoes
+880,Rice
+880,Salt
+881,Biscuits
+881,Milk
+881,Soap
+881,Sugar
+882,Lentils
+882,Rice
+883,Lentils
+883,Milk
+883,Mustard oil
+883,Rice
+884,Lentils
+884,Mustard oil
+884,Rice
+885,Lentils
+885,Mustard oil
+885,Rice
+885,Tea
+886,Biscuits
+886,Sugar
+886,Yoghurt
+887,Bread
+887,Milk
+887,Rice
+888,Milk
+888,Onions
+888,Potatoes
+888,Tomatoes
+889,Bread
+889,Butter
+889,Onions
+890,Onions
+890,Potatoes
+890,Sugar
+890,Tomatoes
+891,Biscuits
+891,Soap
+891,Tea
+891,Yoghurt
+892,Lentils
+892,Onions
+892,Sugar
+892,Tomatoes
+893,Milk
+893,Soap
+893,Sugar
+893,Tea
+894,Milk
+894,Salt
+894,Soft drink
+894,Sugar
+894,Tea
+894,Tomatoes
+895,Milk
+896,Beaten rice
+896,Biscuits
+896,Detergent
+896,Milk
+896,Sugar
+896,Tea
+897,Detergent
+897,Instant noodles
+897,Shampoo
+897,Soap
+898,Biscuits
+898,Onions
+898,Tomatoes
+899,Milk
+899,Sugar
+899,Tea
+900,Bread
+900,Butter
+900,Eggs
+900,Milk
+901,Lentils
+901,Rice
+901,Salt
+902,Beaten rice
+902,Milk
+902,Yoghurt
+903,Detergent
+903,Potatoes
+903,Tomatoes
+904,Lentils
+904,Mustard oil
+904,Rice
+904,Salt
+905,Milk
+905,Potatoes
+905,Sugar
+906,Mustard oil
+906,Onions
+906,Potatoes
+906,Tomatoes
+906,Yoghurt
+907,Biscuits
+907,Milk
+907,Sugar
+907,Tea
+907,Tomatoes
+908,Bread
+908,Milk
+908,Potatoes
+908,Salt
+909,Instant noodles
+910,Onions
+910,Potatoes
+911,Onions
+911,Potatoes
+912,Detergent
+912,Milk
+912,Soap
+913,Bread
+913,Eggs
+913,Onions
+913,Potatoes
+914,Butter
+914,Milk
+914,Onions
+915,Mustard oil
+915,Rice
+916,Mustard oil
+916,Onions
+916,Potatoes
+916,Tomatoes
+917,Tomatoes
+918,Lentils
+918,Rice
+918,Salt
+919,Bread
+919,Milk
+920,Biscuits
+920,Lentils
+920,Soap
+920,Sugar
+920,Tea
+921,Rice
+922,Salt
+923,Onions
+923,Potatoes
+923,Soft drink
+923,Tomatoes
+924,Bread
+924,Eggs
+925,Onions
+925,Tomatoes
+926,Lentils
+926,Rice
+926,Salt
+927,Beaten rice
+927,Bread
+927,Milk
+927,Potatoes
+928,Beaten rice
+928,Lentils
+928,Mustard oil
+928,Rice
+928,Salt
+928,Tomatoes
+929,Crisps
+929,Eggs
+929,Instant noodles
+929,Milk
+929,Salt
+930,Bread
+930,Eggs
+930,Instant noodles
+931,Lentils
+931,Mustard oil
+931,Rice
+932,Crisps
+932,Onions
+932,Potatoes
+932,Soft drink
+932,Tomatoes
+933,Bread
+933,Crisps
+933,Eggs
+933,Instant noodles
+933,Milk
+934,Biscuits
+934,Potatoes
+934,Tomatoes
+935,Lentils
+935,Mustard oil
+935,Rice
+935,Turmeric
+936,Onions
+936,Soft drink
+936,Sugar
+937,Detergent
+937,Milk
+937,Tea
+938,Bread
+938,Eggs
+939,Instant noodles
+939,Tea
+939,Tomatoes
+939,Yoghurt
+940,Eggs
+940,Yoghurt
+941,Crisps
+942,Milk
+942,Sugar
+942,Tea
+943,Milk
+943,Sugar
+943,Tea
+944,Milk
+944,Sugar
+945,Milk
+945,Rice
+945,Soap
+946,Detergent
+946,Eggs
+946,Milk
+946,Shampoo
+946,Soap
+947,Biscuits
+947,Bread
+947,Onions
+947,Soap
+947,Sugar
+948,Lentils
+948,Mustard oil
+948,Rice
+949,Biscuits
+949,Bread
+949,Butter
+949,Crisps
+949,Eggs
+949,Ghee
+949,Potatoes
+950,Lentils
+950,Mustard oil
+950,Rice
+950,Salt
+950,Turmeric
+951,Beaten rice
+951,Sugar
+951,Yoghurt
+952,Detergent
+952,Instant noodles
+952,Milk
+952,Sugar
+952,Tea
+953,Potatoes
+953,Tomatoes
+954,Eggs
+954,Lentils
+954,Rice
+955,Biscuits
+955,Milk
+955,Sugar
+955,Tea
+956,Lentils
+956,Onions
+956,Tomatoes
+957,Crisps
+957,Detergent
+957,Eggs
+957,Soft drink
+958,Milk
+959,Biscuits
+959,Bread
+959,Lentils
+959,Rice
+959,Salt
+960,Milk
+961,Bread
+961,Milk
+962,Lentils
+962,Soft drink
+963,Bread
+963,Potatoes
+963,Sugar
+964,Milk
+964,Potatoes
+964,Sugar
+964,Tea
+965,Detergent
+965,Eggs
+965,Shampoo
+966,Biscuits
+966,Milk
+966,Potatoes
+966,Tea
+967,Biscuits
+967,Eggs
+967,Potatoes
+967,Rice
+967,Turmeric
+968,Bread
+968,Butter
+968,Eggs
+969,Instant noodles
+969,Soft drink
+970,Lentils
+970,Mustard oil
+970,Potatoes
+970,Salt
+971,Milk
+972,Crisps
+972,Instant noodles
+972,Rice
+972,Soft drink
+973,Lentils
+973,Mustard oil
+973,Rice
+973,Turmeric
+974,Milk
+975,Biscuits
+975,Tea
+976,Bread
+976,Eggs
+977,Biscuits
+977,Sugar
+977,Tea
+978,Butter
+978,Lentils
+978,Onions
+978,Rice
+979,Bread
+979,Mustard oil
+979,Sugar
+980,Bread
+980,Butter
+980,Eggs
+980,Instant noodles
+980,Soft drink
+981,Bread
+981,Mustard oil
+981,Rice
+981,Salt
+982,Lentils
+982,Mustard oil
+982,Salt
+982,Sugar
+983,Biscuits
+983,Onions
+983,Potatoes
+983,Rice
+983,Soap
+983,Soft drink
+983,Tomatoes
+984,Biscuits
+984,Sugar
+984,Tea
+985,Milk
+985,Onions
+985,Potatoes
+985,Tomatoes
+986,Milk
+986,Onions
+986,Tomatoes
+987,Mustard oil
+987,Rice
+988,Milk
+988,Sugar
+988,Tea
+989,Ghee
+989,Yoghurt
+990,Detergent
+990,Lentils
+990,Rice
+990,Turmeric
+990,Yoghurt
+991,Bread
+991,Butter
+992,Crisps
+992,Eggs
+992,Instant noodles
+992,Soft drink
+993,Instant noodles
+993,Mustard oil
+993,Rice
+993,Yoghurt
+994,Biscuits
+994,Milk
+994,Sugar
+995,Potatoes
+995,Tomatoes
+996,Eggs
+997,Rice
+997,Soap
+998,Bread
+999,Milk
+1000,Milk
+1001,Lentils
+1001,Mustard oil
+1001,Rice
+1001,Salt
+1001,Turmeric
+1002,Milk
+1002,Onions
+1002,Potatoes
+1002,Tomatoes
+1003,Potatoes
+1004,Detergent
+1004,Shampoo
+1005,Bread
+1005,Eggs
+1006,Lentils
+1006,Mustard oil
+1006,Salt
+1007,Detergent
+1007,Eggs
+1007,Shampoo
+1007,Soap
+1008,Mustard oil
+1008,Rice
+1008,Tea
+1009,Biscuits
+1009,Bread
+1009,Milk
+1009,Sugar
+1009,Tea
+1010,Milk
+1010,Rice
+1011,Eggs
+1011,Onions
+1011,Potatoes
+1011,Tomatoes
+1012,Lentils
+1012,Onions
+1012,Potatoes
+1013,Onions
+1013,Potatoes
+1014,Bread
+1014,Eggs
+1014,Milk
+1015,Lentils
+1015,Mustard oil
+1016,Detergent
+1016,Shampoo
+1016,Soap
+1017,Bread
+1017,Eggs
+1017,Instant noodles
+1017,Turmeric
+1018,Lentils
+1018,Rice
+1018,Salt
+1018,Turmeric
+1019,Milk
+1020,Bread
+1020,Butter
+1020,Eggs
+1020,Milk
+1020,Soft drink
+1021,Shampoo
+1021,Soap
+1022,Onions
+1023,Bread
+1023,Butter
+1023,Eggs
+1024,Bread
+1024,Butter
+1024,Eggs
+1024,Instant noodles
+1024,Milk
+1024,Mustard oil
+1025,Lentils
+1025,Milk
+1025,Rice
+1025,Salt
+1025,Soap
+1025,Sugar
+1026,Detergent
+1026,Salt
+1026,Shampoo
+1026,Soap
+1027,Lentils
+1027,Rice
+1028,Onions
+1029,Milk
+1029,Onions
+1029,Potatoes
+1029,Tomatoes
+1030,Detergent
+1030,Shampoo
+1030,Soap
+1031,Instant noodles
+1031,Milk
+1031,Onions
+1031,Potatoes
+1031,Tomatoes
+1032,Shampoo
+1032,Soap
+1033,Lentils
+1033,Mustard oil
+1034,Milk
+1034,Tea
+1035,Lentils
+1035,Potatoes
+1035,Rice
+1035,Salt
+1036,Instant noodles
+1036,Soft drink
+1037,Lentils
+1037,Mustard oil
+1037,Rice
+1037,Soap
+1038,Milk
+1039,Onions
+1039,Potatoes
+1039,Tomatoes
+1040,Lentils
+1040,Mustard oil
+1040,Rice
+1040,Tomatoes
+1040,Yoghurt
+1041,Crisps
+1041,Eggs
+1041,Instant noodles
+1041,Soft drink
+1041,Tomatoes
+1042,Bread
+1042,Eggs
+1043,Biscuits
+1043,Instant noodles
+1043,Milk
+1043,Soft drink
+1043,Sugar
+1043,Tea
+1044,Lentils
+1044,Milk
+1044,Mustard oil
+1044,Salt
+1044,Tea
+1045,Biscuits
+1045,Detergent
+1045,Sugar
+1045,Tea
+1045,Tomatoes
+1046,Onions
+1046,Potatoes
+1046,Tomatoes
+1047,Bread
+1047,Butter
+1047,Eggs
+1048,Detergent
+1048,Salt
+1048,Soap
+1049,Biscuits
+1049,Eggs
+1049,Sugar
+1049,Tea
+1050,Sugar
+1050,Tea
+1051,Milk
+1052,Lentils
+1052,Mustard oil
+1052,Onions
+1052,Rice
+1052,Salt
+1053,Onions
+1053,Potatoes
+1053,Soft drink
+1054,Detergent
+1054,Onions
+1054,Shampoo
+1054,Soap
+1055,Milk
+1056,Crisps
+1056,Eggs
+1056,Instant noodles
+1056,Soft drink
+1057,Lentils
+1057,Tomatoes
+1058,Butter
+1058,Crisps
+1058,Eggs
+1059,Milk
+1060,Eggs
+1060,Instant noodles
+1061,Lentils
+1061,Mustard oil
+1061,Rice
+1061,Tea
+1062,Crisps
+1062,Instant noodles
+1063,Bread
+1063,Milk
+1063,Turmeric
+1064,Lentils
+1064,Mustard oil
+1064,Rice
+1064,Turmeric
+1065,Detergent
+1065,Lentils
+1065,Mustard oil
+1065,Rice
+1065,Turmeric
+1066,Bread
+1066,Butter
+1066,Eggs
+1066,Milk
+1067,Instant noodles
+1067,Onions
+1067,Potatoes
+1068,Milk
+1068,Soft drink
+1068,Sugar
+1068,Tea
+1069,Milk
+1070,Lentils
+1070,Milk
+1070,Mustard oil
+1070,Rice
+1071,Butter
+1071,Eggs
+1071,Lentils
+1071,Milk
+1072,Milk
+1073,Lentils
+1073,Onions
+1073,Rice
+1073,Soft drink
+1074,Milk
+1074,Onions
+1074,Potatoes
+1074,Tomatoes
+1075,Bread
+1075,Mustard oil
+1076,Crisps
+1076,Potatoes
+1076,Salt
+1077,Onions
+1077,Potatoes
+1078,Biscuits
+1078,Milk
+1078,Tea
+1078,Yoghurt
+1079,Milk
+1080,Biscuits
+1080,Soap
+1081,Lentils
+1081,Tomatoes
+1082,Bread
+1082,Butter
+1082,Crisps
+1083,Eggs
+1083,Instant noodles
+1083,Lentils
+1083,Soft drink
+1084,Milk
+1085,Sugar
+1085,Tea
+1085,Yoghurt
+1086,Milk
+1086,Onions
+1086,Sugar
+1086,Tea
+1087,Biscuits
+1087,Milk
+1087,Sugar
+1087,Tea
+1088,Instant noodles
+1088,Shampoo
+1088,Soft drink
+1089,Bread
+1089,Detergent
+1089,Milk
+1089,Tea
+1090,Bread
+1090,Detergent
+1090,Shampoo
+1090,Soap
+1091,Potatoes
+1091,Sugar
+1092,Milk
+1093,Detergent
+1093,Instant noodles
+1093,Milk
+1093,Sugar
+1093,Tea
+1094,Beaten rice
+1094,Yoghurt
+1095,Biscuits
+1095,Soft drink
+1095,Sugar
+1095,Tea
+1096,Lentils
+1096,Mustard oil
+1096,Rice
+1096,Salt
+1097,Milk
+1098,Milk
+1099,Detergent
+1099,Rice
+1099,Shampoo
+1099,Soap
+1100,Instant noodles
+1100,Soft drink
+1101,Biscuits
+1101,Detergent
+1101,Milk
+1101,Soap
+1102,Biscuits
+1102,Onions
+1103,Bread
+1103,Butter
+1103,Eggs
+1103,Instant noodles
+1104,Milk
+1105,Onions
+1105,Potatoes
+1105,Tomatoes
+1106,Biscuits
+1107,Biscuits
+1107,Milk
+1107,Sugar
+1107,Tea
+1108,Milk
+1108,Sugar
+1108,Tea
+1108,Tomatoes
+1109,Detergent
+1109,Soap
+1109,Sugar
+1109,Tea
+1109,Yoghurt
+1110,Biscuits
+1110,Milk
+1110,Tea
+1111,Biscuits
+1111,Milk
+1111,Salt
+1111,Tea
+1112,Beaten rice
+1112,Yoghurt
+1113,Crisps
+1113,Lentils
+1113,Mustard oil
+1113,Rice
+1113,Tomatoes
+1113,Turmeric
+1114,Detergent
+1115,Butter
+1115,Yoghurt
+1116,Onions
+1116,Potatoes
+1117,Beaten rice
+1117,Bread
+1117,Yoghurt
+1118,Bread
+1118,Crisps
+1118,Eggs
+1118,Instant noodles
+1118,Milk
+1118,Mustard oil
+1119,Beaten rice
+1119,Potatoes
+1119,Sugar
+1119,Yoghurt
+1120,Eggs
+1120,Lentils
+1120,Mustard oil
+1120,Salt
+1120,Turmeric
+1120,Yoghurt
+1121,Crisps
+1121,Detergent
+1121,Lentils
+1121,Mustard oil
+1121,Salt
+1121,Tomatoes
+1122,Crisps
+1122,Eggs
+1122,Instant noodles
+1122,Soft drink
+1123,Tea
+1124,Beaten rice
+1124,Yoghurt
+1125,Milk
+1126,Bread
+1126,Eggs
+1126,Salt
+1127,Salt
+1127,Shampoo
+1127,Soap
+1128,Mustard oil
+1128,Tomatoes
+1129,Lentils
+1129,Onions
+1129,Rice
+1129,Turmeric
+1130,Lentils
+1130,Rice
+1130,Salt
+1130,Turmeric
+1131,Mustard oil
+1131,Rice
+1131,Sugar
+1131,Turmeric
+1132,Biscuits
+1132,Instant noodles
+1132,Milk
+1132,Mustard oil
+1132,Sugar
+1132,Tea
+1133,Biscuits
+1133,Milk
+1133,Sugar
+1133,Tea
+1134,Detergent
+1134,Shampoo
+1134,Soap
+1135,Beaten rice
+1135,Milk
+1135,Sugar
+1136,Butter
+1136,Eggs
+1137,Biscuits
+1137,Mustard oil
+1137,Rice
+1138,Mustard oil
+1139,Crisps
+1139,Instant noodles
+1139,Soft drink
+1140,Instant noodles
+1140,Potatoes
+1140,Rice
+1140,Soft drink
+1141,Beaten rice
+1141,Potatoes
+1141,Rice
+1141,Tomatoes
+1142,Crisps
+1143,Detergent
+1143,Instant noodles
+1143,Soap
+1143,Yoghurt
+1144,Onions
+1144,Potatoes
+1144,Tomatoes
+1145,Beaten rice
+1145,Ghee
+1145,Lentils
+1145,Shampoo
+1145,Sugar
+1145,Tea
+1146,Lentils
+1146,Mustard oil
+1146,Salt
+1146,Turmeric
+1147,Bread
+1147,Lentils
+1147,Rice
+1148,Eggs
+1148,Instant noodles
+1149,Bread
+1149,Milk
+1150,Instant noodles
+1150,Rice
+1151,Bread
+1151,Butter
+1151,Eggs
+1152,Beaten rice
+1152,Eggs
+1152,Sugar
+1152,Yoghurt
+1153,Beaten rice
+1153,Instant noodles
+1153,Lentils
+1153,Mustard oil
+1153,Rice
+1154,Crisps
+1154,Instant noodles
+1154,Soft drink
+1155,Biscuits
+1155,Instant noodles
+1156,Lentils
+1156,Milk
+1156,Mustard oil
+1156,Rice
+1156,Yoghurt
+1157,Milk
+1157,Shampoo
+1157,Sugar
+1157,Tea
+1158,Biscuits
+1158,Milk
+1158,Mustard oil
+1158,Salt
+1158,Sugar
+1159,Soap
+1160,Onions
+1160,Potatoes
+1160,Tomatoes
+1161,Biscuits
+1161,Sugar
+1161,Tea
+1162,Potatoes
+1162,Tomatoes
+1163,Eggs
+1163,Sugar
+1163,Yoghurt
+1164,Lentils
+1164,Mustard oil
+1164,Rice
+1164,Tea
+1165,Beaten rice
+1165,Bread
+1165,Turmeric
+1165,Yoghurt
+1166,Milk
+1167,Beaten rice
+1168,Beaten rice
+1168,Sugar
+1168,Yoghurt
+1169,Bread
+1169,Butter
+1169,Eggs
+1169,Milk
+1170,Beaten rice
+1170,Milk
+1170,Sugar
+1170,Yoghurt
+1171,Lentils
+1171,Rice
+1171,Turmeric
+1172,Sugar
+1172,Tomatoes
+1173,Shampoo
+1173,Soap
+1173,Soft drink
+1174,Biscuits
+1174,Bread
+1174,Milk
+1175,Beaten rice
+1175,Milk
+1175,Sugar
+1175,Tea
+1176,Beaten rice
+1176,Bread
+1176,Milk
+1176,Potatoes
+1176,Sugar
+1176,Yoghurt
+1177,Biscuits
+1177,Sugar
+1177,Tea
+1178,Onions
+1178,Potatoes
+1178,Tomatoes
+1179,Milk
+1180,Bread
+1180,Butter
+1180,Eggs
+1180,Milk
+1181,Lentils
+1181,Mustard oil
+1181,Rice
+1181,Salt
+1181,Shampoo
+1182,Biscuits
+1182,Milk
+1182,Sugar
+1182,Tea
+1183,Salt
+1184,Detergent
+1184,Shampoo
+1184,Soap
+1185,Milk
+1185,Sugar
+1185,Tea
+1186,Eggs
+1187,Biscuits
+1187,Milk
+1187,Sugar
+1187,Tea
+1188,Bread
+1188,Milk
+1188,Rice
+1189,Bread
+1189,Butter
+1189,Eggs
+1189,Instant noodles
+1189,Turmeric
+1190,Lentils
+1190,Mustard oil
+1190,Rice
+1190,Salt
+1191,Beaten rice
+1191,Crisps
+1191,Instant noodles
+1191,Soft drink
+1192,Milk
+1192,Sugar
+1192,Tea
+1192,Tomatoes
+1193,Biscuits
+1193,Instant noodles
+1193,Soft drink
+1194,Tea
+1195,Soap
+1196,Potatoes
+1196,Sugar
+1197,Crisps
+1197,Eggs
+1197,Instant noodles
+1197,Potatoes
+1197,Soft drink
+1198,Instant noodles
+1198,Lentils
+1198,Mustard oil
+1198,Rice
+1198,Salt
+1199,Biscuits
+1199,Bread
+1199,Crisps
+1199,Instant noodles
+1199,Milk
+1200,Bread
+1200,Onions
+1201,Crisps
+1201,Eggs
+1201,Instant noodles
+1201,Milk
+1202,Onions
+1202,Potatoes
+1202,Salt
+1202,Tomatoes
+1203,Bread
+1203,Milk
+1203,Sugar
+1203,Yoghurt
+1204,Bread
+1204,Milk
+1205,Crisps
+1205,Onions
+1206,Milk
+1207,Potatoes
+1208,Salt
+1209,Instant noodles
+1209,Tea
+1210,Onions
+1210,Potatoes
+1210,Tomatoes
+1211,Bread
+1211,Eggs
+1211,Milk
+1211,Soft drink
+1212,Biscuits
+1212,Crisps
+1212,Eggs
+1212,Ghee
+1212,Salt
+1212,Soft drink
+1213,Milk
+1214,Lentils
+1214,Mustard oil
+1214,Salt
+1215,Milk
+1215,Mustard oil
+1215,Turmeric
+1216,Instant noodles
+1216,Potatoes
+1216,Salt
+1217,Instant noodles
+1217,Mustard oil
+1217,Soft drink
+1217,Sugar
+1217,Tea
+1218,Instant noodles
+1219,Biscuits
+1219,Milk
+1219,Sugar
+1219,Tea
+1220,Biscuits
+1220,Sugar
+1220,Tea
+1220,Tomatoes
+1220,Turmeric
+1221,Bread
+1221,Butter
+1221,Eggs
+1221,Sugar
+1222,Lentils
+1222,Mustard oil
+1222,Rice
+1222,Turmeric
+1223,Instant noodles
+1223,Milk
+1223,Potatoes
+1223,Shampoo
+1223,Soap
+1223,Yoghurt
+1224,Onions
+1225,Sugar
+1225,Tea
+1226,Milk
+1227,Biscuits
+1227,Milk
+1227,Soap
+1227,Sugar
+1227,Tea
+1228,Lentils
+1228,Mustard oil
+1229,Detergent
+1229,Eggs
+1229,Shampoo
+1230,Beaten rice
+1230,Biscuits
+1230,Milk
+1230,Sugar
+1230,Tea
+1231,Biscuits
+1231,Milk
+1231,Sugar
+1231,Tea
+1232,Eggs
+1232,Lentils
+1232,Mustard oil
+1232,Rice
+1232,Salt
+1233,Biscuits
+1233,Milk
+1233,Sugar
+1233,Tea
+1234,Detergent
+1234,Soap
+1235,Eggs
+1235,Potatoes
+1235,Turmeric
+1236,Lentils
+1236,Mustard oil
+1236,Rice
+1236,Turmeric
+1237,Biscuits
+1237,Crisps
+1237,Instant noodles
+1238,Beaten rice
+1238,Milk
+1238,Tea
+1239,Onions
+1239,Potatoes
+1239,Tomatoes
+1240,Beaten rice
+1240,Mustard oil
+1240,Sugar
+1240,Yoghurt
+1241,Bread
+1241,Eggs
+1241,Milk
+1242,Lentils
+1242,Mustard oil
+1242,Rice
+1242,Shampoo
+1242,Soft drink
+1242,Turmeric
+1243,Soft drink
+1244,Crisps
+1244,Instant noodles
+1244,Soap
+1244,Soft drink
+1245,Detergent
+1245,Shampoo
+1245,Soap
+1246,Lentils
+1246,Mustard oil
+1247,Bread
+1247,Potatoes
+1248,Lentils
+1248,Mustard oil
+1248,Turmeric
+1249,Onions
+1249,Potatoes
+1249,Rice
+1249,Tomatoes
+1249,Yoghurt
+1250,Bread
+1250,Eggs
+1251,Onions
+1251,Potatoes
+1252,Lentils
+1252,Mustard oil
+1253,Eggs
+1254,Biscuits
+1254,Milk
+1255,Milk
+1256,Crisps
+1256,Instant noodles
+1256,Soft drink
+1257,Butter
+1257,Eggs
+1258,Beaten rice
+1258,Tea
+1258,Yoghurt
+1259,Beaten rice
+1259,Butter
+1259,Onions
+1259,Potatoes
+1260,Bread
+1260,Milk
+1261,Mustard oil
+1261,Sugar
+1261,Tea
+1262,Biscuits
+1263,Bread
+1263,Milk
+1263,Mustard oil
+1263,Potatoes
+1263,Rice
+1263,Salt
+1264,Biscuits
+1264,Detergent
+1264,Sugar
+1265,Milk
+1266,Lentils
+1266,Milk
+1266,Rice
+1266,Salt
+1267,Butter
+1267,Lentils
+1267,Rice
+1267,Salt
+1267,Turmeric
+1268,Biscuits
+1268,Detergent
+1268,Milk
+1268,Shampoo
+1268,Sugar
+1268,Tea
+1269,Bread
+1269,Eggs
+1269,Sugar
+1270,Onions
+1270,Potatoes
+1270,Rice
+1271,Crisps
+1271,Lentils
+1271,Rice
+1271,Tomatoes
+1271,Turmeric
+1272,Onions
+1272,Potatoes
+1272,Tomatoes
+1273,Shampoo
+1273,Tomatoes
+1274,Milk
+1275,Eggs
+1275,Instant noodles
+1275,Salt
+1275,Soft drink
+1276,Lentils
+1276,Mustard oil
+1276,Rice
+1276,Salt
+1276,Turmeric
+1277,Biscuits
+1277,Lentils
+1277,Mustard oil
+1277,Rice
+1277,Soap
+1278,Beaten rice
+1278,Lentils
+1278,Mustard oil
+1278,Potatoes
+1278,Rice
+1278,Salt
+1278,Turmeric
+1279,Milk
+1279,Onions
+1279,Soft drink
+1280,Biscuits
+1280,Potatoes
+1280,Tomatoes
+1281,Butter
+1281,Mustard oil
+1281,Potatoes
+1281,Rice
+1281,Turmeric
+1282,Biscuits
+1282,Eggs
+1282,Onions
+1282,Rice
+1283,Bread
+1283,Butter
+1283,Eggs
+1283,Milk
+1283,Onions
+1283,Tea
+1284,Biscuits
+1284,Detergent
+1284,Shampoo
+1285,Instant noodles
+1285,Onions
+1285,Potatoes
+1285,Soft drink
+1285,Tea
+1286,Eggs
+1286,Onions
+1286,Potatoes
+1286,Sugar
+1286,Tomatoes
+1287,Eggs
+1287,Lentils
+1287,Mustard oil
+1287,Rice
+1287,Tea
+1288,Bread
+1288,Butter
+1288,Eggs
+1288,Milk
+1289,Mustard oil
+1289,Onions
+1289,Potatoes
+1289,Tomatoes
+1290,Bread
+1290,Butter
+1290,Eggs
+1290,Milk
+1290,Onions
+1291,Onions
+1291,Potatoes
+1291,Tomatoes
+1292,Lentils
+1292,Mustard oil
+1292,Salt
+1293,Beaten rice
+1293,Crisps
+1293,Potatoes
+1293,Yoghurt
+1294,Bread
+1294,Butter
+1294,Eggs
+1294,Milk
+1295,Crisps
+1295,Instant noodles
+1295,Soft drink
+1296,Instant noodles
+1297,Eggs
+1297,Instant noodles
+1297,Sugar
+1298,Beaten rice
+1298,Potatoes
+1298,Sugar
+1298,Tea
+1298,Yoghurt
+1299,Bread
+1299,Butter
+1299,Lentils
+1299,Tomatoes
+1300,Lentils
+1300,Mustard oil
+1300,Rice
+1300,Salt
+1300,Turmeric
+1301,Lentils
+1301,Mustard oil
+1301,Rice
+1301,Salt
+1302,Bread
+1302,Eggs
+1302,Instant noodles
+1302,Milk
+1303,Instant noodles
+1304,Eggs
+1304,Milk
+1304,Onions
+1304,Sugar
+1304,Tea
+1305,Milk
+1305,Potatoes
+1305,Shampoo
+1306,Crisps
+1306,Eggs
+1306,Instant noodles
+1306,Sugar
+1307,Mustard oil
+1307,Turmeric
+1308,Rice
+1308,Turmeric
+1309,Lentils
+1309,Milk
+1309,Sugar
+1309,Tea
+1310,Potatoes
+1310,Shampoo
+1311,Lentils
+1311,Rice
+1311,Salt
+1311,Sugar
+1311,Turmeric
+1312,Biscuits
+1312,Shampoo
+1313,Bread
+1313,Butter
+1313,Milk
+1314,Detergent
+1314,Lentils
+1314,Milk
+1315,Crisps
+1315,Eggs
+1315,Instant noodles
+1315,Soft drink
+1316,Lentils
+1316,Mustard oil
+1316,Turmeric
+1316,Yoghurt
+1317,Eggs
+1317,Lentils
+1318,Milk
+1319,Lentils
+1319,Milk
+1319,Potatoes
+1319,Tea
+1319,Tomatoes
+1320,Eggs
+1320,Lentils
+1320,Milk
+1320,Rice
+1321,Onions
+1321,Tomatoes
+1322,Bread
+1323,Onions
+1323,Potatoes
+1323,Soft drink
+1323,Sugar
+1323,Tomatoes
+1324,Biscuits
+1324,Crisps
+1324,Detergent
+1325,Bread
+1325,Eggs
+1325,Milk
+1326,Biscuits
+1326,Milk
+1326,Sugar
+1326,Tea
+1327,Biscuits
+1327,Milk
+1327,Yoghurt
+1328,Potatoes
+1328,Tomatoes
+1329,Bread
+1329,Lentils
+1329,Rice
+1329,Turmeric
+1330,Milk
+1331,Biscuits
+1331,Bread
+1331,Milk
+1331,Onions
+1331,Sugar
+1331,Tea
+1332,Biscuits
+1332,Potatoes
+1332,Sugar
+1332,Tea
+1333,Eggs
+1333,Onions
+1333,Potatoes
+1333,Tomatoes
+1334,Bread
+1334,Eggs
+1334,Milk
+1335,Biscuits
+1335,Butter
+1335,Milk
+1335,Potatoes
+1336,Lentils
+1336,Milk
+1336,Potatoes
+1336,Rice
+1336,Sugar
+1336,Tea
+1337,Detergent
+1337,Potatoes
+1337,Rice
+1338,Eggs
+1339,Mustard oil
+1339,Rice
+1339,Shampoo
+1340,Milk
+1340,Onions
+1340,Potatoes
+1340,Shampoo
+1341,Biscuits
+1342,Detergent
+1342,Shampoo
+1342,Soap
+1343,Milk
+1343,Tea
+1344,Lentils
+1345,Eggs
+1345,Onions
+1345,Potatoes
+1346,Biscuits
+1346,Milk
+1346,Sugar
+1346,Tea
+1347,Milk
+1348,Instant noodles
+1348,Onions
+1348,Potatoes
+1348,Tomatoes
+1349,Eggs
+1349,Lentils
+1349,Mustard oil
+1349,Rice
+1349,Salt
+1350,Beaten rice
+1350,Butter
+1350,Onions
+1350,Potatoes
+1350,Tea
+1351,Mustard oil
+1351,Onions
+1351,Potatoes
+1351,Tomatoes
+1352,Mustard oil
+1352,Rice
+1352,Salt
+1352,Tomatoes
+1353,Potatoes
+1353,Tomatoes
+1354,Crisps
+1354,Instant noodles
+1354,Shampoo
+1354,Soft drink
+1354,Sugar
+1355,Tomatoes
+1356,Lentils
+1356,Tomatoes
+1357,Milk
+1358,Milk
+1358,Sugar
+1358,Tea
+1359,Eggs
+1359,Milk
+1360,Biscuits
+1360,Instant noodles
+1360,Milk
+1360,Sugar
+1361,Crisps
+1361,Eggs
+1361,Instant noodles
+1361,Soft drink
+1362,Milk
+1362,Rice
+1362,Sugar
+1362,Tea
+1363,Onions
+1363,Potatoes
+1363,Tomatoes
+1364,Instant noodles
+1364,Milk
+1365,Crisps
+1365,Soft drink
+1366,Bread
+1366,Butter
+1366,Eggs
+1366,Milk
+1366,Soap
+1367,Bread
+1368,Beaten rice
+1368,Detergent
+1368,Milk
+1368,Sugar
+1368,Yoghurt
+1369,Milk
+1369,Sugar
+1370,Instant noodles
+1371,Bread
+1371,Eggs
+1371,Milk
+1371,Onions
+1372,Crisps
+1372,Lentils
+1372,Mustard oil
+1372,Rice
+1373,Detergent
+1373,Instant noodles
+1373,Onions
+1373,Potatoes
+1373,Tomatoes
+1373,Yoghurt
+1374,Milk
+1374,Sugar
+1374,Tomatoes
+1375,Biscuits
+1375,Tea
+1376,Crisps
+1376,Milk
+1377,Milk
+1378,Lentils
+1378,Mustard oil
+1378,Rice
+1378,Sugar
+1379,Onions
+1379,Potatoes
+1380,Instant noodles
+1381,Milk
+1381,Onions
+1381,Potatoes
+1381,Tomatoes
+1382,Instant noodles
+1382,Soft drink
+1382,Tea
+1383,Lentils
+1383,Mustard oil
+1383,Onions
+1383,Rice
+1383,Salt
+1383,Tea
+1384,Crisps
+1384,Eggs
+1384,Instant noodles
+1384,Potatoes
+1384,Soft drink
+1384,Sugar
+1384,Tea
+1385,Bread
+1385,Instant noodles
+1385,Rice
+1385,Soft drink
+1386,Beaten rice
+1386,Detergent
+1386,Shampoo
+1386,Soap
+1387,Biscuits
+1387,Tomatoes
+1388,Eggs
+1388,Onions
+1388,Potatoes
+1388,Sugar
+1389,Tomatoes
+1390,Lentils
+1390,Mustard oil
+1390,Rice
+1390,Turmeric
+1391,Onions
+1391,Potatoes
+1391,Tomatoes
+1392,Bread
+1392,Butter
+1392,Crisps
+1392,Milk
+1393,Lentils
+1393,Potatoes
+1393,Rice
+1393,Salt
+1394,Milk
+1395,Onions
+1395,Potatoes
+1395,Soap
+1395,Tomatoes
+1396,Onions
+1396,Potatoes
+1396,Tomatoes
+1397,Onions
+1397,Potatoes
+1397,Tomatoes
+1398,Potatoes
+1398,Rice
+1399,Lentils
+1399,Milk
+1399,Mustard oil
+1399,Rice
+1400,Milk
+1400,Sugar
+1400,Yoghurt
+1401,Lentils
+1401,Milk
+1401,Mustard oil
+1401,Rice
+1402,Detergent
+1402,Shampoo
+1402,Sugar
+1402,Tea
+1403,Milk
+1403,Rice
+1403,Salt
+1404,Beaten rice
+1404,Bread
+1404,Mustard oil
+1404,Yoghurt
+1405,Salt
+1405,Sugar
+1405,Yoghurt
+1406,Crisps
+1407,Bread
+1407,Eggs
+1407,Milk
+1408,Biscuits
+1409,Mustard oil
+1409,Rice
+1409,Salt
+1409,Shampoo
+1409,Yoghurt
+1410,Lentils
+1410,Mustard oil
+1410,Rice
+1411,Milk
+1411,Onions
+1411,Tomatoes
+1412,Lentils
+1412,Milk
+1412,Mustard oil
+1412,Rice
+1412,Salt
+1412,Turmeric
+1413,Lentils
+1413,Mustard oil
+1413,Rice
+1413,Turmeric
+1414,Beaten rice
+1414,Yoghurt
+1415,Lentils
+1416,Yoghurt
+1417,Milk
+1417,Sugar
+1418,Instant noodles
+1418,Salt
+1418,Soft drink
+1419,Detergent
+1419,Eggs
+1419,Instant noodles
+1419,Mustard oil
+1419,Soft drink
+1419,Turmeric
+1420,Rice
+1420,Salt
+1421,Milk
+1421,Sugar
+1421,Tea
+1421,Tomatoes
+1421,Turmeric
+1422,Lentils
+1422,Milk
+1422,Rice
+1422,Salt
+1422,Turmeric
+1423,Ghee
+1424,Potatoes
+1425,Beaten rice
+1425,Biscuits
+1425,Crisps
+1425,Lentils
+1425,Mustard oil
+1425,Rice
+1425,Soap
+1426,Bread
+1426,Butter
+1426,Eggs
+1427,Onions
+1427,Potatoes
+1427,Tomatoes
+1428,Crisps
+1428,Instant noodles
+1428,Mustard oil
+1428,Onions
+1428,Soft drink
+1428,Tomatoes
+1429,Onions
+1429,Potatoes
+1429,Sugar
+1429,Tomatoes
+1430,Biscuits
+1430,Milk
+1430,Potatoes
+1430,Rice
+1430,Soap
+1430,Sugar
+1430,Turmeric
+1431,Instant noodles
+1431,Soft drink
+1431,Tea
+1432,Lentils
+1433,Biscuits
+1433,Sugar
+1433,Tea
+1434,Biscuits
+1434,Sugar
+1434,Tea
+1435,Milk
+1435,Rice
+1436,Biscuits
+1436,Bread
+1436,Milk
+1436,Tea
+1437,Butter
+1437,Lentils
+1437,Mustard oil
+1438,Crisps
+1438,Instant noodles
+1439,Onions
+1439,Potatoes
+1440,Bread
+1440,Eggs
+1441,Rice
+1441,Turmeric
+1442,Butter
+1442,Shampoo
+1442,Sugar
+1443,Lentils
+1443,Rice
+1443,Shampoo
+1444,Detergent
+1444,Instant noodles
+1444,Milk
+1444,Sugar
+1444,Tea
+1445,Crisps
+1445,Eggs
+1445,Instant noodles
+1445,Lentils
+1446,Butter
+1446,Mustard oil
+1446,Onions
+1446,Potatoes
+1446,Tomatoes
+1447,Milk
+1448,Sugar
+1448,Yoghurt
+1449,Onions
+1450,Mustard oil
+1450,Rice
+1450,Salt
+1450,Tomatoes
+1451,Beaten rice
+1452,Lentils
+1452,Potatoes
+1452,Rice
+1452,Salt
+1453,Milk
+1454,Mustard oil
+1455,Milk
+1455,Potatoes
+1455,Shampoo
+1455,Soap
+1456,Crisps
+1456,Eggs
+1456,Soft drink
+1457,Milk
+1457,Rice
+1457,Tea
+1457,Yoghurt
+1458,Bread
+1458,Butter
+1458,Instant noodles
+1459,Instant noodles
+1459,Yoghurt
+1460,Butter
+1460,Eggs
+1461,Biscuits
+1461,Lentils
+1461,Onions
+1461,Potatoes
+1461,Tomatoes
+1462,Milk
+1462,Shampoo
+1462,Soap
+1463,Milk
+1463,Onions
+1463,Potatoes
+1463,Tomatoes
+1464,Biscuits
+1464,Milk
+1464,Sugar
+1464,Tea
+1465,Crisps
+1465,Instant noodles
+1465,Soft drink
+1466,Soap
+1467,Detergent
+1467,Rice
+1467,Shampoo
+1467,Soap
+1468,Milk
+1469,Milk
+1470,Potatoes
+1470,Tomatoes
+1471,Detergent
+1472,Potatoes
+1472,Yoghurt
+1473,Biscuits
+1473,Mustard oil
+1473,Sugar
+1474,Beaten rice
+1474,Instant noodles
+1474,Potatoes
+1474,Sugar
+1474,Turmeric
+1474,Yoghurt
+1475,Onions
+1475,Potatoes
+1475,Tomatoes
+1475,Turmeric
+1476,Milk
+1477,Detergent
+1477,Shampoo
+1477,Soap
+1478,Lentils
+1478,Mustard oil
+1478,Rice
+1478,Sugar
+1479,Bread
+1479,Milk
+1479,Onions
+1479,Potatoes
+1479,Tomatoes
+1480,Onions
+1480,Tomatoes
+1481,Rice
+1482,Eggs
+1482,Soft drink
+1483,Eggs
+1483,Instant noodles
+1483,Salt
+1483,Soft drink
+1484,Yoghurt
+1485,Mustard oil
+1486,Crisps
+1486,Lentils
+1486,Mustard oil
+1486,Rice
+1487,Biscuits
+1487,Butter
+1487,Crisps
+1487,Instant noodles
+1487,Tea
+1488,Lentils
+1488,Mustard oil
+1488,Rice
+1489,Crisps
+1489,Eggs
+1489,Instant noodles
+1489,Onions
+1489,Soft drink
+1490,Beaten rice
+1490,Bread
+1490,Lentils
+1490,Tea
+1490,Yoghurt
+1491,Bread
+1491,Tomatoes
+1492,Crisps
+1492,Eggs
+1492,Tea
+1493,Biscuits
+1493,Crisps
+1493,Eggs
+1493,Instant noodles
+1493,Soft drink
+1494,Detergent
+1494,Eggs
+1494,Shampoo
+1494,Soap
+1495,Onions
+1495,Potatoes
+1495,Tomatoes
+1496,Lentils
+1496,Onions
+1496,Rice
+1496,Salt
+1497,Bread
+1497,Butter
+1497,Milk
+1498,Milk
+1498,Onions
+1498,Potatoes
+1498,Tomatoes
+1499,Lentils
+1499,Milk
+1499,Mustard oil
+1499,Turmeric
+1500,Crisps
+1501,Tomatoes
+1502,Milk
+1502,Sugar
+1502,Tea
+1502,Tomatoes
+1503,Onions
+1503,Potatoes
+1503,Tomatoes
+1504,Eggs
+1504,Lentils
+1504,Rice
+1504,Salt
+1504,Turmeric
+1505,Lentils
+1505,Rice
+1505,Salt
+1505,Tomatoes
+1506,Crisps
+1506,Eggs
+1506,Milk
+1506,Sugar
+1506,Tea
+1507,Bread
+1507,Butter
+1508,Potatoes
+1508,Shampoo
+1508,Soap
+1509,Instant noodles
+1509,Soft drink
+1510,Eggs
+1510,Instant noodles
+1510,Lentils
+1510,Soft drink
+1511,Eggs
+1512,Milk
+1512,Potatoes
+1513,Biscuits
+1513,Milk
+1513,Sugar
+1513,Tea
+1514,Instant noodles
+1514,Lentils
+1514,Mustard oil
+1515,Beaten rice
+1515,Sugar
+1516,Lentils
+1516,Rice
+1516,Salt
+1516,Turmeric
+1517,Onions
+1517,Potatoes
+1517,Tomatoes
+1518,Beaten rice
+1518,Onions
+1518,Yoghurt
+1519,Bread
+1519,Lentils
+1519,Mustard oil
+1519,Rice
+1520,Lentils
+1520,Mustard oil
+1520,Rice
+1520,Salt
+1520,Tomatoes
+1520,Turmeric
+1521,Bread
+1521,Butter
+1521,Eggs
+1521,Milk
+1522,Bread
+1522,Eggs
+1522,Milk
+1522,Potatoes
+1523,Biscuits
+1523,Lentils
+1523,Milk
+1523,Sugar
+1523,Tea
+1523,Turmeric
+1524,Onions
+1524,Potatoes
+1524,Soap
+1525,Instant noodles
+1525,Mustard oil
+1525,Onions
+1525,Potatoes
+1525,Tomatoes
+1526,Bread
+1526,Detergent
+1526,Instant noodles
+1527,Onions
+1528,Biscuits
+1528,Rice
+1528,Soft drink
+1529,Lentils
+1529,Milk
+1529,Mustard oil
+1529,Rice
+1529,Salt
+1529,Tea
+1530,Bread
+1530,Butter
+1530,Potatoes
+1531,Instant noodles
+1531,Lentils
+1531,Onions
+1531,Salt
+1531,Turmeric
+1532,Onions
+1532,Potatoes
+1532,Salt
+1532,Yoghurt
+1533,Crisps
+1533,Instant noodles
+1534,Bread
+1534,Butter
+1534,Lentils
+1534,Milk
+1535,Rice
+1535,Salt
+1535,Soap
+1536,Milk
+1536,Mustard oil
+1536,Rice
+1537,Milk
+1538,Bread
+1538,Crisps
+1538,Onions
+1538,Soft drink
+1539,Milk
+1540,Crisps
+1540,Eggs
+1540,Rice
+1541,Instant noodles
+1541,Soft drink
+1541,Tea
+1542,Bread
+1542,Shampoo
+1542,Soap
+1542,Soft drink
+1543,Onions
+1543,Potatoes
+1544,Biscuits
+1544,Milk
+1544,Sugar
+1544,Tea
+1545,Biscuits
+1545,Milk
+1545,Sugar
+1546,Lentils
+1546,Mustard oil
+1546,Rice
+1546,Turmeric
+1547,Biscuits
+1547,Ghee
+1547,Milk
+1547,Sugar
+1547,Tea
+1548,Rice
+1549,Crisps
+1549,Instant noodles
+1550,Instant noodles
+1550,Rice
+1550,Soft drink
+1551,Biscuits
+1551,Milk
+1551,Sugar
+1552,Eggs
+1552,Lentils
+1552,Mustard oil
+1552,Rice
+1552,Salt
+1553,Milk
+1553,Sugar
+1553,Tea
+1554,Butter
+1554,Milk
+1554,Sugar
+1554,Tea
+1555,Biscuits
+1555,Milk
+1555,Sugar
+1555,Tea
+1556,Lentils
+1556,Mustard oil
+1556,Rice
+1556,Shampoo
+1557,Bread
+1557,Butter
+1557,Eggs
+1557,Milk
+1557,Soft drink
+1558,Lentils
+1558,Milk
+1558,Mustard oil
+1558,Rice
+1558,Salt
+1559,Bread
+1559,Milk
+1559,Tea
+1560,Lentils
+1560,Mustard oil
+1560,Rice
+1560,Salt
+1560,Tomatoes
+1561,Biscuits
+1561,Eggs
+1561,Milk
+1561,Potatoes
+1561,Sugar
+1562,Bread
+1562,Eggs
+1562,Milk
+1563,Soap
+1564,Butter
+1565,Milk
+1565,Sugar
+1565,Tea
+1566,Biscuits
+1566,Milk
+1566,Sugar
+1566,Tea
+1566,Turmeric
+1567,Potatoes
+1567,Soft drink
+1567,Tomatoes
+1568,Lentils
+1568,Rice
+1569,Crisps
+1569,Instant noodles
+1569,Mustard oil
+1569,Soft drink
+1569,Yoghurt
+1570,Milk
+1570,Potatoes
+1571,Milk
+1572,Lentils
+1572,Mustard oil
+1572,Rice
+1572,Soap
+1573,Onions
+1573,Potatoes
+1573,Rice
+1573,Soap
+1573,Soft drink
+1574,Lentils
+1574,Rice
+1574,Sugar
+1574,Turmeric
+1575,Lentils
+1575,Mustard oil
+1575,Rice
+1575,Soft drink
+1576,Sugar
+1576,Tomatoes
+1577,Instant noodles
+1577,Potatoes
+1578,Beaten rice
+1578,Sugar
+1578,Yoghurt
+1579,Biscuits
+1579,Ghee
+1579,Milk
+1579,Rice
+1579,Sugar
+1579,Tea
+1579,Tomatoes
+1580,Beaten rice
+1580,Milk
+1580,Sugar
+1580,Tea
+1581,Instant noodles
+1582,Biscuits
+1582,Eggs
+1582,Milk
+1582,Sugar
+1582,Tea
+1583,Bread
+1583,Onions
+1583,Potatoes
+1583,Tomatoes
+1584,Beaten rice
+1584,Instant noodles
+1584,Milk
+1584,Sugar
+1585,Bread
+1585,Tea
+1586,Onions
+1586,Potatoes
+1586,Soap
+1586,Tomatoes
+1587,Milk
+1588,Crisps
+1588,Instant noodles
+1588,Soft drink
+1589,Beaten rice
+1589,Instant noodles
+1590,Beaten rice
+1590,Mustard oil
+1590,Sugar
+1590,Yoghurt
+1591,Biscuits
+1591,Sugar
+1591,Tea
+1592,Bread
+1592,Eggs
+1592,Milk
+1593,Milk
+1593,Shampoo
+1594,Crisps
+1594,Milk
+1595,Biscuits
+1595,Sugar
+1595,Tea
+1596,Lentils
+1596,Milk
+1596,Mustard oil
+1596,Rice
+1596,Salt
+1596,Sugar
+1596,Tea
+1597,Bread
+1597,Eggs
+1598,Bread
+1598,Milk
+1599,Bread
+1599,Sugar
+1599,Tea
+1599,Yoghurt
+1600,Butter
+1600,Crisps
+1600,Eggs
+1600,Milk
+1601,Soap
+1602,Milk
+1602,Sugar
+1602,Tea
+1603,Lentils
+1603,Mustard oil
+1603,Salt
+1603,Turmeric
+1604,Onions
+1604,Tomatoes
+1604,Yoghurt
+1605,Lentils
+1605,Mustard oil
+1605,Rice
+1606,Milk
+1606,Sugar
+1606,Tea
+1607,Lentils
+1607,Onions
+1607,Potatoes
+1607,Tomatoes
+1608,Sugar
+1608,Yoghurt
+1609,Detergent
+1609,Milk
+1609,Shampoo
+1609,Soap
+1610,Biscuits
+1610,Mustard oil
+1610,Sugar
+1611,Onions
+1611,Potatoes
+1611,Soft drink
+1612,Bread
+1612,Butter
+1612,Eggs
+1612,Milk
+1613,Biscuits
+1613,Milk
+1613,Onions
+1613,Sugar
+1614,Yoghurt
+1615,Bread
+1615,Eggs
+1615,Milk
+1615,Tea
+1616,Biscuits
+1616,Turmeric
+1617,Crisps
+1617,Potatoes
+1617,Soft drink
+1618,Potatoes
+1618,Tomatoes
+1619,Beaten rice
+1619,Crisps
+1619,Eggs
+1619,Onions
+1619,Tea
+1620,Ghee
+1620,Milk
+1620,Sugar
+1620,Tea
+1621,Sugar
+1622,Potatoes
+1622,Rice
+1623,Crisps
+1623,Detergent
+1623,Soap
+1624,Biscuits
+1624,Instant noodles
+1624,Mustard oil
+1624,Sugar
+1625,Instant noodles
+1625,Lentils
+1625,Mustard oil
+1625,Rice
+1625,Salt
+1625,Turmeric
+1626,Eggs
+1626,Salt
+1626,Sugar
+1626,Turmeric
+1627,Beaten rice
+1627,Bread
+1627,Sugar
+1628,Bread
+1628,Butter
+1628,Eggs
+1628,Lentils
+1629,Biscuits
+1629,Bread
+1629,Butter
+1629,Milk
+1630,Lentils
+1630,Mustard oil
+1630,Rice
+1631,Bread
+1631,Eggs
+1631,Lentils
+1632,Lentils
+1632,Onions
+1632,Potatoes
+1633,Detergent
+1633,Shampoo
+1634,Crisps
+1634,Detergent
+1635,Onions
+1635,Potatoes
+1636,Lentils
+1636,Mustard oil
+1636,Rice
+1636,Salt
+1637,Eggs
+1637,Soft drink
+1637,Sugar
+1638,Onions
+1638,Tomatoes
+1639,Butter
+1639,Instant noodles
+1639,Milk
+1639,Soap
+1640,Onions
+1640,Potatoes
+1641,Biscuits
+1641,Milk
+1641,Sugar
+1642,Crisps
+1642,Instant noodles
+1643,Crisps
+1644,Crisps
+1644,Instant noodles
+1644,Soft drink
+1645,Lentils
+1645,Mustard oil
+1645,Onions
+1645,Rice
+1645,Shampoo
+1645,Turmeric
+1645,Yoghurt
+1646,Lentils
+1646,Mustard oil
+1646,Rice
+1647,Onions
+1647,Potatoes
+1647,Rice
+1647,Shampoo
+1647,Tomatoes
+1648,Milk
+1649,Instant noodles
+1649,Potatoes
+1649,Sugar
+1650,Eggs
+1650,Instant noodles
+1650,Mustard oil
+1650,Rice
+1651,Crisps
+1651,Lentils
+1651,Potatoes
+1651,Rice
+1651,Salt
+1652,Biscuits
+1652,Onions
+1653,Detergent
+1653,Shampoo
+1653,Tomatoes
+1654,Onions
+1654,Potatoes
+1654,Tomatoes
+1655,Milk
+1655,Tea
+1655,Yoghurt
+1656,Detergent
+1656,Milk
+1656,Shampoo
+1656,Soap
+1656,Tomatoes
+1657,Lentils
+1657,Milk
+1657,Rice
+1657,Tea
+1658,Biscuits
+1658,Milk
+1658,Onions
+1658,Salt
+1658,Sugar
+1658,Tea
+1659,Crisps
+1659,Lentils
+1659,Mustard oil
+1659,Rice
+1659,Soft drink
+1659,Turmeric
+1660,Crisps
+1660,Instant noodles
+1660,Soft drink
+1661,Onions
+1661,Tomatoes
+1662,Bread
+1662,Onions
+1663,Detergent
+1663,Shampoo
+1664,Butter
+1664,Lentils
+1664,Mustard oil
+1664,Rice
+1664,Salt
+1665,Bread
+1665,Butter
+1665,Milk
+1665,Tomatoes
+1666,Onions
+1666,Potatoes
+1666,Tea
+1666,Tomatoes
+1667,Bread
+1667,Eggs
+1667,Salt
+1667,Shampoo
+1668,Bread
+1668,Butter
+1668,Detergent
+1668,Eggs
+1668,Milk
+1669,Beaten rice
+1669,Lentils
+1669,Mustard oil
+1669,Rice
+1670,Instant noodles
+1670,Soft drink
+1671,Biscuits
+1671,Eggs
+1671,Mustard oil
+1671,Shampoo
+1671,Soap
+1671,Tea
+1672,Eggs
+1672,Tea
+1673,Crisps
+1673,Instant noodles
+1673,Soft drink
+1673,Tea
+1674,Onions
+1674,Shampoo
+1675,Milk
+1675,Onions
+1675,Potatoes
+1675,Soap
+1675,Tomatoes
+1676,Lentils
+1676,Mustard oil
+1676,Rice
+1676,Salt
+1677,Biscuits
+1677,Milk
+1677,Sugar
+1677,Tea
+1678,Milk
+1679,Biscuits
+1679,Sugar
+1679,Tea
+1680,Lentils
+1680,Mustard oil
+1680,Rice
+1680,Soft drink
+1681,Lentils
+1681,Milk
+1681,Mustard oil
+1681,Rice
+1681,Turmeric
+1682,Biscuits
+1682,Eggs
+1682,Milk
+1682,Potatoes
+1682,Sugar
+1683,Mustard oil
+1683,Rice
+1683,Salt
+1683,Turmeric
+1684,Bread
+1684,Eggs
+1685,Eggs
+1685,Instant noodles
+1685,Mustard oil
+1686,Potatoes
+1686,Soap
+1687,Lentils
+1687,Mustard oil
+1687,Rice
+1687,Salt
+1687,Tea
+1688,Detergent
+1688,Shampoo
+1689,Bread
+1689,Lentils
+1689,Mustard oil
+1689,Rice
+1689,Soap
+1689,Turmeric
+1690,Sugar
+1691,Detergent
+1691,Lentils
+1691,Mustard oil
+1691,Onions
+1691,Rice
+1691,Salt
+1692,Yoghurt
+1693,Onions
+1693,Potatoes
+1693,Tomatoes
+1694,Sugar
+1695,Bread
+1695,Butter
+1695,Eggs
+1695,Milk
+1696,Bread
+1696,Eggs
+1697,Eggs
+1697,Lentils
+1697,Rice
+1698,Lentils
+1698,Rice
+1698,Salt
+1698,Tomatoes
+1699,Milk
+1699,Sugar
+1699,Tea
+1699,Tomatoes
+1700,Detergent
+1700,Milk
+1700,Soap
+1700,Tea
+1701,Milk
+1702,Detergent
+1702,Instant noodles
+1702,Tea
+1703,Biscuits
+1703,Lentils
+1703,Mustard oil
+1703,Rice
+1703,Turmeric
+1704,Instant noodles
+1704,Rice
+1704,Tea
+1705,Lentils
+1705,Mustard oil
+1705,Rice
+1705,Salt
+1706,Lentils
+1706,Rice
+1706,Salt
+1706,Sugar
+1707,Onions
+1708,Detergent
+1708,Shampoo
+1708,Soap
+1708,Sugar
+1708,Tomatoes
+1709,Crisps
+1709,Instant noodles
+1709,Onions
+1709,Soft drink
+1710,Instant noodles
+1710,Mustard oil
+1710,Rice
+1710,Turmeric
+1711,Biscuits
+1711,Milk
+1711,Onions
+1711,Sugar
+1711,Tea
+1712,Biscuits
+1712,Eggs
+1712,Milk
+1712,Tea
+1713,Crisps
+1713,Eggs
+1713,Instant noodles
+1713,Soft drink
+1714,Eggs
+1714,Mustard oil
+1714,Rice
+1715,Beaten rice
+1715,Butter
+1715,Crisps
+1715,Instant noodles
+1715,Soft drink
+1716,Biscuits
+1716,Milk
+1716,Sugar
+1716,Tea
+1717,Tomatoes
+1718,Beaten rice
+1718,Salt
+1718,Sugar
+1719,Eggs
+1720,Butter
+1720,Instant noodles
+1720,Salt
+1721,Milk
+1721,Sugar
+1721,Tea
+1722,Detergent
+1722,Mustard oil
+1722,Shampoo
+1722,Soap
+1723,Instant noodles
+1723,Soap
+1723,Turmeric
+1724,Crisps
+1725,Lentils
+1725,Mustard oil
+1725,Rice
+1725,Soap
+1726,Bread
+1726,Butter
+1726,Eggs
+1726,Milk
+1726,Rice
+1727,Lentils
+1727,Mustard oil
+1727,Rice
+1727,Turmeric
+1727,Yoghurt
+1728,Milk
+1729,Milk
+1729,Soap
+1729,Sugar
+1729,Tea
+1730,Crisps
+1730,Instant noodles
+1730,Soap
+1731,Onions
+1731,Potatoes
+1731,Tomatoes
+1732,Bread
+1732,Eggs
+1732,Instant noodles
+1732,Lentils
+1732,Mustard oil
+1732,Rice
+1732,Salt
+1733,Milk
+1733,Sugar
+1734,Biscuits
+1734,Potatoes
+1734,Tomatoes
+1735,Bread
+1735,Milk
+1736,Shampoo
+1736,Soft drink
+1737,Detergent
+1737,Eggs
+1738,Milk
+1739,Detergent
+1739,Soap
+1740,Biscuits
+1740,Lentils
+1740,Mustard oil
+1740,Rice
+1740,Salt
+1740,Shampoo
+1741,Eggs
+1741,Lentils
+1741,Mustard oil
+1741,Rice
+1741,Salt
+1742,Onions
+1742,Potatoes
+1743,Beaten rice
+1743,Lentils
+1743,Onions
+1743,Potatoes
+1743,Tomatoes
+1744,Biscuits
+1744,Milk
+1744,Sugar
+1744,Tea
+1745,Potatoes
+1745,Tomatoes
+1746,Bread
+1746,Milk
+1747,Milk
+1748,Biscuits
+1748,Crisps
+1748,Lentils
+1748,Rice
+1748,Salt
+1748,Turmeric
+1749,Detergent
+1749,Soap
+1750,Sugar
+1750,Tea
+1751,Milk
+1751,Soap
+1752,Instant noodles
+1752,Soft drink
+1753,Lentils
+1754,Beaten rice
+1754,Onions
+1754,Shampoo
+1755,Biscuits
+1755,Bread
+1755,Eggs
+1755,Lentils
+1755,Onions
+1755,Potatoes
+1755,Tomatoes
+1756,Milk
+1757,Eggs
+1757,Lentils
+1757,Rice
+1757,Salt
+1757,Yoghurt
+1758,Soft drink
+1759,Eggs
+1759,Onions
+1760,Onions
+1760,Potatoes
+1760,Tomatoes
+1761,Crisps
+1761,Rice
+1762,Crisps
+1762,Mustard oil
+1763,Beaten rice
+1763,Onions
+1763,Soft drink
+1763,Yoghurt
+1764,Bread
+1764,Salt
+1764,Soft drink
+1765,Instant noodles
+1765,Onions
+1765,Potatoes
+1766,Bread
+1766,Butter
+1766,Eggs
+1766,Lentils
+1766,Milk
+1766,Soap
+1767,Bread
+1767,Eggs
+1767,Milk
+1767,Soft drink
+1768,Biscuits
+1768,Milk
+1768,Sugar
+1768,Tea
+1769,Lentils
+1769,Potatoes
+1769,Rice
+1769,Salt
+1769,Turmeric
+1770,Lentils
+1770,Mustard oil
+1770,Onions
+1770,Rice
+1770,Salt
+1770,Turmeric
+1771,Instant noodles
+1771,Onions
+1771,Potatoes
+1771,Tomatoes
+1771,Yoghurt
+1772,Sugar
+1772,Tea
+1773,Onions
+1773,Potatoes
+1773,Tomatoes
+1774,Instant noodles
+1774,Milk
+1774,Sugar
+1774,Tea
+1775,Soap
+1776,Biscuits
+1776,Butter
+1776,Eggs
+1776,Lentils
+1776,Milk
+1777,Lentils
+1777,Mustard oil
+1777,Potatoes
+1777,Rice
+1777,Salt
+1778,Lentils
+1778,Rice
+1778,Salt
+1779,Yoghurt
+1780,Onions
+1780,Potatoes
+1780,Tomatoes
+1781,Bread
+1781,Butter
+1781,Eggs
+1782,Milk
+1783,Onions
+1783,Potatoes
+1783,Tomatoes
+1784,Crisps
+1784,Shampoo
+1784,Soft drink
+1784,Turmeric
+1785,Bread
+1785,Instant noodles
+1785,Yoghurt
+1786,Biscuits
+1786,Milk
+1786,Soft drink
+1786,Tea
+1787,Onions
+1788,Detergent
+1788,Instant noodles
+1788,Onions
+1788,Potatoes
+1788,Tomatoes
+1789,Crisps
+1789,Instant noodles
+1789,Potatoes
+1789,Soft drink
+1790,Potatoes
+1790,Rice
+1791,Bread
+1791,Sugar
+1792,Biscuits
+1792,Yoghurt
+1793,Beaten rice
+1793,Milk
+1793,Sugar
+1793,Tea
+1794,Biscuits
+1794,Milk
+1794,Sugar
+1795,Lentils
+1795,Mustard oil
+1795,Rice
+1796,Onions
+1796,Potatoes
+1796,Shampoo
+1797,Eggs
+1797,Rice
+1798,Detergent
+1798,Onions
+1798,Tomatoes
+1799,Biscuits
+1799,Onions
+1799,Potatoes
+1799,Soft drink
+1799,Tomatoes
+1800,Tea
+1801,Eggs
+1801,Instant noodles
+1801,Soap
+1802,Bread
+1802,Butter
+1802,Eggs
+1802,Milk
+1802,Yoghurt
+1803,Eggs
+1803,Instant noodles
+1803,Lentils
+1803,Soft drink
+1804,Eggs
+1804,Instant noodles
+1804,Soft drink
+1805,Biscuits
+1805,Milk
+1805,Sugar
+1805,Tea
+1806,Milk
+1807,Beaten rice
+1807,Biscuits
+1807,Milk
+1807,Sugar
+1807,Tea
+1808,Biscuits
+1808,Instant noodles
+1809,Biscuits
+1809,Sugar
+1809,Tea
+1810,Onions
+1810,Potatoes
+1811,Lentils
+1811,Mustard oil
+1811,Rice
+1812,Onions
+1812,Potatoes
+1812,Tomatoes
+1813,Instant noodles
+1813,Turmeric
+1814,Eggs
+1814,Instant noodles
+1814,Soft drink
+1815,Beaten rice
+1815,Onions
+1815,Rice
+1816,Detergent
+1816,Mustard oil
+1816,Salt
+1816,Turmeric
+1817,Onions
+1817,Potatoes
+1817,Tomatoes
+1818,Detergent
+1819,Bread
+1819,Butter
+1819,Detergent
+1819,Eggs
+1820,Onions
+1820,Potatoes
+1820,Rice
+1820,Tomatoes
+1820,Turmeric
+1821,Crisps
+1821,Eggs
+1821,Instant noodles
+1821,Potatoes
+1822,Bread
+1823,Bread
+1823,Rice
+1823,Soft drink
+1824,Eggs
+1824,Tea
+1825,Bread
+1826,Detergent
+1826,Mustard oil
+1826,Soap
+1826,Yoghurt
+1827,Beaten rice
+1827,Eggs
+1827,Lentils
+1827,Mustard oil
+1827,Rice
+1828,Instant noodles
+1828,Onions
+1828,Potatoes
+1828,Salt
+1829,Lentils
+1829,Mustard oil
+1829,Potatoes
+1830,Crisps
+1830,Instant noodles
+1830,Soft drink
+1830,Tea
+1831,Crisps
+1831,Eggs
+1831,Instant noodles
+1831,Milk
+1831,Soft drink
+1832,Lentils
+1832,Onions
+1832,Soft drink
+1833,Bread
+1833,Lentils
+1833,Rice
+1834,Biscuits
+1834,Milk
+1834,Soft drink
+1834,Sugar
+1834,Tea
+1835,Butter
+1835,Lentils
+1835,Mustard oil
+1835,Rice
+1835,Salt
+1835,Tomatoes
+1835,Turmeric
+1836,Instant noodles
+1837,Milk
+1838,Crisps
+1838,Instant noodles
+1838,Soft drink
+1839,Biscuits
+1839,Crisps
+1839,Eggs
+1839,Instant noodles
+1840,Detergent
+1840,Mustard oil
+1840,Rice
+1840,Salt
+1840,Turmeric
+1841,Instant noodles
+1841,Onions
+1841,Potatoes
+1841,Tomatoes
+1842,Bread
+1842,Rice
+1842,Shampoo
+1843,Milk
+1843,Potatoes
+1843,Rice
+1843,Sugar
+1843,Tea
+1844,Lentils
+1844,Mustard oil
+1844,Onions
+1844,Rice
+1844,Tomatoes
+1845,Tomatoes
+1846,Beaten rice
+1846,Salt
+1846,Shampoo
+1846,Tea
+1847,Biscuits
+1847,Milk
+1847,Sugar
+1847,Tea
+1847,Yoghurt
+1848,Biscuits
+1848,Milk
+1848,Salt
+1848,Tea
+1849,Onions
+1849,Potatoes
+1850,Biscuits
+1850,Milk
+1850,Soap
+1850,Soft drink
+1850,Sugar
+1851,Bread
+1851,Lentils
+1851,Mustard oil
+1851,Rice
+1852,Onions
+1852,Potatoes
+1853,Bread
+1853,Eggs
+1853,Milk
+1853,Sugar
+1854,Lentils
+1854,Mustard oil
+1855,Beaten rice
+1855,Butter
+1855,Shampoo
+1855,Soft drink
+1856,Biscuits
+1856,Lentils
+1856,Mustard oil
+1856,Rice
+1857,Instant noodles
+1857,Soft drink
+1858,Salt
+1858,Tea
+1859,Beaten rice
+1859,Biscuits
+1859,Salt
+1859,Sugar
+1859,Yoghurt
+1860,Biscuits
+1860,Milk
+1860,Sugar
+1860,Tea
+1861,Biscuits
+1861,Instant noodles
+1861,Milk
+1861,Potatoes
+1861,Sugar
+1861,Tea
+1862,Butter
+1862,Eggs
+1862,Milk
+1862,Onions
+1862,Salt
+1862,Tomatoes
+1863,Lentils
+1863,Mustard oil
+1863,Rice
+1864,Mustard oil
+1864,Sugar
+1865,Potatoes
+1865,Tomatoes
+1866,Mustard oil
+1866,Onions
+1866,Potatoes
+1866,Tomatoes
+1867,Milk
+1867,Sugar
+1867,Tea
+1868,Bread
+1868,Eggs
+1868,Turmeric
+1869,Crisps
+1869,Detergent
+1869,Tomatoes
+1870,Biscuits
+1871,Instant noodles
+1871,Yoghurt
+1872,Bread
+1872,Butter
+1872,Milk
+1872,Onions
+1872,Soap
+1872,Tomatoes
+1873,Lentils
+1873,Mustard oil
+1873,Rice
+1873,Salt
+1873,Turmeric
+1874,Instant noodles
+1874,Onions
+1874,Potatoes
+1875,Bread
+1875,Butter
+1875,Eggs
+1876,Lentils
+1876,Mustard oil
+1876,Salt
+1877,Detergent
+1877,Shampoo
+1877,Soap
+1878,Biscuits
+1878,Lentils
+1878,Rice
+1878,Salt
+1878,Turmeric
+1879,Eggs
+1879,Lentils
+1879,Milk
+1880,Eggs
+1880,Instant noodles
+1880,Milk
+1880,Soft drink
+1881,Detergent
+1881,Instant noodles
+1881,Shampoo
+1881,Soap
+1882,Milk
+1882,Tea
+1883,Potatoes
+1883,Tomatoes
+1884,Milk
+1885,Biscuits
+1885,Milk
+1885,Sugar
+1885,Tea
+1886,Lentils
+1886,Mustard oil
+1886,Rice
+1886,Sugar
+1887,Biscuits
+1887,Ghee
+1887,Milk
+1887,Sugar
+1887,Tea
+1888,Instant noodles
+1888,Lentils
+1888,Rice
+1888,Salt
+1888,Turmeric
+1889,Onions
+1889,Potatoes
+1889,Tomatoes
+1890,Detergent
+1890,Salt
+1891,Onions
+1891,Soft drink
+1892,Lentils
+1892,Rice
+1893,Bread
+1893,Milk
+1893,Soap
+1893,Sugar
+1893,Tea
+1894,Sugar
+1895,Bread
+1896,Milk
+1897,Biscuits
+1897,Crisps
+1898,Beaten rice
+1898,Eggs
+1898,Sugar
+1898,Yoghurt
+1899,Bread
+1900,Crisps
+1900,Instant noodles
+1900,Milk
+1900,Onions
+1901,Crisps
+1901,Instant noodles
+1902,Onions
+1903,Rice
+1904,Instant noodles
+1904,Mustard oil
+1904,Soft drink
+1905,Biscuits
+1905,Milk
+1905,Sugar
+1905,Tea
+1906,Beaten rice
+1906,Crisps
+1906,Yoghurt
+1907,Milk
+1908,Milk
+1909,Biscuits
+1909,Onions
+1909,Potatoes
+1909,Shampoo
+1909,Tomatoes
+1910,Lentils
+1910,Milk
+1910,Mustard oil
+1911,Milk
+1911,Sugar
+1911,Tea
+1912,Biscuits
+1912,Milk
+1912,Sugar
+1912,Tea
+1913,Lentils
+1913,Mustard oil
+1913,Rice
+1913,Salt
+1913,Turmeric
+1914,Bread
+1914,Soap
+1915,Crisps
+1915,Eggs
+1916,Biscuits
+1916,Milk
+1916,Tea
+1917,Beaten rice
+1917,Lentils
+1917,Mustard oil
+1917,Rice
+1917,Salt
+1918,Biscuits
+1918,Milk
+1918,Sugar
+1918,Tea
+1919,Rice
+1919,Salt
+1920,Bread
+1920,Eggs
+1921,Butter
+1921,Eggs
+1921,Milk
+1921,Mustard oil
+1921,Tea
+1922,Potatoes
+1923,Soap
+1924,Lentils
+1924,Mustard oil
+1924,Rice
+1924,Tea
+1924,Turmeric
+1925,Onions
+1926,Bread
+1926,Eggs
+1926,Milk
+1927,Milk
+1928,Detergent
+1928,Mustard oil
+1928,Rice
+1928,Salt
+1929,Detergent
+1929,Shampoo
+1929,Soap
+1930,Lentils
+1930,Mustard oil
+1930,Rice
+1930,Salt
+1930,Turmeric
+1931,Bread
+1931,Butter
+1931,Eggs
+1931,Milk
+1932,Beaten rice
+1932,Eggs
+1932,Lentils
+1932,Mustard oil
+1932,Rice
+1932,Soft drink
+1933,Instant noodles
+1933,Lentils
+1933,Milk
+1933,Rice
+1933,Salt
+1934,Biscuits
+1934,Crisps
+1934,Milk
+1934,Sugar
+1935,Potatoes
+1936,Lentils
+1936,Mustard oil
+1936,Rice
+1936,Salt
+1936,Sugar
+1936,Turmeric
+1937,Eggs
+1937,Onions
+1937,Potatoes
+1937,Sugar
+1937,Tomatoes
+1938,Shampoo
+1939,Rice
+1939,Tomatoes
+1939,Yoghurt
+1940,Instant noodles
+1941,Biscuits
+1941,Lentils
+1941,Milk
+1941,Sugar
+1941,Tea
+1942,Milk
+1943,Bread
+1943,Eggs
+1944,Butter
+1944,Soft drink
+1944,Sugar
+1944,Tomatoes
+1945,Lentils
+1945,Mustard oil
+1945,Turmeric
+1946,Beaten rice
+1946,Lentils
+1946,Mustard oil
+1946,Rice
+1947,Lentils
+1947,Soap
+1947,Turmeric
+1948,Lentils
+1948,Rice
+1948,Salt
+1949,Biscuits
+1950,Crisps
+1950,Instant noodles
+1951,Lentils
+1951,Mustard oil
+1951,Potatoes
+1951,Rice
+1951,Salt
+1951,Soap
+1952,Onions
+1952,Potatoes
+1952,Rice
+1953,Lentils
+1953,Mustard oil
+1953,Onions
+1953,Rice
+1954,Bread
+1954,Butter
+1954,Detergent
+1954,Milk
+1955,Milk
+1956,Mustard oil
+1956,Rice
+1956,Soap
+1957,Onions
+1957,Potatoes
+1957,Shampoo
+1958,Bread
+1958,Instant noodles
+1958,Mustard oil
+1959,Beaten rice
+1959,Yoghurt
+1960,Lentils
+1960,Mustard oil
+1960,Rice
+1960,Salt
+1960,Sugar
+1961,Beaten rice
+1961,Sugar
+1961,Turmeric
+1961,Yoghurt
+1962,Biscuits
+1962,Milk
+1963,Biscuits
+1963,Milk
+1963,Sugar
+1964,Biscuits
+1964,Milk
+1964,Sugar
+1964,Tea
+1965,Sugar
+1966,Beaten rice
+1966,Lentils
+1966,Rice
+1966,Soft drink
+1967,Crisps
+1967,Eggs
+1967,Instant noodles
+1967,Milk
+1968,Soap
+1969,Shampoo
+1970,Lentils
+1970,Mustard oil
+1970,Rice
+1970,Salt
+1970,Turmeric
+1971,Crisps
+1971,Instant noodles
+1971,Tea
+1972,Bread
+1972,Butter
+1972,Detergent
+1972,Milk
+1972,Tomatoes
+1973,Biscuits
+1973,Bread
+1973,Butter
+1973,Eggs
+1973,Lentils
+1973,Milk
+1973,Tea
+1974,Milk
+1975,Instant noodles
+1975,Onions
+1975,Potatoes
+1975,Soft drink
+1976,Biscuits
+1976,Milk
+1976,Sugar
+1976,Tea
+1977,Biscuits
+1977,Bread
+1977,Butter
+1977,Eggs
+1977,Sugar
+1978,Ghee
+1978,Onions
+1978,Potatoes
+1979,Rice
+1979,Soft drink
+1980,Bread
+1980,Shampoo
+1980,Soap
+1980,Tomatoes
+1981,Lentils
+1981,Mustard oil
+1981,Salt
+1982,Shampoo
+1982,Soap
+1983,Crisps
+1983,Eggs
+1983,Instant noodles
+1983,Soft drink
+1984,Onions
+1984,Potatoes
+1984,Tomatoes
+1985,Sugar
+1985,Tea
+1986,Beaten rice
+1986,Sugar
+1986,Yoghurt
+1987,Crisps
+1987,Eggs
+1987,Instant noodles
+1988,Bread
+1988,Crisps
+1988,Eggs
+1988,Onions
+1988,Sugar
+1989,Lentils
+1989,Milk
+1989,Potatoes
+1989,Salt
+1989,Sugar
+1989,Tea
+1990,Beaten rice
+1990,Eggs
+1990,Sugar
+1990,Yoghurt
+1991,Beaten rice
+1991,Instant noodles
+1991,Sugar
+1991,Yoghurt
+1992,Crisps
+1992,Instant noodles
+1993,Biscuits
+1993,Milk
+1993,Sugar
+1993,Tea
+1994,Milk
+1995,Onions
+1995,Tomatoes
+1996,Detergent
+1996,Soap
+1997,Crisps
+1997,Eggs
+1997,Instant noodles
+1998,Biscuits
+1998,Milk
+1998,Sugar
+1999,Detergent
+1999,Ghee
+1999,Shampoo
+1999,Soap
+2000,Biscuits
+2000,Lentils
+2000,Milk
+2000,Rice
+2001,Biscuits
+2001,Mustard oil
+2001,Tea
+2002,Mustard oil
+2002,Rice
+2002,Salt
+2002,Turmeric
+2003,Lentils
+2003,Mustard oil
+2003,Rice
+2003,Salt
+2003,Turmeric
+2004,Biscuits
+2004,Milk
+2005,Lentils
+2005,Mustard oil
+2005,Rice
+2005,Turmeric
+2006,Butter
+2006,Lentils
+2006,Rice
+2007,Milk
+2007,Soap
+2007,Sugar
+2007,Tea
+2008,Instant noodles
+2008,Lentils
+2008,Rice
+2008,Sugar
+2009,Crisps
+2009,Detergent
+2009,Eggs
+2009,Instant noodles
+2009,Soft drink
+2010,Biscuits
+2010,Bread
+2010,Milk
+2010,Soap
+2010,Tea
+2010,Tomatoes
+2011,Mustard oil
+2011,Sugar
+2012,Bread
+2012,Butter
+2012,Milk
+2013,Crisps
+2013,Instant noodles
+2013,Soap
+2014,Onions
+2015,Soft drink
+2016,Lentils
+2016,Mustard oil
+2016,Rice
+2016,Sugar
+2016,Turmeric
+2017,Bread
+2017,Eggs
+2017,Instant noodles
+2017,Potatoes
+2018,Instant noodles
+2018,Milk
+2018,Sugar
+2018,Tea
+2019,Milk
+2019,Onions
+2019,Sugar
+2019,Tea
+2020,Biscuits
+2020,Eggs
+2020,Lentils
+2020,Mustard oil
+2020,Turmeric
+2021,Milk
+2021,Sugar
+2021,Tea
+2022,Bread
+2022,Crisps
+2023,Biscuits
+2024,Lentils
+2024,Mustard oil
+2024,Onions
+2024,Sugar
+2025,Biscuits
+2025,Sugar
+2026,Biscuits
+2026,Milk
+2026,Sugar
+2026,Tea
+2027,Mustard oil
+2027,Rice
+2027,Turmeric
+2028,Instant noodles
+2028,Onions
+2028,Potatoes
+2028,Tomatoes
+2029,Biscuits
+2029,Milk
+2029,Shampoo
+2029,Sugar
+2029,Tea
+2030,Detergent
+2030,Instant noodles
+2030,Shampoo
+2030,Soap
+2030,Soft drink
+2031,Biscuits
+2031,Crisps
+2031,Instant noodles
+2031,Soft drink
+2032,Lentils
+2032,Mustard oil
+2032,Rice
+2032,Turmeric
+2033,Onions
+2033,Sugar
+2033,Tomatoes
+2034,Lentils
+2034,Mustard oil
+2034,Rice
+2034,Yoghurt
+2035,Biscuits
+2035,Lentils
+2035,Tea
+2036,Crisps
+2036,Eggs
+2036,Instant noodles
+2036,Soft drink
+2037,Lentils
+2037,Mustard oil
+2037,Soft drink
+2038,Mustard oil
+2039,Crisps
+2039,Eggs
+2039,Instant noodles
+2039,Soft drink
+2040,Milk
+2041,Soft drink
+2041,Tea
+2042,Crisps
+2042,Detergent
+2042,Instant noodles
+2042,Soft drink
+2043,Bread
+2043,Rice
+2044,Detergent
+2044,Shampoo
+2044,Sugar
+2044,Yoghurt
+2045,Instant noodles
+2046,Instant noodles
+2046,Onions
+2046,Potatoes
+2046,Tomatoes
+2047,Onions
+2047,Potatoes
+2047,Salt
+2048,Lentils
+2048,Rice
+2048,Salt
+2049,Bread
+2049,Lentils
+2049,Mustard oil
+2049,Rice
+2049,Turmeric
+2050,Beaten rice
+2050,Bread
+2050,Milk
+2051,Bread
+2051,Butter
+2051,Eggs
+2051,Milk
+2052,Lentils
+2052,Mustard oil
+2052,Rice
+2052,Salt
+2053,Instant noodles
+2053,Soft drink
+2054,Biscuits
+2054,Milk
+2055,Beaten rice
+2056,Bread
+2056,Butter
+2056,Eggs
+2057,Biscuits
+2057,Milk
+2057,Sugar
+2057,Tea
+2058,Lentils
+2058,Mustard oil
+2058,Rice
+2058,Salt
+2059,Lentils
+2059,Rice
+2059,Salt
+2059,Turmeric
+2060,Crisps
+2060,Detergent
+2060,Lentils
+2060,Rice
+2060,Soap
+2060,Sugar
+2061,Potatoes
+2061,Tomatoes
+2062,Biscuits
+2062,Soap
+2062,Sugar
+2062,Tea
+2063,Crisps
+2063,Eggs
+2064,Biscuits
+2064,Milk
+2064,Sugar
+2065,Sugar
+2066,Bread
+2066,Butter
+2066,Instant noodles
+2066,Milk
+2067,Eggs
+2067,Onions
+2067,Potatoes
+2067,Soft drink
+2067,Tea
+2067,Tomatoes
+2068,Crisps
+2068,Lentils
+2068,Potatoes
+2068,Rice
+2068,Tomatoes
+2069,Milk
+2070,Lentils
+2070,Mustard oil
+2070,Rice
+2070,Tea
+2070,Tomatoes
+2071,Mustard oil
+2071,Rice
+2072,Beaten rice
+2072,Sugar
+2073,Biscuits
+2073,Eggs
+2073,Instant noodles
+2073,Mustard oil
+2073,Rice
+2074,Bread
+2074,Butter
+2074,Milk
+2074,Sugar
+2075,Biscuits
+2075,Lentils
+2075,Rice
+2075,Turmeric
+2076,Biscuits
+2076,Milk
+2076,Sugar
+2076,Tea
+2076,Yoghurt
+2077,Bread
+2077,Detergent
+2077,Soap
+2077,Yoghurt
+2078,Instant noodles
+2078,Soft drink
+2079,Detergent
+2079,Milk
+2079,Shampoo
+2079,Soap
+2080,Detergent
+2080,Salt
+2080,Soap
+2080,Tomatoes
+2081,Onions
+2081,Potatoes
+2081,Tomatoes
+2081,Turmeric
+2082,Bread
+2082,Instant noodles
+2082,Shampoo
+2083,Bread
+2083,Lentils
+2083,Mustard oil
+2083,Rice
+2083,Sugar
+2084,Crisps
+2084,Milk
+2085,Onions
+2085,Potatoes
+2085,Rice
+2085,Tomatoes
+2086,Crisps
+2086,Milk
+2086,Onions
+2086,Potatoes
+2087,Detergent
+2087,Shampoo
+2088,Beaten rice
+2088,Detergent
+2088,Soap
+2089,Milk
+2089,Sugar
+2089,Tea
+2090,Lentils
+2090,Mustard oil
+2090,Rice
+2090,Turmeric
+2091,Mustard oil
+2091,Rice
+2091,Sugar
+2092,Milk
+2092,Potatoes
+2093,Milk
+2094,Biscuits
+2094,Milk
+2094,Sugar
+2094,Tea
+2095,Crisps
+2095,Soft drink
+2096,Milk
+2097,Onions
+2097,Potatoes
+2097,Tomatoes
+2098,Bread
+2098,Eggs
+2098,Tea
+2099,Crisps
+2099,Instant noodles
+2100,Biscuits
+2100,Bread
+2100,Milk
+2100,Tea
+2101,Onions
+2102,Bread
+2102,Butter
+2102,Eggs
+2102,Milk
+2103,Biscuits
+2103,Sugar
+2104,Biscuits
+2104,Milk
+2104,Sugar
+2105,Milk
+2105,Sugar
+2105,Tea
+2106,Biscuits
+2106,Crisps
+2106,Milk
+2106,Sugar
+2106,Tea
+2107,Mustard oil
+2107,Rice
+2108,Lentils
+2108,Mustard oil
+2108,Onions
+2108,Rice
+2108,Salt
+2108,Turmeric
+2109,Bread
+2109,Eggs
+2109,Instant noodles
+2109,Lentils
+2109,Soft drink
+2110,Detergent
+2110,Shampoo
+2110,Soap
+2111,Milk
+2112,Detergent
+2113,Instant noodles
+2113,Lentils
+2113,Mustard oil
+2113,Turmeric
+2114,Milk
+2114,Sugar
+2115,Mustard oil
+2115,Potatoes
+2115,Shampoo
+2115,Soap
+2116,Instant noodles
+2116,Lentils
+2116,Mustard oil
+2116,Rice
+2116,Turmeric
+2117,Onions
+2117,Soft drink
+2118,Lentils
+2118,Milk
+2118,Rice
+2118,Turmeric
+2119,Bread
+2119,Eggs
+2119,Lentils
+2120,Biscuits
+2120,Crisps
+2120,Eggs
+2120,Instant noodles
+2120,Tomatoes
+2121,Biscuits
+2121,Lentils
+2121,Milk
+2121,Onions
+2121,Salt
+2121,Sugar
+2121,Tea
+2122,Eggs
+2122,Instant noodles
+2122,Soft drink
+2122,Tea
+2123,Bread
+2123,Onions
+2123,Potatoes
+2124,Tomatoes
+2125,Lentils
+2125,Rice
+2125,Tea
+2125,Turmeric
+2126,Detergent
+2126,Instant noodles
+2126,Shampoo
+2127,Beaten rice
+2127,Yoghurt
+2128,Milk
+2128,Onions
+2128,Potatoes
+2128,Soft drink
+2128,Tomatoes
+2129,Instant noodles
+2129,Onions
+2129,Tomatoes
+2130,Detergent
+2130,Lentils
+2130,Milk
+2130,Shampoo
+2130,Soap
+2131,Sugar
+2131,Tea
+2132,Onions
+2132,Potatoes
+2132,Soft drink
+2132,Tomatoes
+2133,Soft drink
+2134,Bread
+2134,Butter
+2134,Shampoo
+2134,Yoghurt
+2135,Lentils
+2135,Onions
+2135,Potatoes
+2135,Rice
+2136,Bread
+2136,Eggs
+2137,Soap
+2137,Tea
+2137,Tomatoes
+2138,Crisps
+2138,Instant noodles
+2138,Soft drink
+2138,Tea
+2139,Onions
+2139,Potatoes
+2139,Salt
+2139,Tomatoes
+2140,Crisps
+2140,Soft drink
+2141,Eggs
+2141,Instant noodles
+2142,Crisps
+2143,Instant noodles
+2143,Onions
+2143,Potatoes
+2143,Tomatoes
+2144,Onions
+2145,Beaten rice
+2145,Biscuits
+2145,Eggs
+2145,Instant noodles
+2145,Yoghurt
+2146,Eggs
+2146,Shampoo
+2146,Soap
+2147,Instant noodles
+2147,Potatoes
+2148,Turmeric
+2149,Lentils
+2149,Mustard oil
+2149,Rice
+2149,Salt
+2150,Instant noodles
+2150,Milk
+2150,Sugar
+2150,Tea
+2151,Biscuits
+2151,Milk
+2151,Soap
+2151,Sugar
+2151,Tea
+2152,Lentils
+2152,Mustard oil
+2152,Rice
+2152,Salt
+2152,Turmeric
+2153,Detergent
+2153,Milk
+2153,Soap
+2153,Sugar
+2154,Mustard oil
+2154,Rice
+2154,Salt
+2155,Crisps
+2155,Instant noodles
+2155,Onions
+2155,Soft drink
+2156,Milk
+2156,Tea
+2157,Biscuits
+2157,Potatoes
+2157,Soft drink
+2157,Tomatoes
+2158,Biscuits
+2158,Bread
+2158,Milk
+2159,Mustard oil
+2160,Potatoes
+2160,Tomatoes
+2161,Milk
+2161,Onions
+2161,Potatoes
+2162,Onions
+2162,Sugar
+2162,Tomatoes
+2163,Eggs
+2163,Lentils
+2163,Mustard oil
+2163,Rice
+2164,Biscuits
+2164,Milk
+2165,Onions
+2166,Lentils
+2166,Onions
+2166,Salt
+2167,Beaten rice
+2167,Biscuits
+2167,Eggs
+2167,Instant noodles
+2168,Biscuits
+2168,Instant noodles
+2168,Mustard oil
+2168,Rice
+2169,Biscuits
+2169,Milk
+2169,Tea
+2170,Biscuits
+2170,Rice
+2170,Shampoo
+2170,Soap
+2171,Onions
+2171,Soft drink
+2172,Bread
+2172,Butter
+2172,Instant noodles
+2172,Salt
+2172,Tea
+2173,Lentils
+2173,Rice
+2173,Turmeric
+2174,Tomatoes
+2175,Biscuits
+2175,Eggs
+2175,Milk
+2175,Rice
+2175,Soft drink
+2175,Tea
+2176,Milk
+2177,Ghee
+2177,Milk
+2177,Sugar
+2177,Tea
+2178,Biscuits
+2178,Milk
+2178,Sugar
+2179,Biscuits
+2179,Lentils
+2179,Milk
+2179,Potatoes
+2179,Rice
+2179,Sugar
+2179,Tea
+2180,Bread
+2180,Onions
+2181,Bread
+2181,Eggs
+2182,Soft drink
+2183,Eggs
+2183,Instant noodles
+2183,Onions
+2183,Soft drink
+2183,Sugar
+2184,Milk
+2184,Sugar
+2184,Tea
+2184,Turmeric
+2185,Bread
+2185,Milk
+2186,Beaten rice
+2186,Ghee
+2186,Sugar
+2186,Yoghurt
+2187,Crisps
+2188,Bread
+2188,Butter
+2188,Detergent
+2188,Mustard oil
+2188,Onions
+2188,Potatoes
+2188,Salt
+2189,Lentils
+2189,Mustard oil
+2189,Rice
+2190,Onions
+2190,Tomatoes
+2191,Milk
+2191,Sugar
+2191,Tea
+2192,Bread
+2192,Butter
+2192,Eggs
+2192,Lentils
+2193,Milk
+2193,Onions
+2193,Tea
+2194,Salt
+2195,Ghee
+2195,Milk
+2195,Sugar
+2195,Tea
+2196,Lentils
+2196,Mustard oil
+2196,Rice
+2196,Soap
+2197,Onions
+2197,Potatoes
+2198,Onions
+2198,Potatoes
+2199,Instant noodles
+2199,Lentils
+2199,Rice
+2200,Crisps
+2200,Onions
+2200,Potatoes
+2200,Tomatoes
+2201,Lentils
+2201,Onions
+2201,Potatoes
+2201,Tomatoes
+2202,Detergent
+2202,Shampoo
+2202,Soap
+2203,Crisps
+2203,Instant noodles
+2203,Soft drink
+2204,Onions
+2204,Potatoes
+2204,Rice
+2204,Tomatoes
+2205,Beaten rice
+2205,Milk
+2205,Sugar
+2205,Yoghurt
+2206,Milk
+2206,Onions
+2206,Potatoes
+2206,Tomatoes
+2207,Detergent
+2207,Eggs
+2207,Rice
+2207,Soap
+2208,Lentils
+2208,Milk
+2208,Rice
+2209,Onions
+2209,Tomatoes
+2210,Bread
+2210,Eggs
+2210,Instant noodles
+2210,Milk
+2211,Butter
+2211,Rice
+2212,Eggs
+2212,Turmeric
+2213,Milk
+2213,Tomatoes
+2214,Biscuits
+2214,Milk
+2214,Rice
+2214,Sugar
+2214,Tea
+2215,Detergent
+2215,Instant noodles
+2215,Onions
+2215,Tomatoes
+2216,Sugar
+2217,Crisps
+2217,Instant noodles
+2217,Soft drink
+2218,Instant noodles
+2218,Potatoes
+2218,Tomatoes
+2219,Shampoo
+2220,Lentils
+2220,Mustard oil
+2220,Rice
+2220,Salt
+2220,Turmeric
+2221,Bread
+2221,Milk
+2221,Onions
+2222,Beaten rice
+2222,Tomatoes
+2222,Yoghurt
+2223,Beaten rice
+2223,Yoghurt
+2224,Lentils
+2224,Mustard oil
+2224,Rice
+2224,Salt
+2224,Turmeric
+2225,Eggs
+2225,Lentils
+2225,Mustard oil
+2225,Rice
+2225,Salt
+2226,Crisps
+2226,Instant noodles
+2226,Mustard oil
+2226,Tea
+2227,Bread
+2227,Lentils
+2227,Rice
+2228,Biscuits
+2228,Instant noodles
+2228,Lentils
+2228,Mustard oil
+2228,Onions
+2228,Rice
+2229,Beaten rice
+2230,Biscuits
+2230,Instant noodles
+2230,Milk
+2230,Sugar
+2230,Tea
+2231,Milk
+2232,Milk
+2232,Potatoes
+2232,Sugar
+2232,Tea
+2233,Biscuits
+2233,Lentils
+2233,Mustard oil
+2233,Rice
+2233,Salt
+2234,Sugar
+2234,Tea
+2235,Milk
+2235,Tea
+2236,Onions
+2236,Potatoes
+2236,Tomatoes
+2237,Beaten rice
+2237,Lentils
+2237,Milk
+2237,Onions
+2237,Rice
+2237,Salt
+2237,Turmeric
+2238,Instant noodles
+2239,Milk
+2240,Potatoes
+2241,Instant noodles
+2241,Lentils
+2241,Mustard oil
+2241,Potatoes
+2241,Rice
+2241,Tomatoes
+2242,Soap
+2243,Bread
+2243,Eggs
+2243,Instant noodles
+2243,Soft drink
+2244,Soft drink
+2245,Bread
+2246,Instant noodles
+2247,Biscuits
+2247,Milk
+2247,Shampoo
+2248,Milk
+2249,Potatoes
+2249,Shampoo
+2250,Beaten rice
+2250,Yoghurt
+2251,Crisps
+2251,Instant noodles
+2251,Milk
+2251,Soft drink
+2252,Beaten rice
+2252,Biscuits
+2252,Yoghurt
+2253,Detergent
+2253,Soap
+2254,Bread
+2254,Eggs
+2254,Milk
+2255,Biscuits
+2255,Milk
+2255,Sugar
+2255,Tea
+2256,Eggs
+2256,Milk
+2256,Onions
+2256,Potatoes
+2256,Tea
+2257,Potatoes
+2258,Instant noodles
+2258,Milk
+2259,Milk
+2259,Onions
+2259,Potatoes
+2260,Bread
+2260,Instant noodles
+2260,Rice
+2260,Soft drink
+2261,Soap
+2262,Yoghurt
+2263,Milk
+2264,Lentils
+2264,Mustard oil
+2264,Rice
+2264,Salt
+2265,Beaten rice
+2265,Eggs
+2265,Mustard oil
+2265,Onions
+2265,Tea
+2265,Yoghurt
+2266,Bread
+2266,Butter
+2266,Crisps
+2266,Instant noodles
+2266,Milk
+2267,Biscuits
+2267,Eggs
+2267,Lentils
+2267,Mustard oil
+2267,Rice
+2267,Salt
+2268,Bread
+2268,Butter
+2268,Milk
+2268,Onions
+2268,Tomatoes
+2269,Eggs
+2269,Instant noodles
+2270,Eggs
+2270,Instant noodles
+2270,Soft drink
+2271,Biscuits
+2271,Milk
+2271,Sugar
+2271,Tea
+2272,Biscuits
+2273,Milk
+2274,Milk
+2275,Onions
+2275,Potatoes
+2276,Bread
+2276,Milk
+2277,Onions
+2277,Potatoes
+2277,Tomatoes
+2278,Soap
+2279,Biscuits
+2280,Biscuits
+2280,Milk
+2280,Rice
+2280,Sugar
+2280,Tea
+2281,Lentils
+2281,Rice
+2282,Onions
+2282,Potatoes
+2282,Yoghurt
+2283,Biscuits
+2283,Instant noodles
+2283,Lentils
+2283,Mustard oil
+2283,Potatoes
+2283,Rice
+2283,Salt
+2284,Biscuits
+2284,Lentils
+2284,Rice
+2284,Salt
+2285,Biscuits
+2285,Milk
+2285,Sugar
+2285,Tea
+2286,Onions
+2286,Sugar
+2286,Tomatoes
+2287,Beaten rice
+2287,Sugar
+2288,Milk
+2288,Onions
+2288,Sugar
+2288,Tea
+2289,Beaten rice
+2289,Biscuits
+2289,Butter
+2289,Yoghurt
+2290,Rice
+2290,Sugar
+2290,Tomatoes
+2291,Eggs
+2291,Onions
+2292,Milk
+2293,Sugar
+2293,Tea
+2294,Onions
+2294,Potatoes
+2294,Sugar
+2295,Sugar
+2295,Tomatoes
+2296,Lentils
+2296,Rice
+2296,Salt
+2297,Bread
+2297,Eggs
+2297,Lentils
+2298,Onions
+2298,Potatoes
+2298,Tomatoes
+2299,Bread
+2299,Butter
+2299,Eggs
+2300,Detergent
+2300,Milk
+2300,Sugar
+2301,Bread
+2301,Eggs
+2302,Detergent
+2302,Shampoo
+2302,Sugar
+2303,Bread
+2303,Butter
+2303,Eggs
+2303,Lentils
+2303,Milk
+2303,Yoghurt
+2304,Lentils
+2304,Mustard oil
+2304,Rice
+2305,Mustard oil
+2305,Yoghurt
+2306,Onions
+2306,Potatoes
+2306,Tomatoes
+2307,Beaten rice
+2307,Biscuits
+2307,Onions
+2307,Potatoes
+2307,Tomatoes
+2308,Beaten rice
+2308,Lentils
+2308,Sugar
+2308,Yoghurt
+2309,Bread
+2309,Eggs
+2309,Milk
+2309,Soap
+2309,Sugar
+2310,Biscuits
+2310,Lentils
+2310,Sugar
+2311,Mustard oil
+2312,Eggs
+2312,Mustard oil
+2312,Rice
+2312,Salt
+2313,Instant noodles
+2313,Soap
+2313,Sugar
+2314,Bread
+2314,Onions
+2314,Potatoes
+2314,Tomatoes
+2315,Lentils
+2315,Rice
+2315,Sugar
+2316,Biscuits
+2316,Milk
+2316,Sugar
+2316,Tea
+2317,Onions
+2317,Potatoes
+2317,Tea
+2318,Salt
+2318,Turmeric
+2319,Milk
+2319,Sugar
+2319,Tea
+2320,Lentils
+2320,Potatoes
+2320,Rice
+2321,Bread
+2321,Butter
+2321,Eggs
+2321,Milk
+2321,Soft drink
+2322,Lentils
+2322,Mustard oil
+2322,Salt
+2323,Soap
+2323,Soft drink
+2324,Biscuits
+2324,Instant noodles
+2324,Milk
+2324,Tea
+2325,Onions
+2325,Rice
+2325,Shampoo
+2326,Instant noodles
+2326,Shampoo
+2327,Bread
+2327,Instant noodles
+2327,Potatoes
+2328,Eggs
+2328,Onions
+2329,Turmeric
+2330,Beaten rice
+2330,Bread
+2330,Potatoes
+2331,Sugar
+2332,Ghee
+2332,Onions
+2332,Salt
+2332,Tomatoes
+2333,Lentils
+2333,Mustard oil
+2333,Onions
+2333,Rice
+2333,Soap
+2334,Potatoes
+2335,Milk
+2336,Onions
+2336,Potatoes
+2336,Tomatoes
+2337,Milk
+2338,Lentils
+2338,Mustard oil
+2338,Rice
+2338,Sugar
+2338,Turmeric
+2339,Lentils
+2339,Rice
+2339,Shampoo
+2339,Soap
+2340,Bread
+2340,Butter
+2340,Eggs
+2340,Milk
+2341,Instant noodles
+2341,Rice
+2341,Soft drink
+2342,Crisps
+2342,Instant noodles
+2342,Onions
+2342,Soap
+2343,Biscuits
+2343,Lentils
+2343,Mustard oil
+2343,Onions
+2343,Potatoes
+2343,Rice
+2344,Sugar
+2344,Tea
+2345,Biscuits
+2345,Bread
+2345,Mustard oil
+2345,Onions
+2345,Soap
+2346,Milk
+2347,Bread
+2347,Butter
+2347,Milk
+2348,Biscuits
+2348,Crisps
+2348,Eggs
+2348,Instant noodles
+2348,Soft drink
+2349,Bread
+2349,Eggs
+2349,Milk
+2350,Onions
+2350,Potatoes
+2350,Tomatoes
+2351,Milk
+2351,Onions
+2351,Sugar
+2351,Tea
+2352,Lentils
+2352,Onions
+2352,Potatoes
+2352,Tomatoes
+2353,Lentils
+2353,Mustard oil
+2353,Rice
+2354,Biscuits
+2354,Tea
+2354,Tomatoes
+2355,Biscuits
+2355,Milk
+2355,Sugar
+2356,Instant noodles
+2356,Tomatoes
+2356,Yoghurt
+2357,Milk
+2358,Biscuits
+2358,Instant noodles
+2358,Milk
+2358,Sugar
+2358,Tea
+2359,Beaten rice
+2359,Onions
+2359,Potatoes
+2359,Tomatoes
+2360,Biscuits
+2360,Bread
+2360,Instant noodles
+2360,Milk
+2360,Sugar
+2360,Tea
+2361,Lentils
+2361,Mustard oil
+2361,Rice
+2362,Instant noodles
+2362,Milk
+2362,Sugar
+2362,Tea
+2363,Ghee
+2364,Biscuits
+2364,Crisps
+2364,Eggs
+2365,Tea
+2366,Beaten rice
+2366,Butter
+2367,Beaten rice
+2367,Instant noodles
+2368,Mustard oil
+2368,Sugar
+2368,Tea
+2369,Biscuits
+2369,Sugar
+2369,Tea
+2370,Potatoes
+2370,Tomatoes
+2370,Yoghurt
+2371,Biscuits
+2371,Milk
+2371,Sugar
+2372,Onions
+2372,Potatoes
+2372,Rice
+2372,Tomatoes
+2373,Detergent
+2373,Soap
+2374,Milk
+2374,Sugar
+2374,Tea
+2375,Lentils
+2375,Mustard oil
+2375,Rice
+2375,Turmeric
+2376,Beaten rice
+2376,Mustard oil
+2376,Onions
+2376,Rice
+2376,Yoghurt
+2377,Biscuits
+2377,Bread
+2377,Butter
+2377,Crisps
+2377,Eggs
+2377,Milk
+2377,Sugar
+2378,Ghee
+2378,Lentils
+2378,Mustard oil
+2378,Rice
+2378,Salt
+2378,Turmeric
+2379,Biscuits
+2379,Lentils
+2379,Rice
+2380,Eggs
+2380,Lentils
+2380,Milk
+2380,Mustard oil
+2380,Rice
+2380,Salt
+2381,Lentils
+2381,Mustard oil
+2381,Rice
+2381,Salt
+2382,Bread
+2382,Onions
+2382,Potatoes
+2382,Soap
+2382,Tomatoes
+2383,Butter
+2383,Lentils
+2383,Mustard oil
+2383,Rice
+2383,Salt
+2383,Soft drink
+2383,Turmeric
+2384,Milk
+2384,Mustard oil
+2384,Potatoes
+2384,Sugar
+2385,Onions
+2385,Potatoes
+2385,Tomatoes
+2386,Instant noodles
+2386,Milk
+2386,Sugar
+2386,Tea
+2386,Turmeric
+2387,Milk
+2388,Biscuits
+2388,Milk
+2388,Potatoes
+2388,Shampoo
+2388,Sugar
+2388,Tea
+2389,Onions
+2389,Potatoes
+2389,Sugar
+2389,Tomatoes
+2390,Sugar
+2390,Yoghurt
+2391,Milk
+2392,Instant noodles
+2392,Lentils
+2392,Onions
+2392,Rice
+2392,Turmeric
+2393,Instant noodles
+2393,Onions
+2393,Potatoes
+2393,Tomatoes
+2394,Biscuits
+2394,Milk
+2394,Sugar
+2394,Tea
+2395,Onions
+2396,Biscuits
+2396,Milk
+2396,Sugar
+2397,Lentils
+2397,Rice
+2398,Bread
+2398,Eggs
+2398,Milk
+2399,Crisps
+2399,Instant noodles
+2399,Potatoes
+2399,Sugar
+2399,Tea
+2399,Yoghurt
+2400,Lentils
+2400,Mustard oil
+2400,Rice
+2400,Salt
+2400,Soft drink
+2401,Mustard oil
+2401,Soft drink
+2401,Sugar
+2402,Milk
+2403,Bread
+2403,Butter
+2403,Eggs
+2403,Potatoes
+2404,Onions
+2404,Potatoes
+2405,Bread
+2405,Milk
+2405,Soft drink
+2406,Eggs
+2406,Instant noodles
+2406,Soft drink
+2407,Bread
+2407,Butter
+2407,Milk
+2408,Soap
+2409,Bread
+2409,Butter
+2409,Eggs
+2409,Milk
+2410,Beaten rice
+2410,Eggs
+2410,Milk
+2410,Sugar
+2411,Beaten rice
+2411,Milk
+2411,Yoghurt
+2412,Butter
+2412,Eggs
+2412,Instant noodles
+2412,Milk
+2413,Eggs
+2413,Mustard oil
+2413,Rice
+2414,Bread
+2414,Butter
+2414,Lentils
+2415,Lentils
+2415,Rice
+2415,Turmeric
+2416,Bread
+2416,Butter
+2416,Detergent
+2416,Eggs
+2416,Milk
+2417,Biscuits
+2417,Eggs
+2417,Milk
+2417,Potatoes
+2417,Sugar
+2417,Yoghurt
+2418,Bread
+2418,Instant noodles
+2418,Onions
+2419,Bread
+2419,Shampoo
+2420,Tea
+2421,Bread
+2421,Eggs
+2421,Milk
+2421,Rice
+2422,Lentils
+2423,Instant noodles
+2423,Rice
+2424,Bread
+2424,Instant noodles
+2424,Soft drink
+2425,Instant noodles
+2426,Eggs
+2426,Milk
+2426,Sugar
+2426,Tea
+2427,Onions
+2427,Potatoes
+2428,Milk
+2428,Sugar
+2428,Tea
+2429,Beaten rice
+2429,Crisps
+2429,Eggs
+2429,Instant noodles
+2429,Soft drink
+2429,Tea
+2430,Bread
+2430,Butter
+2430,Eggs
+2430,Milk
+2430,Mustard oil
+2431,Onions
+2431,Tomatoes
+2432,Milk
+2432,Potatoes
+2432,Sugar
+2432,Tea
+2433,Butter
+2433,Crisps
+2433,Instant noodles
+2433,Soft drink
+2434,Beaten rice
+2434,Sugar
+2434,Yoghurt
+2435,Crisps
+2435,Soft drink
+2436,Onions
+2436,Potatoes
+2436,Soft drink
+2437,Milk
+2437,Soap
+2437,Sugar
+2437,Tea
+2438,Crisps
+2438,Instant noodles
+2438,Onions
+2438,Soft drink
+2439,Onions
+2439,Potatoes
+2439,Sugar
+2439,Tomatoes
+2440,Instant noodles
+2440,Milk
+2440,Mustard oil
+2440,Sugar
+2440,Tea
+2441,Biscuits
+2441,Milk
+2441,Onions
+2441,Sugar
+2441,Tea
+2442,Detergent
+2442,Eggs
+2442,Instant noodles
+2442,Soft drink
+2442,Tea
+2443,Biscuits
+2443,Milk
+2443,Sugar
+2444,Lentils
+2444,Mustard oil
+2445,Eggs
+2445,Milk
+2445,Sugar
+2445,Tea
+2446,Onions
+2446,Potatoes
+2446,Tomatoes
+2447,Mustard oil
+2447,Salt
+2447,Turmeric
+2448,Butter
+2448,Potatoes
+2448,Rice
+2448,Tomatoes
+2449,Milk
+2450,Lentils
+2450,Rice
+2450,Salt
+2450,Turmeric
+2451,Potatoes
+2452,Biscuits
+2452,Sugar
+2452,Tea
+2453,Bread
+2453,Butter
+2453,Eggs
+2453,Potatoes
+2454,Biscuits
+2454,Mustard oil
+2454,Rice
+2454,Turmeric
+2455,Biscuits
+2455,Detergent
+2455,Lentils
+2455,Mustard oil
+2455,Rice
+2455,Salt
+2456,Onions
+2456,Tomatoes
+2457,Onions
+2457,Potatoes
+2457,Salt
+2458,Milk
+2458,Onions
+2458,Potatoes
+2458,Tomatoes
+2459,Soft drink
+2460,Instant noodles
+2460,Tomatoes
+2461,Bread
+2461,Butter
+2461,Milk
+2462,Onions
+2462,Potatoes
+2462,Tomatoes
+2463,Crisps
+2463,Instant noodles
+2463,Soft drink
+2464,Bread
+2464,Butter
+2464,Milk
+2465,Sugar
+2465,Tea
+2466,Bread
+2466,Eggs
+2466,Milk
+2466,Tomatoes
+2467,Bread
+2467,Eggs
+2467,Lentils
+2467,Mustard oil
+2467,Onions
+2467,Potatoes
+2467,Rice
+2468,Milk
+2468,Potatoes
+2469,Eggs
+2469,Onions
+2469,Potatoes
+2469,Tomatoes
+2470,Beaten rice
+2470,Lentils
+2470,Sugar
+2470,Yoghurt
+2471,Beaten rice
+2471,Shampoo
+2471,Yoghurt
+2472,Milk
+2472,Tea
+2473,Milk
+2474,Lentils
+2474,Mustard oil
+2474,Rice
+2475,Milk
+2476,Milk
+2476,Rice
+2477,Milk
+2478,Lentils
+2478,Mustard oil
+2478,Salt
+2479,Tomatoes
+2480,Onions
+2480,Potatoes
+2480,Tomatoes
+2481,Instant noodles
+2481,Soft drink
+2481,Sugar
+2482,Lentils
+2482,Milk
+2482,Rice
+2482,Turmeric
+2483,Beaten rice
+2483,Biscuits
+2483,Potatoes
+2483,Salt
+2484,Eggs
+2484,Potatoes
+2485,Mustard oil
+2485,Potatoes
+2485,Sugar
+2486,Bread
+2486,Eggs
+2487,Lentils
+2487,Mustard oil
+2487,Potatoes
+2487,Rice
+2487,Soft drink
+2488,Bread
+2488,Eggs
+2489,Eggs
+2489,Milk
+2490,Bread
+2490,Eggs
+2490,Ghee
+2490,Milk
+2490,Rice
+2491,Onions
+2491,Potatoes
+2491,Tea
+2491,Tomatoes
+2492,Ghee
+2493,Milk
+2494,Eggs
+2495,Rice
+2496,Instant noodles
+2496,Mustard oil
+2497,Beaten rice
+2497,Mustard oil
+2497,Yoghurt
+2498,Soap
+2499,Biscuits
+2499,Bread
+2499,Crisps
+2499,Milk
+2500,Shampoo
+2500,Soap
+2501,Biscuits
+2501,Milk
+2501,Sugar
+2501,Tea
+2502,Tomatoes
+2503,Tea
+2504,Crisps
+2504,Lentils
+2504,Milk
+2504,Rice
+2504,Salt
+2504,Turmeric
+2505,Onions
+2505,Potatoes
+2506,Biscuits
+2506,Milk
+2506,Onions
+2506,Sugar
+2507,Onions
+2507,Potatoes
+2507,Tomatoes
+2508,Onions
+2508,Potatoes
+2508,Tomatoes
+2509,Salt
+2510,Biscuits
+2510,Potatoes
+2511,Biscuits
+2511,Onions
+2511,Tomatoes
+2512,Bread
+2512,Crisps
+2512,Instant noodles
+2512,Potatoes
+2512,Soft drink
+2513,Biscuits
+2513,Bread
+2513,Butter
+2514,Detergent
+2514,Soap
+2514,Soft drink
+2515,Beaten rice
+2515,Yoghurt
+2516,Butter
+2516,Lentils
+2516,Mustard oil
+2516,Rice
+2516,Salt
+2516,Turmeric
+2517,Bread
+2517,Milk
+2518,Butter
+2518,Detergent
+2518,Eggs
+2518,Milk
+2518,Soap
+2519,Beaten rice
+2519,Potatoes
+2519,Rice
+2520,Onions
+2520,Potatoes
+2520,Tomatoes
+2521,Lentils
+2521,Rice
+2522,Bread
+2522,Eggs
+2522,Milk
+2522,Sugar
+2523,Detergent
+2523,Shampoo
+2523,Soap
+2523,Yoghurt
+2524,Eggs
+2524,Potatoes
+2524,Soap
+2524,Soft drink
+2525,Milk
+2526,Eggs
+2527,Mustard oil
+2527,Rice
+2527,Sugar
+2527,Tea
+2527,Turmeric
+2528,Instant noodles
+2528,Onions
+2528,Potatoes
+2528,Tomatoes
+2529,Milk
+2530,Lentils
+2530,Mustard oil
+2530,Rice
+2530,Salt
+2530,Tomatoes
+2531,Biscuits
+2531,Butter
+2531,Tomatoes
+2532,Instant noodles
+2532,Soft drink
+2533,Instant noodles
+2533,Onions
+2533,Potatoes
+2533,Tomatoes
+2534,Beaten rice
+2534,Sugar
+2534,Yoghurt
+2535,Lentils
+2535,Rice
+2536,Bread
+2536,Lentils
+2536,Rice
+2536,Salt
+2536,Turmeric
+2537,Detergent
+2537,Tomatoes
+2538,Beaten rice
+2538,Sugar
+2539,Bread
+2539,Potatoes
+2539,Tea
+2540,Biscuits
+2540,Milk
+2540,Onions
+2540,Sugar
+2540,Tea
+2541,Lentils
+2541,Mustard oil
+2541,Rice
+2542,Eggs
+2542,Tomatoes
+2542,Yoghurt
+2543,Biscuits
+2543,Instant noodles
+2543,Milk
+2543,Mustard oil
+2543,Onions
+2543,Sugar
+2543,Tea
+2544,Lentils
+2544,Mustard oil
+2544,Potatoes
+2544,Rice
+2544,Salt
+2545,Soft drink
+2545,Sugar
+2546,Lentils
+2546,Potatoes
+2547,Biscuits
+2547,Onions
+2547,Potatoes
+2547,Soft drink
+2547,Tomatoes
+2548,Onions
+2548,Potatoes
+2549,Crisps
+2549,Eggs
+2549,Instant noodles
+2549,Soft drink
+2550,Lentils
+2550,Mustard oil
+2550,Rice
+2551,Mustard oil
+2551,Onions
+2551,Rice
+2551,Sugar
+2552,Instant noodles
+2552,Lentils
+2552,Mustard oil
+2552,Rice
+2552,Salt
+2552,Turmeric
+2553,Lentils
+2553,Mustard oil
+2553,Rice
+2554,Lentils
+2554,Mustard oil
+2554,Rice
+2555,Biscuits
+2555,Eggs
+2555,Milk
+2555,Mustard oil
+2555,Rice
+2555,Tomatoes
+2556,Bread
+2556,Eggs
+2557,Butter
+2557,Crisps
+2557,Lentils
+2557,Mustard oil
+2557,Rice
+2557,Salt
+2558,Beaten rice
+2558,Rice
+2558,Sugar
+2558,Tea
+2558,Tomatoes
+2559,Lentils
+2559,Mustard oil
+2560,Mustard oil
+2560,Shampoo
+2561,Lentils
+2561,Mustard oil
+2561,Onions
+2561,Rice
+2561,Salt
+2562,Biscuits
+2562,Bread
+2562,Eggs
+2562,Milk
+2562,Sugar
+2562,Tea
+2563,Tomatoes
+2564,Biscuits
+2564,Milk
+2564,Rice
+2564,Salt
+2564,Sugar
+2564,Yoghurt
+2565,Detergent
+2565,Soft drink
+2566,Bread
+2566,Milk
+2566,Potatoes
+2566,Sugar
+2566,Tea
+2567,Soap
+2568,Tea
+2569,Tomatoes
+2570,Lentils
+2570,Milk
+2570,Mustard oil
+2571,Beaten rice
+2571,Onions
+2571,Potatoes
+2571,Tomatoes
+2572,Onions
+2572,Potatoes
+2572,Tomatoes
+2573,Soap
+2574,Beaten rice
+2574,Milk
+2575,Eggs
+2575,Sugar
+2575,Yoghurt
+2576,Bread
+2576,Mustard oil
+2576,Rice
+2576,Tea
+2577,Onions
+2577,Potatoes
+2577,Tomatoes
+2578,Eggs
+2578,Ghee
+2578,Instant noodles
+2578,Soft drink
+2578,Sugar
+2579,Detergent
+2579,Potatoes
+2579,Tomatoes
+2580,Bread
+2580,Butter
+2580,Eggs
+2581,Onions
+2581,Potatoes
+2581,Tomatoes
+2582,Milk
+2582,Soft drink
+2582,Sugar
+2583,Milk
+2583,Rice
+2583,Sugar
+2583,Tea
+2584,Bread
+2585,Beaten rice
+2585,Biscuits
+2585,Milk
+2585,Mustard oil
+2585,Sugar
+2585,Yoghurt
+2586,Beaten rice
+2586,Bread
+2586,Milk
+2586,Sugar
+2586,Yoghurt
+2587,Lentils
+2587,Potatoes
+2587,Sugar
+2587,Tomatoes
+2588,Biscuits
+2588,Crisps
+2588,Sugar
+2588,Tea
+2589,Mustard oil
+2589,Rice
+2589,Salt
+2589,Turmeric
+2590,Instant noodles
+2590,Lentils
+2590,Mustard oil
+2590,Rice
+2590,Salt
+2590,Turmeric
+2591,Milk
+2592,Biscuits
+2592,Detergent
+2592,Mustard oil
+2592,Turmeric
+2593,Biscuits
+2593,Eggs
+2593,Lentils
+2593,Rice
+2593,Tea
+2594,Bread
+2594,Butter
+2594,Milk
+2594,Tea
+2595,Crisps
+2595,Shampoo
+2596,Biscuits
+2596,Bread
+2596,Eggs
+2596,Milk
+2597,Milk
+2598,Potatoes
+2598,Tomatoes
+2599,Onions
+2599,Potatoes
+2599,Soft drink
+2600,Eggs
+2600,Potatoes
+2600,Tomatoes
+2601,Bread
+2601,Butter
+2601,Eggs
+2601,Sugar
+2601,Tea
+2601,Turmeric
+2602,Crisps
+2602,Milk
+2602,Mustard oil
+2602,Sugar
+2602,Tea
+2603,Crisps
+2603,Ghee
+2603,Instant noodles
+2604,Biscuits
+2604,Butter
+2604,Eggs
+2604,Milk
+2605,Biscuits
+2605,Lentils
+2605,Rice
+2605,Soap
+2605,Sugar
+2606,Crisps
+2606,Lentils
+2606,Milk
+2606,Rice
+2606,Salt
+2607,Bread
+2607,Crisps
+2607,Instant noodles
+2608,Biscuits
+2608,Eggs
+2608,Milk
+2608,Sugar
+2608,Tea
+2609,Biscuits
+2609,Milk
+2609,Sugar
+2609,Tea
+2610,Biscuits
+2610,Onions
+2610,Tomatoes
+2611,Crisps
+2611,Instant noodles
+2611,Soft drink
+2612,Crisps
+2612,Instant noodles
+2613,Bread
+2613,Eggs
+2614,Milk
+2614,Rice
+2614,Sugar
+2615,Crisps
+2615,Onions
+2615,Sugar
+2615,Tea
+2616,Instant noodles
+2616,Mustard oil
+2616,Potatoes
+2616,Tomatoes
+2617,Beaten rice
+2617,Sugar
+2617,Yoghurt
+2618,Biscuits
+2618,Sugar
+2619,Milk
+2619,Onions
+2619,Potatoes
+2619,Sugar
+2619,Tomatoes
+2619,Yoghurt
+2620,Lentils
+2620,Mustard oil
+2620,Rice
+2620,Salt
+2621,Lentils
+2621,Mustard oil
+2621,Soap
+2621,Turmeric
+2622,Crisps
+2622,Detergent
+2622,Milk
+2622,Shampoo
+2622,Yoghurt
+2623,Bread
+2623,Eggs
+2623,Milk
+2624,Lentils
+2624,Mustard oil
+2624,Rice
+2624,Salt
+2625,Lentils
+2625,Mustard oil
+2626,Soft drink
+2627,Butter
+2627,Onions
+2627,Potatoes
+2627,Tomatoes
+2627,Yoghurt
+2628,Bread
+2628,Soft drink
+2628,Tomatoes
+2628,Yoghurt
+2629,Bread
+2629,Butter
+2629,Milk
+2629,Rice
+2630,Milk
+2631,Crisps
+2631,Eggs
+2631,Instant noodles
+2631,Milk
+2631,Mustard oil
+2631,Soft drink
+2631,Tomatoes
+2632,Onions
+2632,Potatoes
+2632,Soft drink
+2632,Tomatoes
+2633,Milk
+2634,Onions
+2634,Tomatoes
+2634,Yoghurt
+2635,Milk
+2636,Lentils
+2636,Rice
+2637,Milk
+2637,Sugar
+2637,Tea
+2638,Bread
+2638,Ghee
+2638,Onions
+2638,Potatoes
+2638,Tomatoes
+2639,Bread
+2639,Butter
+2639,Eggs
+2639,Milk
+2640,Eggs
+2640,Soft drink
+2641,Salt
+2641,Sugar
+2641,Tea
+2642,Potatoes
+2642,Tomatoes
+2643,Bread
+2643,Eggs
+2643,Mustard oil
+2643,Rice
+2644,Eggs
+2644,Instant noodles
+2644,Soft drink
+2645,Crisps
+2646,Milk
+2646,Potatoes
+2647,Biscuits
+2647,Milk
+2647,Tea
+2648,Bread
+2648,Instant noodles
+2648,Onions
+2648,Potatoes
+2648,Tomatoes
+2649,Biscuits
+2649,Bread
+2649,Eggs
+2649,Milk
+2649,Shampoo
+2650,Potatoes
+2650,Tomatoes
+2651,Onions
+2651,Potatoes
+2652,Biscuits
+2652,Instant noodles
+2652,Milk
+2652,Rice
+2652,Sugar
+2652,Tomatoes
+2653,Milk
+2654,Bread
+2654,Eggs
+2654,Milk
+2654,Onions
+2654,Soft drink
+2654,Sugar
+2654,Tea
+2654,Yoghurt
+2655,Onions
+2655,Potatoes
+2655,Tomatoes
+2656,Bread
+2656,Eggs
+2656,Lentils
+2656,Milk
+2657,Ghee
+2657,Milk
+2657,Sugar
+2658,Eggs
+2658,Shampoo
+2658,Soap
+2659,Instant noodles
+2659,Onions
+2659,Potatoes
+2659,Soap
+2660,Onions
+2660,Potatoes
+2661,Bread
+2661,Lentils
+2661,Mustard oil
+2661,Rice
+2661,Salt
+2662,Lentils
+2662,Mustard oil
+2662,Rice
+2663,Eggs
+2664,Biscuits
+2664,Potatoes
+2665,Onions
+2665,Potatoes
+2665,Tomatoes
+2666,Biscuits
+2666,Instant noodles
+2666,Milk
+2666,Tea
+2667,Biscuits
+2667,Instant noodles
+2667,Milk
+2667,Tea
+2667,Turmeric
+2668,Lentils
+2668,Mustard oil
+2668,Rice
+2668,Salt
+2668,Turmeric
+2669,Crisps
+2670,Onions
+2670,Tomatoes
+2671,Lentils
+2671,Milk
+2671,Sugar
+2671,Tea
+2672,Eggs
+2672,Milk
+2672,Mustard oil
+2672,Shampoo
+2673,Eggs
+2674,Onions
+2674,Rice
+2674,Sugar
+2675,Crisps
+2675,Instant noodles
+2675,Soft drink
+2676,Potatoes
+2676,Salt
+2676,Tea
+2676,Tomatoes
+2677,Eggs
+2677,Instant noodles
+2678,Biscuits
+2678,Milk
+2678,Soft drink
+2678,Sugar
+2678,Tea
+2679,Instant noodles
+2679,Soft drink
+2680,Sugar
+2680,Yoghurt
+2681,Bread
+2681,Butter
+2681,Eggs
+2681,Milk
+2681,Sugar
+2682,Onions
+2682,Tomatoes
+2683,Onions
+2683,Potatoes
+2683,Rice
+2683,Sugar
+2683,Tomatoes
+2684,Bread
+2684,Butter
+2684,Instant noodles
+2684,Milk
+2684,Onions
+2684,Turmeric
+2685,Biscuits
+2685,Instant noodles
+2685,Soft drink
+2686,Biscuits
+2686,Eggs
+2686,Instant noodles
+2686,Shampoo
+2686,Soft drink
+2687,Milk
+2688,Shampoo
+2688,Soap
+2689,Onions
+2689,Potatoes
+2689,Soap
+2689,Tomatoes
+2690,Bread
+2690,Eggs
+2691,Milk
+2692,Yoghurt
+2693,Sugar
+2693,Tomatoes
+2694,Eggs
+2694,Onions
+2694,Sugar
+2694,Tomatoes
+2695,Tomatoes
+2696,Detergent
+2696,Soap
+2697,Bread
+2697,Butter
+2697,Eggs
+2698,Milk
+2698,Sugar
+2699,Biscuits
+2699,Milk
+2699,Sugar
+2699,Tea
+2700,Bread
+2700,Eggs
+2700,Mustard oil
+2701,Eggs
+2701,Mustard oil
+2701,Rice
+2702,Crisps
+2702,Mustard oil
+2702,Soft drink
+2703,Biscuits
+2703,Crisps
+2703,Instant noodles
+2703,Soft drink
+2703,Tomatoes
+2704,Bread
+2704,Eggs
+2704,Mustard oil
+2705,Lentils
+2705,Mustard oil
+2705,Rice
+2705,Salt
+2705,Turmeric
+2706,Crisps
+2706,Instant noodles
+2706,Soft drink
+2707,Onions
+2707,Potatoes
+2707,Tomatoes
+2708,Bread
+2708,Butter
+2708,Eggs
+2709,Instant noodles
+2709,Tea
+2710,Crisps
+2710,Instant noodles
+2710,Lentils
+2710,Rice
+2710,Soft drink
+2711,Bread
+2711,Butter
+2711,Eggs
+2712,Bread
+2712,Eggs
+2712,Milk
+2712,Turmeric
+2713,Lentils
+2713,Milk
+2713,Mustard oil
+2713,Rice
+2714,Detergent
+2714,Shampoo
+2714,Sugar
+2715,Beaten rice
+2715,Biscuits
+2715,Instant noodles
+2715,Potatoes
+2715,Yoghurt
+2716,Bread
+2716,Eggs
+2716,Milk
+2717,Bread
+2717,Milk
+2718,Biscuits
+2719,Beaten rice
+2719,Sugar
+2719,Yoghurt
+2720,Lentils
+2720,Rice
+2720,Soap
+2721,Onions
+2721,Potatoes
+2721,Tomatoes
+2722,Mustard oil
+2722,Rice
+2722,Salt
+2722,Turmeric
+2723,Crisps
+2723,Eggs
+2723,Ghee
+2723,Instant noodles
+2723,Soft drink
+2723,Turmeric
+2724,Instant noodles
+2725,Crisps
+2725,Instant noodles
+2725,Soft drink
+2726,Crisps
+2726,Instant noodles
+2726,Soft drink
+2727,Bread
+2727,Lentils
+2727,Mustard oil
+2727,Rice
+2727,Salt
+2727,Turmeric
+2728,Crisps
+2728,Instant noodles
+2728,Lentils
+2728,Mustard oil
+2728,Rice
+2729,Milk
+2730,Lentils
+2730,Rice
+2730,Salt
+2731,Biscuits
+2731,Tea
+2732,Butter
+2732,Mustard oil
+2732,Rice
+2732,Shampoo
+2732,Sugar
+2733,Biscuits
+2733,Soap
+2733,Sugar
+2733,Tea
+2734,Lentils
+2734,Mustard oil
+2734,Potatoes
+2734,Rice
+2735,Biscuits
+2735,Milk
+2735,Sugar
+2735,Tea
+2735,Tomatoes
+2736,Mustard oil
+2737,Eggs
+2737,Potatoes
+2737,Tomatoes
+2738,Milk
+2738,Sugar
+2739,Milk
+2740,Milk
+2740,Potatoes
+2740,Tomatoes
+2741,Crisps
+2741,Eggs
+2741,Instant noodles
+2742,Salt
+2742,Sugar
+2743,Lentils
+2743,Milk
+2743,Mustard oil
+2743,Rice
+2743,Salt
+2743,Turmeric
+2744,Bread
+2744,Milk
+2745,Biscuits
+2745,Milk
+2745,Onions
+2745,Sugar
+2745,Tea
+2746,Soft drink
+2747,Rice
+2747,Soft drink
+2747,Tea
+2748,Bread
+2748,Eggs
+2748,Milk
+2749,Crisps
+2749,Eggs
+2749,Instant noodles
+2749,Onions
+2749,Potatoes
+2749,Shampoo
+2749,Soft drink
+2749,Sugar
+2750,Onions
+2750,Potatoes
+2751,Bread
+2751,Instant noodles
+2751,Onions
+2751,Potatoes
+2751,Tomatoes
+2751,Turmeric
+2752,Lentils
+2752,Rice
+2753,Crisps
+2753,Eggs
+2753,Instant noodles
+2753,Soap
+2753,Soft drink
+2754,Milk
+2755,Instant noodles
+2755,Lentils
+2755,Milk
+2755,Rice
+2756,Mustard oil
+2756,Rice
+2756,Tea
+2756,Turmeric
+2757,Detergent
+2757,Onions
+2757,Shampoo
+2758,Sugar
+2759,Mustard oil
+2759,Sugar
+2759,Tea
+2760,Detergent
+2760,Milk
+2760,Sugar
+2761,Milk
+2762,Lentils
+2762,Mustard oil
+2762,Rice
+2763,Biscuits
+2763,Lentils
+2764,Crisps
+2764,Eggs
+2764,Instant noodles
+2764,Milk
+2764,Soft drink
+2764,Turmeric
+2765,Lentils
+2765,Onions
+2765,Potatoes
+2765,Tomatoes
+2766,Bread
+2766,Butter
+2766,Milk
+2767,Bread
+2767,Butter
+2767,Eggs
+2767,Onions
+2767,Tea
+2768,Beaten rice
+2768,Milk
+2768,Sugar
+2768,Yoghurt
+2769,Milk
+2769,Sugar
+2770,Lentils
+2770,Mustard oil
+2770,Rice
+2770,Salt
+2771,Lentils
+2771,Shampoo
+2771,Sugar
+2772,Butter
+2772,Eggs
+2772,Onions
+2772,Potatoes
+2772,Salt
+2773,Biscuits
+2773,Lentils
+2773,Mustard oil
+2773,Rice
+2773,Salt
+2773,Tomatoes
+2773,Yoghurt
+2774,Milk
+2775,Crisps
+2775,Onions
+2775,Potatoes
+2776,Lentils
+2776,Mustard oil
+2776,Rice
+2776,Tea
+2777,Instant noodles
+2777,Lentils
+2777,Mustard oil
+2777,Rice
+2777,Turmeric
+2778,Onions
+2778,Tomatoes
+2779,Crisps
+2779,Soft drink
+2780,Lentils
+2780,Mustard oil
+2780,Turmeric
+2781,Lentils
+2781,Mustard oil
+2781,Onions
+2781,Salt
+2782,Biscuits
+2782,Bread
+2782,Crisps
+2782,Sugar
+2782,Tea
+2783,Beaten rice
+2783,Eggs
+2783,Instant noodles
+2783,Salt
+2784,Milk
+2785,Lentils
+2785,Rice
+2785,Salt
+2786,Onions
+2786,Potatoes
+2787,Milk
+2788,Lentils
+2788,Sugar
+2788,Tea
+2789,Crisps
+2789,Shampoo
+2790,Bread
+2790,Potatoes
+2790,Soap
+2790,Soft drink
+2791,Soft drink
+2792,Tomatoes
+2793,Biscuits
+2793,Potatoes
+2793,Sugar
+2793,Tea
+2794,Lentils
+2794,Mustard oil
+2794,Rice
+2794,Turmeric
+2795,Bread
+2795,Crisps
+2795,Eggs
+2795,Soft drink
+2796,Biscuits
+2796,Milk
+2796,Rice
+2796,Tea
+2797,Beaten rice
+2797,Biscuits
+2797,Instant noodles
+2797,Sugar
+2797,Yoghurt
+2798,Detergent
+2798,Milk
+2798,Shampoo
+2798,Soap
+2798,Soft drink
+2799,Bread
+2799,Eggs
+2799,Instant noodles
+2799,Milk
+2800,Tomatoes
+2801,Instant noodles
+2801,Milk
+2801,Sugar
+2801,Tea
+2802,Biscuits
+2802,Milk
+2802,Sugar
+2802,Tea
+2802,Yoghurt
+2803,Lentils
+2803,Mustard oil
+2803,Rice
+2803,Turmeric
+2804,Biscuits
+2804,Milk
+2804,Potatoes
+2804,Sugar
+2804,Tea
+2805,Lentils
+2805,Mustard oil
+2805,Rice
+2806,Bread
+2806,Milk
+2806,Soft drink
+2807,Bread
+2807,Milk
+2807,Shampoo
+2808,Milk
+2808,Soap
+2808,Sugar
+2808,Tea
+2809,Crisps
+2809,Eggs
+2809,Lentils
+2809,Soft drink
+2810,Crisps
+2810,Rice
+2810,Sugar
+2811,Biscuits
+2811,Milk
+2811,Turmeric
+2812,Potatoes
+2812,Sugar
+2813,Milk
+2814,Onions
+2814,Tomatoes
+2815,Onions
+2815,Potatoes
+2815,Tomatoes
+2816,Instant noodles
+2817,Instant noodles
+2817,Onions
+2817,Potatoes
+2817,Tomatoes
+2818,Butter
+2818,Eggs
+2819,Onions
+2819,Potatoes
+2819,Tomatoes
+2820,Onions
+2820,Potatoes
+2820,Tomatoes
+2821,Lentils
+2821,Mustard oil
+2821,Rice
+2821,Shampoo
+2822,Biscuits
+2822,Milk
+2822,Sugar
+2822,Tea
+2823,Milk
+2823,Potatoes
+2824,Eggs
+2824,Milk
+2824,Sugar
+2824,Tea
+2825,Bread
+2826,Biscuits
+2826,Lentils
+2826,Mustard oil
+2826,Rice
+2826,Tea
+2826,Turmeric
+2827,Crisps
+2827,Detergent
+2827,Eggs
+2827,Instant noodles
+2827,Soft drink
+2828,Lentils
+2829,Crisps
+2829,Eggs
+2829,Mustard oil
+2829,Soft drink
+2829,Tomatoes
+2830,Eggs
+2830,Soft drink
+2831,Milk
+2832,Bread
+2832,Eggs
+2832,Instant noodles
+2832,Milk
+2832,Soft drink
+2833,Instant noodles
+2833,Rice
+2833,Tomatoes
+2834,Beaten rice
+2834,Instant noodles
+2834,Sugar
+2834,Yoghurt
+2835,Biscuits
+2835,Instant noodles
+2835,Soft drink
+2836,Biscuits
+2836,Lentils
+2836,Rice
+2836,Turmeric
+2837,Mustard oil
+2838,Onions
+2838,Potatoes
+2839,Beaten rice
+2839,Sugar
+2840,Lentils
+2840,Potatoes
+2840,Rice
+2841,Soft drink
+2842,Lentils
+2842,Mustard oil
+2842,Rice
+2842,Salt
+2843,Instant noodles
+2844,Bread
+2844,Butter
+2845,Shampoo
+2845,Soap
+2846,Detergent
+2847,Bread
+2847,Eggs
+2848,Onions
+2848,Potatoes
+2848,Soft drink
+2849,Beaten rice
+2849,Crisps
+2849,Instant noodles
+2849,Onions
+2849,Soft drink
+2850,Biscuits
+2850,Milk
+2850,Sugar
+2851,Crisps
+2851,Eggs
+2851,Instant noodles
+2851,Potatoes
+2851,Soft drink
+2852,Eggs
+2852,Soft drink
+2853,Bread
+2853,Eggs
+2853,Milk
+2854,Eggs
+2855,Bread
+2855,Eggs
+2855,Instant noodles
+2855,Milk
+2856,Milk
+2857,Crisps
+2857,Instant noodles
+2858,Bread
+2858,Detergent
+2859,Milk
+2859,Tea
+2860,Lentils
+2860,Salt
+2860,Turmeric
+2861,Biscuits
+2861,Milk
+2861,Sugar
+2861,Tea
+2862,Detergent
+2862,Shampoo
+2862,Soap
+2863,Bread
+2863,Eggs
+2863,Milk
+2864,Biscuits
+2864,Milk
+2864,Sugar
+2864,Tea
+2865,Potatoes
+2865,Tea
+2865,Yoghurt
+2866,Eggs
+2866,Ghee
+2866,Sugar
+2866,Tea
+2867,Bread
+2867,Instant noodles
+2867,Mustard oil
+2867,Rice
+2867,Salt
+2868,Biscuits
+2868,Sugar
+2868,Tea
+2868,Yoghurt
+2869,Shampoo
+2869,Soap
+2870,Onions
+2870,Potatoes
+2870,Tomatoes
+2871,Milk
+2871,Tomatoes
+2872,Bread
+2872,Butter
+2872,Crisps
+2873,Instant noodles
+2874,Crisps
+2874,Eggs
+2874,Instant noodles
+2874,Soft drink
+2875,Beaten rice
+2875,Sugar
+2875,Yoghurt
+2876,Milk
+2877,Beaten rice
+2877,Yoghurt
+2878,Potatoes
+2878,Soft drink
+2878,Tomatoes
+2879,Bread
+2879,Eggs
+2879,Tea
+2880,Onions
+2880,Potatoes
+2880,Tomatoes
+2881,Lentils
+2881,Milk
+2881,Mustard oil
+2881,Onions
+2881,Rice
+2881,Salt
+2882,Lentils
+2882,Rice
+2882,Tea
+2882,Yoghurt
+2883,Milk
+2883,Sugar
+2884,Ghee
+2884,Instant noodles
+2884,Lentils
+2884,Rice
+2884,Turmeric
+2884,Yoghurt
+2885,Detergent
+2885,Onions
+2885,Potatoes
+2885,Salt
+2886,Milk
+2887,Crisps
+2887,Tomatoes
+2888,Milk
+2889,Crisps
+2889,Ghee
+2889,Instant noodles
+2890,Onions
+2891,Instant noodles
+2891,Milk
+2891,Soft drink
+2892,Lentils
+2892,Mustard oil
+2892,Rice
+2892,Salt
+2892,Turmeric
+2893,Milk
+2893,Onions
+2893,Potatoes
+2893,Tomatoes
+2894,Lentils
+2894,Mustard oil
+2894,Rice
+2894,Turmeric
+2895,Biscuits
+2895,Crisps
+2895,Sugar
+2896,Detergent
+2896,Shampoo
+2896,Soap
+2897,Biscuits
+2897,Milk
+2897,Tea
+2897,Yoghurt
+2898,Lentils
+2898,Milk
+2898,Mustard oil
+2898,Rice
+2898,Salt
+2899,Lentils
+2899,Mustard oil
+2899,Rice
+2899,Salt
+2899,Turmeric
+2900,Beaten rice
+2900,Tea
+2901,Milk
+2902,Onions
+2902,Potatoes
+2902,Tomatoes
+2903,Beaten rice
+2903,Tea
+2903,Yoghurt
+2904,Onions
+2904,Potatoes
+2904,Salt
+2904,Tomatoes
+2905,Butter
+2905,Mustard oil
+2905,Shampoo
+2906,Biscuits
+2906,Detergent
+2906,Rice
+2906,Shampoo
+2906,Soap
+2906,Sugar
+2907,Biscuits
+2907,Rice
+2907,Salt
+2907,Sugar
+2908,Lentils
+2909,Mustard oil
+2909,Sugar
+2909,Yoghurt
+2910,Lentils
+2910,Mustard oil
+2910,Rice
+2910,Turmeric
+2911,Milk
+2912,Biscuits
+2912,Milk
+2912,Sugar
+2912,Tea
+2913,Beaten rice
+2913,Bread
+2913,Butter
+2913,Eggs
+2913,Milk
+2914,Instant noodles
+2914,Onions
+2914,Potatoes
+2914,Salt
+2915,Crisps
+2915,Instant noodles
+2916,Bread
+2916,Lentils
+2916,Milk
+2917,Milk
+2918,Onions
+2918,Potatoes
+2919,Biscuits
+2919,Crisps
+2919,Tea
+2920,Butter
+2920,Detergent
+2920,Lentils
+2920,Mustard oil
+2920,Rice
+2920,Tea
+2920,Turmeric
+2921,Salt
+2922,Biscuits
+2922,Tea
+2922,Tomatoes
+2923,Biscuits
+2923,Sugar
+2923,Tea
+2924,Bread
+2924,Butter
+2924,Eggs
+2925,Lentils
+2925,Rice
+2925,Tomatoes
+2925,Turmeric
+2926,Eggs
+2926,Milk
+2927,Milk
+2928,Sugar
+2929,Tea
+2930,Crisps
+2930,Milk
+2930,Onions
+2930,Potatoes
+2930,Tomatoes
+2931,Soap
+2931,Tea
+2932,Instant noodles
+2932,Onions
+2932,Potatoes
+2932,Tomatoes
+2933,Bread
+2933,Butter
+2933,Eggs
+2933,Lentils
+2933,Milk
+2934,Milk
+2934,Sugar
+2934,Tea
+2935,Detergent
+2935,Lentils
+2935,Mustard oil
+2935,Salt
+2935,Turmeric
+2936,Biscuits
+2936,Sugar
+2936,Tea
+2936,Tomatoes
+2937,Beaten rice
+2937,Ghee
+2937,Milk
+2937,Soft drink
+2937,Sugar
+2938,Lentils
+2938,Mustard oil
+2938,Rice
+2939,Milk
+2939,Sugar
+2940,Onions
+2940,Tomatoes
+2941,Biscuits
+2941,Onions
+2941,Potatoes
+2941,Tomatoes
+2942,Instant noodles
+2943,Beaten rice
+2943,Yoghurt
+2944,Onions
+2944,Potatoes
+2944,Tomatoes
+2945,Ghee
+2946,Milk
+2947,Beaten rice
+2947,Instant noodles
+2947,Milk
+2947,Yoghurt
+2948,Bread
+2948,Mustard oil
+2948,Rice
+2948,Soft drink
+2949,Bread
+2949,Potatoes
+2950,Potatoes
+2951,Lentils
+2951,Rice
+2951,Salt
+2951,Turmeric
+2952,Biscuits
+2952,Milk
+2952,Sugar
+2953,Tomatoes
+2954,Milk
+2955,Biscuits
+2955,Bread
+2955,Crisps
+2955,Milk
+2955,Rice
+2955,Sugar
+2955,Tea
+2956,Onions
+2957,Butter
+2957,Eggs
+2958,Bread
+2958,Butter
+2958,Instant noodles
+2958,Milk
+2958,Turmeric
+2959,Beaten rice
+2959,Lentils
+2959,Yoghurt
+2960,Onions
+2960,Potatoes
+2960,Tomatoes
+2961,Biscuits
+2961,Butter
+2961,Eggs
+2961,Sugar
+2961,Tea
+2962,Onions
+2962,Potatoes
+2962,Tomatoes
+2963,Lentils
+2963,Mustard oil
+2963,Potatoes
+2963,Rice
+2963,Salt
+2964,Sugar
+2965,Milk
+2966,Lentils
+2966,Mustard oil
+2966,Rice
+2967,Eggs
+2967,Lentils
+2967,Turmeric
+2968,Bread
+2968,Eggs
+2968,Milk
+2969,Mustard oil
+2969,Rice
+2969,Salt
+2969,Turmeric
+2970,Biscuits
+2970,Lentils
+2970,Sugar
+2971,Onions
+2971,Potatoes
+2971,Tomatoes
+2972,Eggs
+2972,Lentils
+2972,Onions
+2973,Crisps
+2973,Instant noodles
+2973,Mustard oil
+2973,Soft drink
+2974,Beaten rice
+2974,Yoghurt
+2975,Lentils
+2975,Rice
+2975,Salt
+2975,Turmeric
+2976,Bread
+2976,Butter
+2976,Eggs
+2976,Potatoes
+2977,Beaten rice
+2977,Potatoes
+2977,Yoghurt
+2978,Biscuits
+2978,Milk
+2978,Sugar
+2979,Milk
+2980,Crisps
+2980,Instant noodles
+2980,Soft drink
+2981,Crisps
+2981,Eggs
+2981,Instant noodles
+2981,Soft drink
+2982,Instant noodles
+2982,Potatoes
+2982,Tomatoes
+2983,Onions
+2983,Potatoes
+2984,Milk
+2985,Bread
+2985,Eggs
+2986,Beaten rice
+2986,Biscuits
+2986,Tea
+2986,Yoghurt
+2987,Onions
+2987,Potatoes
+2987,Tomatoes
+2988,Lentils
+2988,Rice
+2988,Salt
+2988,Turmeric
+2989,Soft drink
+2989,Yoghurt
+2990,Potatoes
+2991,Bread
+2991,Eggs
+2991,Lentils
+2992,Milk
+2992,Yoghurt
+2993,Biscuits
+2993,Milk
+2993,Sugar
+2994,Shampoo
+2994,Soap
+2995,Crisps
+2995,Instant noodles
+2995,Potatoes
+2996,Milk
+2997,Biscuits
+2997,Milk
+2998,Biscuits
+2998,Milk
+2998,Rice
+2998,Sugar
+2998,Tea
+2999,Butter
+2999,Milk
+3000,Instant noodles
+3000,Milk
+3000,Tomatoes

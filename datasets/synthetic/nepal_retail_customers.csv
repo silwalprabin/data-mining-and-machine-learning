@@ -1,0 +1,901 @@
+customer_id,recency_days,visits_per_year,avg_basket_npr,annual_spend_npr,online_share,age,true_segment
+C0001,22,16,7091.0,113456.0,0.1,40,Monthly bulk buyer
+C0002,17,21,7163.0,150420.0,0.19,45,Monthly bulk buyer
+C0003,18,30,1592.0,47774.0,0.85,27,Young online shopper
+C0004,13,47,2290.0,107632.0,0.89,18,Young online shopper
+C0005,25,15,6834.0,102514.0,0.0,42,Monthly bulk buyer
+C0006,11,34,3439.0,116911.0,0.74,23,Young online shopper
+C0007,10,28,2267.0,63478.0,0.72,29,Young online shopper
+C0008,10,20,2032.0,40643.0,0.73,26,Young online shopper
+C0009,35,13,6803.0,88441.0,0.08,44,Monthly bulk buyer
+C0010,17,32,3013.0,96430.0,0.69,22,Young online shopper
+C0011,13,38,2109.0,80146.0,0.73,18,Young online shopper
+C0012,131,3,3319.0,9957.0,0.34,35,Festival-only visitor
+C0013,12,40,1897.0,75887.0,0.82,33,Young online shopper
+C0014,29,22,6200.0,136399.0,0.23,41,Monthly bulk buyer
+C0015,118,5,4348.0,21741.0,0.28,30,Festival-only visitor
+C0016,14,12,5465.0,65578.0,0.05,27,Monthly bulk buyer
+C0017,12,42,2509.0,105383.0,0.75,26,Young online shopper
+C0018,73,1,4744.0,4744.0,0.18,45,Festival-only visitor
+C0019,9,37,2454.0,90780.0,0.88,19,Young online shopper
+C0020,7,80,718.0,57402.0,0.08,53,Daily neighbourhood shopper
+C0021,5,67,432.0,28932.0,0.09,46,Daily neighbourhood shopper
+C0022,3,94,675.0,63471.0,0.0,47,Daily neighbourhood shopper
+C0023,11,31,2701.0,83716.0,0.93,22,Young online shopper
+C0024,3,95,477.0,45291.0,0.04,47,Daily neighbourhood shopper
+C0025,16,35,3720.0,130216.0,0.91,27,Young online shopper
+C0026,29,11,4148.0,45624.0,0.0,39,Monthly bulk buyer
+C0027,20,19,5891.0,111933.0,0.08,37,Monthly bulk buyer
+C0028,5,109,696.0,75879.0,0.32,40,Daily neighbourhood shopper
+C0029,10,74,474.0,35086.0,0.05,45,Daily neighbourhood shopper
+C0030,5,76,810.0,61572.0,0.0,46,Daily neighbourhood shopper
+C0031,11,35,1982.0,69378.0,0.83,35,Young online shopper
+C0032,6,69,698.0,48155.0,0.0,43,Daily neighbourhood shopper
+C0033,13,32,2072.0,66293.0,0.78,16,Young online shopper
+C0034,17,20,1710.0,34193.0,0.7,42,Young online shopper
+C0035,14,19,6666.0,126656.0,0.08,34,Monthly bulk buyer
+C0036,89,1,4232.0,4232.0,0.33,26,Festival-only visitor
+C0037,14,12,7174.0,86082.0,0.04,28,Monthly bulk buyer
+C0038,7,118,721.0,85096.0,0.0,47,Daily neighbourhood shopper
+C0039,33,17,7160.0,121714.0,0.03,46,Monthly bulk buyer
+C0040,8,107,719.0,76897.0,0.11,44,Daily neighbourhood shopper
+C0041,4,105,397.0,41667.0,0.19,56,Daily neighbourhood shopper
+C0042,157,5,5502.0,27510.0,0.25,22,Festival-only visitor
+C0043,29,11,6560.0,72157.0,0.17,40,Monthly bulk buyer
+C0044,14,26,1660.0,43153.0,0.81,16,Young online shopper
+C0045,3,139,473.0,65751.0,0.07,57,Daily neighbourhood shopper
+C0046,4,128,928.0,118817.0,0.0,50,Daily neighbourhood shopper
+C0047,94,4,3176.0,12703.0,0.17,39,Festival-only visitor
+C0048,9,49,1691.0,82854.0,0.75,32,Young online shopper
+C0049,7,41,2958.0,121271.0,0.91,28,Young online shopper
+C0050,28,26,2781.0,72305.0,0.77,22,Young online shopper
+C0051,6,106,893.0,94624.0,0.0,52,Daily neighbourhood shopper
+C0052,23,12,7438.0,89254.0,0.18,35,Monthly bulk buyer
+C0053,13,16,11021.0,176335.0,0.09,45,Monthly bulk buyer
+C0054,69,4,4780.0,19120.0,0.35,40,Festival-only visitor
+C0055,5,190,825.0,156819.0,0.0,47,Daily neighbourhood shopper
+C0056,22,13,7305.0,94967.0,0.12,50,Monthly bulk buyer
+C0057,15,42,2034.0,85446.0,0.82,29,Young online shopper
+C0058,13,20,2071.0,41428.0,0.71,16,Young online shopper
+C0059,26,22,6304.0,138683.0,0.0,30,Monthly bulk buyer
+C0060,5,100,482.0,48210.0,0.0,53,Daily neighbourhood shopper
+C0061,38,14,7630.0,106823.0,0.04,49,Monthly bulk buyer
+C0062,104,1,5001.0,5001.0,0.37,28,Festival-only visitor
+C0063,5,81,721.0,58373.0,0.03,56,Daily neighbourhood shopper
+C0064,7,20,2305.0,46099.0,0.85,34,Young online shopper
+C0065,22,23,2967.0,68250.0,0.78,30,Young online shopper
+C0066,3,97,749.0,72617.0,0.0,47,Daily neighbourhood shopper
+C0067,12,22,1643.0,36146.0,0.77,22,Young online shopper
+C0068,11,13,6574.0,85456.0,0.11,41,Monthly bulk buyer
+C0069,12,21,6022.0,126457.0,0.05,41,Monthly bulk buyer
+C0070,12,44,2497.0,109846.0,0.88,16,Young online shopper
+C0071,6,157,960.0,150741.0,0.0,45,Daily neighbourhood shopper
+C0072,5,92,852.0,78349.0,0.0,57,Daily neighbourhood shopper
+C0073,5,71,602.0,42754.0,0.0,52,Daily neighbourhood shopper
+C0074,9,87,540.0,46950.0,0.11,54,Daily neighbourhood shopper
+C0075,23,11,8898.0,97878.0,0.0,39,Monthly bulk buyer
+C0076,37,18,6569.0,118234.0,0.01,43,Monthly bulk buyer
+C0077,3,98,610.0,59791.0,0.04,52,Daily neighbourhood shopper
+C0078,20,29,2152.0,62417.0,0.77,17,Young online shopper
+C0079,10,11,5970.0,65665.0,0.05,40,Monthly bulk buyer
+C0080,17,32,1588.0,50825.0,0.84,28,Young online shopper
+C0081,17,18,1685.0,30331.0,0.81,31,Young online shopper
+C0082,15,29,2574.0,74645.0,0.69,31,Young online shopper
+C0083,6,69,558.0,38503.0,0.0,52,Daily neighbourhood shopper
+C0084,6,120,665.0,79768.0,0.01,44,Daily neighbourhood shopper
+C0085,155,7,5299.0,37093.0,0.15,26,Festival-only visitor
+C0086,11,24,1253.0,30068.0,0.75,16,Young online shopper
+C0087,12,16,4644.0,74309.0,0.14,39,Monthly bulk buyer
+C0088,167,3,4436.0,13309.0,0.22,40,Festival-only visitor
+C0089,4,62,866.0,53673.0,0.06,55,Daily neighbourhood shopper
+C0090,27,12,7048.0,84577.0,0.04,37,Monthly bulk buyer
+C0091,17,17,4873.0,82849.0,0.15,48,Monthly bulk buyer
+C0092,4,75,711.0,53337.0,0.09,49,Daily neighbourhood shopper
+C0093,3,61,550.0,33580.0,0.0,58,Daily neighbourhood shopper
+C0094,10,15,2141.0,32119.0,0.83,30,Young online shopper
+C0095,5,74,599.0,44347.0,0.0,61,Daily neighbourhood shopper
+C0096,10,16,7058.0,112936.0,0.0,47,Monthly bulk buyer
+C0097,4,106,535.0,56677.0,0.24,45,Daily neighbourhood shopper
+C0098,18,36,2263.0,81479.0,0.84,33,Young online shopper
+C0099,11,9,6020.0,54184.0,0.06,39,Monthly bulk buyer
+C0100,79,2,4295.0,8589.0,0.3,38,Festival-only visitor
+C0101,119,2,4299.0,8598.0,0.27,39,Festival-only visitor
+C0102,7,104,610.0,63483.0,0.0,55,Daily neighbourhood shopper
+C0103,158,6,5115.0,30689.0,0.24,36,Festival-only visitor
+C0104,9,22,2514.0,55306.0,0.85,22,Young online shopper
+C0105,10,70,647.0,45285.0,0.03,45,Daily neighbourhood shopper
+C0106,3,101,722.0,72965.0,0.1,49,Daily neighbourhood shopper
+C0107,24,19,4783.0,90884.0,0.0,35,Monthly bulk buyer
+C0108,18,23,9805.0,225524.0,0.08,43,Monthly bulk buyer
+C0109,163,2,4638.0,9276.0,0.21,35,Festival-only visitor
+C0110,4,74,548.0,40565.0,0.17,45,Daily neighbourhood shopper
+C0111,5,105,597.0,62680.0,0.16,50,Daily neighbourhood shopper
+C0112,19,27,1860.0,50220.0,0.9,23,Young online shopper
+C0113,9,8,6365.0,50920.0,0.14,46,Monthly bulk buyer
+C0114,5,102,609.0,62091.0,0.02,50,Daily neighbourhood shopper
+C0115,8,111,844.0,93630.0,0.12,43,Daily neighbourhood shopper
+C0116,8,122,656.0,80040.0,0.1,47,Daily neighbourhood shopper
+C0117,26,8,8426.0,67409.0,0.2,25,Monthly bulk buyer
+C0118,9,100,573.0,57331.0,0.0,46,Daily neighbourhood shopper
+C0119,26,35,1905.0,66662.0,0.86,26,Young online shopper
+C0120,14,13,6497.0,84457.0,0.15,34,Monthly bulk buyer
+C0121,3,72,620.0,44666.0,0.18,55,Daily neighbourhood shopper
+C0122,16,18,8279.0,149014.0,0.07,41,Monthly bulk buyer
+C0123,9,38,2716.0,103206.0,0.92,29,Young online shopper
+C0124,15,26,6205.0,161318.0,0.17,35,Monthly bulk buyer
+C0125,5,107,614.0,65702.0,0.05,44,Daily neighbourhood shopper
+C0126,206,1,5028.0,5028.0,0.33,45,Festival-only visitor
+C0127,4,120,703.0,84397.0,0.05,57,Daily neighbourhood shopper
+C0128,4,69,816.0,56294.0,0.0,48,Daily neighbourhood shopper
+C0129,23,19,5787.0,109956.0,0.1,37,Monthly bulk buyer
+C0130,4,89,965.0,85851.0,0.0,42,Daily neighbourhood shopper
+C0131,7,37,1827.0,67593.0,0.7,31,Young online shopper
+C0132,6,94,546.0,51329.0,0.07,60,Daily neighbourhood shopper
+C0133,90,5,3088.0,15439.0,0.28,36,Festival-only visitor
+C0134,21,37,2382.0,88140.0,0.84,30,Young online shopper
+C0135,6,24,2728.0,65465.0,0.74,30,Young online shopper
+C0136,5,98,781.0,76513.0,0.07,51,Daily neighbourhood shopper
+C0137,25,15,7565.0,113468.0,0.1,46,Monthly bulk buyer
+C0138,176,5,4783.0,23914.0,0.14,41,Festival-only visitor
+C0139,200,1,4532.0,4532.0,0.24,31,Festival-only visitor
+C0140,10,83,711.0,59014.0,0.0,32,Daily neighbourhood shopper
+C0141,19,33,1969.0,64968.0,0.79,39,Young online shopper
+C0142,15,36,3050.0,109811.0,0.74,25,Young online shopper
+C0143,15,12,8127.0,97526.0,0.18,47,Monthly bulk buyer
+C0144,13,31,2023.0,62717.0,0.73,26,Young online shopper
+C0145,19,15,6282.0,94224.0,0.03,45,Monthly bulk buyer
+C0146,30,11,6846.0,75305.0,0.0,37,Monthly bulk buyer
+C0147,20,14,8725.0,122149.0,0.14,49,Monthly bulk buyer
+C0148,140,2,4338.0,8676.0,0.28,40,Festival-only visitor
+C0149,23,13,9022.0,117285.0,0.03,32,Monthly bulk buyer
+C0150,4,64,913.0,58422.0,0.0,49,Daily neighbourhood shopper
+C0151,11,29,2480.0,71915.0,0.91,33,Young online shopper
+C0152,153,3,5480.0,16440.0,0.11,28,Festival-only visitor
+C0153,9,46,2976.0,136909.0,0.9,23,Young online shopper
+C0154,10,34,2940.0,99946.0,0.76,44,Young online shopper
+C0155,143,5,4558.0,22790.0,0.32,45,Festival-only visitor
+C0156,103,3,5738.0,17215.0,0.16,44,Festival-only visitor
+C0157,6,96,1187.0,113912.0,0.1,47,Daily neighbourhood shopper
+C0158,13,31,2495.0,77352.0,0.86,33,Young online shopper
+C0159,7,33,1666.0,54992.0,0.84,16,Young online shopper
+C0160,13,30,2257.0,67701.0,0.77,28,Young online shopper
+C0161,26,37,2061.0,76246.0,0.79,17,Young online shopper
+C0162,11,24,1818.0,43630.0,0.77,22,Young online shopper
+C0163,10,25,6692.0,167291.0,0.04,45,Monthly bulk buyer
+C0164,106,5,4472.0,22359.0,0.11,34,Festival-only visitor
+C0165,30,16,5684.0,90939.0,0.08,42,Monthly bulk buyer
+C0166,21,33,2401.0,79247.0,0.68,21,Young online shopper
+C0167,5,62,584.0,36193.0,0.0,48,Daily neighbourhood shopper
+C0168,14,26,10412.0,270718.0,0.05,50,Monthly bulk buyer
+C0169,9,37,2300.0,85092.0,0.75,17,Young online shopper
+C0170,133,2,2932.0,5865.0,0.25,33,Festival-only visitor
+C0171,5,88,497.0,43768.0,0.07,54,Daily neighbourhood shopper
+C0172,156,6,2653.0,15919.0,0.28,34,Festival-only visitor
+C0173,5,120,742.0,88984.0,0.0,50,Daily neighbourhood shopper
+C0174,11,43,2898.0,124621.0,0.81,19,Young online shopper
+C0175,33,16,7769.0,124305.0,0.14,41,Monthly bulk buyer
+C0176,30,10,6528.0,65283.0,0.04,41,Monthly bulk buyer
+C0177,12,48,2363.0,113429.0,0.78,28,Young online shopper
+C0178,17,27,5387.0,145443.0,0.06,31,Monthly bulk buyer
+C0179,61,1,4165.0,4165.0,0.36,31,Festival-only visitor
+C0180,14,17,6984.0,118733.0,0.01,40,Monthly bulk buyer
+C0181,8,114,1001.0,114144.0,0.12,55,Daily neighbourhood shopper
+C0182,90,7,4586.0,32103.0,0.36,42,Festival-only visitor
+C0183,6,69,502.0,34663.0,0.07,48,Daily neighbourhood shopper
+C0184,229,3,5147.0,15440.0,0.31,29,Festival-only visitor
+C0185,216,6,6070.0,36417.0,0.11,28,Festival-only visitor
+C0186,2,78,779.0,60779.0,0.01,46,Daily neighbourhood shopper
+C0187,13,35,2303.0,80591.0,0.64,29,Young online shopper
+C0188,122,2,5557.0,11114.0,0.22,45,Festival-only visitor
+C0189,4,73,422.0,30839.0,0.0,43,Daily neighbourhood shopper
+C0190,19,14,7136.0,99903.0,0.15,29,Monthly bulk buyer
+C0191,13,31,1390.0,43093.0,0.82,26,Young online shopper
+C0192,4,67,422.0,28286.0,0.07,51,Daily neighbourhood shopper
+C0193,13,13,4109.0,53421.0,0.24,44,Monthly bulk buyer
+C0194,21,16,5395.0,86313.0,0.18,48,Monthly bulk buyer
+C0195,69,2,5424.0,10849.0,0.18,31,Festival-only visitor
+C0196,101,3,5514.0,16543.0,0.24,33,Festival-only visitor
+C0197,3,92,619.0,56972.0,0.09,51,Daily neighbourhood shopper
+C0198,6,87,532.0,46254.0,0.01,49,Daily neighbourhood shopper
+C0199,27,18,7930.0,142739.0,0.03,43,Monthly bulk buyer
+C0200,32,12,6495.0,77935.0,0.06,42,Monthly bulk buyer
+C0201,5,63,560.0,35272.0,0.02,48,Daily neighbourhood shopper
+C0202,18,27,3139.0,84745.0,0.69,28,Young online shopper
+C0203,8,96,880.0,84445.0,0.14,38,Daily neighbourhood shopper
+C0204,17,43,3058.0,131512.0,0.84,19,Young online shopper
+C0205,10,84,891.0,74814.0,0.07,45,Daily neighbourhood shopper
+C0206,100,8,7479.0,59832.0,0.15,36,Festival-only visitor
+C0207,4,138,432.0,59662.0,0.0,37,Daily neighbourhood shopper
+C0208,6,31,2836.0,87902.0,0.85,17,Young online shopper
+C0209,20,18,7097.0,127740.0,0.2,41,Monthly bulk buyer
+C0210,9,83,1048.0,86983.0,0.11,49,Daily neighbourhood shopper
+C0211,7,113,792.0,89515.0,0.0,56,Daily neighbourhood shopper
+C0212,31,22,2613.0,57495.0,0.62,26,Young online shopper
+C0213,21,32,3015.0,96465.0,0.82,16,Young online shopper
+C0214,6,43,2075.0,89225.0,0.86,25,Young online shopper
+C0215,13,32,1731.0,55379.0,0.82,33,Young online shopper
+C0216,58,4,6028.0,24114.0,0.44,36,Festival-only visitor
+C0217,100,3,3372.0,10115.0,0.19,32,Festival-only visitor
+C0218,114,3,3965.0,11896.0,0.44,33,Festival-only visitor
+C0219,109,4,2162.0,8649.0,0.23,35,Festival-only visitor
+C0220,15,21,6267.0,131617.0,0.08,45,Monthly bulk buyer
+C0221,38,10,7716.0,77164.0,0.05,35,Monthly bulk buyer
+C0222,82,6,3675.0,22052.0,0.27,34,Festival-only visitor
+C0223,7,151,615.0,92934.0,0.14,40,Daily neighbourhood shopper
+C0224,3,77,790.0,60860.0,0.0,36,Daily neighbourhood shopper
+C0225,11,59,2299.0,135665.0,0.84,29,Young online shopper
+C0226,123,2,5230.0,10461.0,0.19,33,Festival-only visitor
+C0227,11,22,2065.0,45424.0,0.73,26,Young online shopper
+C0228,75,5,4585.0,22923.0,0.26,39,Festival-only visitor
+C0229,10,44,1985.0,87338.0,0.91,24,Young online shopper
+C0230,20,18,7492.0,134854.0,0.23,38,Monthly bulk buyer
+C0231,4,111,670.0,74317.0,0.2,45,Daily neighbourhood shopper
+C0232,12,23,5394.0,124064.0,0.2,35,Monthly bulk buyer
+C0233,34,17,4615.0,78461.0,0.05,37,Monthly bulk buyer
+C0234,10,101,892.0,90054.0,0.07,48,Daily neighbourhood shopper
+C0235,10,29,2147.0,62259.0,0.67,33,Young online shopper
+C0236,10,10,5839.0,58394.0,0.11,41,Monthly bulk buyer
+C0237,23,40,2346.0,93857.0,0.75,28,Young online shopper
+C0238,9,37,2512.0,92946.0,0.82,35,Young online shopper
+C0239,10,42,2896.0,121636.0,0.76,28,Young online shopper
+C0240,5,89,545.0,48546.0,0.0,51,Daily neighbourhood shopper
+C0241,154,3,5036.0,15109.0,0.45,23,Festival-only visitor
+C0242,3,61,624.0,38041.0,0.01,40,Daily neighbourhood shopper
+C0243,20,47,3190.0,149951.0,0.72,26,Young online shopper
+C0244,5,65,557.0,36200.0,0.09,47,Daily neighbourhood shopper
+C0245,21,17,4213.0,71617.0,0.04,33,Monthly bulk buyer
+C0246,12,13,5198.0,67571.0,0.08,45,Monthly bulk buyer
+C0247,8,23,3404.0,78287.0,0.77,28,Young online shopper
+C0248,2,125,888.0,110967.0,0.17,42,Daily neighbourhood shopper
+C0249,210,8,3149.0,25194.0,0.33,43,Festival-only visitor
+C0250,6,127,618.0,78522.0,0.05,50,Daily neighbourhood shopper
+C0251,8,84,815.0,68489.0,0.13,40,Daily neighbourhood shopper
+C0252,3,76,610.0,46350.0,0.0,43,Daily neighbourhood shopper
+C0253,18,26,2085.0,54205.0,0.71,31,Young online shopper
+C0254,6,72,743.0,53471.0,0.14,46,Daily neighbourhood shopper
+C0255,4,112,694.0,77691.0,0.0,43,Daily neighbourhood shopper
+C0256,14,11,8269.0,90954.0,0.09,50,Monthly bulk buyer
+C0257,13,8,5771.0,46170.0,0.11,43,Monthly bulk buyer
+C0258,96,4,5976.0,23903.0,0.17,42,Festival-only visitor
+C0259,33,16,6266.0,100258.0,0.0,49,Monthly bulk buyer
+C0260,15,37,2845.0,105271.0,0.75,23,Young online shopper
+C0261,8,20,11530.0,230601.0,0.09,42,Monthly bulk buyer
+C0262,18,15,5567.0,83511.0,0.21,44,Monthly bulk buyer
+C0263,8,118,723.0,85312.0,0.08,40,Daily neighbourhood shopper
+C0264,13,16,3649.0,58383.0,0.08,34,Monthly bulk buyer
+C0265,22,37,3640.0,134693.0,0.87,35,Young online shopper
+C0266,15,34,1554.0,52841.0,0.83,18,Young online shopper
+C0267,2,116,465.0,53960.0,0.0,50,Daily neighbourhood shopper
+C0268,4,118,689.0,81340.0,0.13,50,Daily neighbourhood shopper
+C0269,152,6,5783.0,34697.0,0.28,32,Festival-only visitor
+C0270,128,2,3214.0,6428.0,0.19,36,Festival-only visitor
+C0271,5,122,790.0,96438.0,0.11,45,Daily neighbourhood shopper
+C0272,19,24,7116.0,170793.0,0.12,35,Monthly bulk buyer
+C0273,5,118,501.0,59107.0,0.0,51,Daily neighbourhood shopper
+C0274,10,76,651.0,49448.0,0.14,46,Daily neighbourhood shopper
+C0275,3,93,960.0,89280.0,0.03,54,Daily neighbourhood shopper
+C0276,3,85,581.0,49375.0,0.0,51,Daily neighbourhood shopper
+C0277,4,80,630.0,50372.0,0.09,49,Daily neighbourhood shopper
+C0278,12,17,5870.0,99790.0,0.16,47,Monthly bulk buyer
+C0279,3,61,518.0,31593.0,0.08,42,Daily neighbourhood shopper
+C0280,4,95,528.0,50171.0,0.02,45,Daily neighbourhood shopper
+C0281,7,31,3320.0,102916.0,0.74,31,Young online shopper
+C0282,24,16,6490.0,103843.0,0.09,42,Monthly bulk buyer
+C0283,21,12,6577.0,78918.0,0.18,37,Monthly bulk buyer
+C0284,12,22,6218.0,136804.0,0.08,36,Monthly bulk buyer
+C0285,12,42,1912.0,80318.0,0.93,31,Young online shopper
+C0286,5,129,747.0,96343.0,0.0,51,Daily neighbourhood shopper
+C0287,12,13,7995.0,103940.0,0.19,45,Monthly bulk buyer
+C0288,169,5,4971.0,24856.0,0.23,40,Festival-only visitor
+C0289,90,3,4663.0,13988.0,0.23,34,Festival-only visitor
+C0290,3,84,781.0,65590.0,0.14,35,Daily neighbourhood shopper
+C0291,4,124,801.0,99385.0,0.07,51,Daily neighbourhood shopper
+C0292,86,6,4335.0,26011.0,0.22,36,Festival-only visitor
+C0293,108,10,4223.0,42235.0,0.13,32,Festival-only visitor
+C0294,11,48,3525.0,169216.0,0.89,31,Young online shopper
+C0295,12,49,3741.0,183298.0,0.8,25,Young online shopper
+C0296,8,54,2428.0,131127.0,0.81,37,Young online shopper
+C0297,22,13,7091.0,92186.0,0.13,33,Monthly bulk buyer
+C0298,19,24,1635.0,39239.0,0.79,26,Young online shopper
+C0299,12,24,4918.0,118026.0,0.21,36,Monthly bulk buyer
+C0300,172,3,2781.0,8344.0,0.3,37,Festival-only visitor
+C0301,235,3,3671.0,11013.0,0.28,42,Festival-only visitor
+C0302,4,95,681.0,64716.0,0.06,53,Daily neighbourhood shopper
+C0303,22,14,6310.0,88341.0,0.21,48,Monthly bulk buyer
+C0304,9,41,2160.0,88574.0,0.73,31,Young online shopper
+C0305,9,15,7819.0,117281.0,0.06,28,Monthly bulk buyer
+C0306,11,35,2411.0,84395.0,0.91,20,Young online shopper
+C0307,18,28,4142.0,115963.0,0.14,39,Monthly bulk buyer
+C0308,24,23,10106.0,232444.0,0.04,31,Monthly bulk buyer
+C0309,12,38,2513.0,95496.0,0.86,23,Young online shopper
+C0310,2,94,578.0,54353.0,0.0,40,Daily neighbourhood shopper
+C0311,25,14,6471.0,90601.0,0.0,39,Monthly bulk buyer
+C0312,6,67,513.0,34351.0,0.05,54,Daily neighbourhood shopper
+C0313,6,99,498.0,49312.0,0.0,45,Daily neighbourhood shopper
+C0314,13,29,2130.0,61780.0,0.75,22,Young online shopper
+C0315,4,107,657.0,70349.0,0.11,45,Daily neighbourhood shopper
+C0316,10,35,2321.0,81241.0,0.85,23,Young online shopper
+C0317,161,2,3866.0,7731.0,0.18,40,Festival-only visitor
+C0318,9,32,3001.0,96026.0,0.74,24,Young online shopper
+C0319,6,118,838.0,98937.0,0.08,53,Daily neighbourhood shopper
+C0320,151,1,2867.0,2867.0,0.1,43,Festival-only visitor
+C0321,3,96,563.0,54085.0,0.21,44,Daily neighbourhood shopper
+C0322,19,48,1824.0,87564.0,0.93,25,Young online shopper
+C0323,3,93,558.0,51936.0,0.0,46,Daily neighbourhood shopper
+C0324,9,16,6895.0,110327.0,0.16,45,Monthly bulk buyer
+C0325,4,94,525.0,49374.0,0.0,45,Daily neighbourhood shopper
+C0326,14,21,3001.0,63027.0,0.89,29,Young online shopper
+C0327,25,12,6377.0,76528.0,0.2,35,Monthly bulk buyer
+C0328,4,116,600.0,69570.0,0.0,54,Daily neighbourhood shopper
+C0329,4,159,663.0,105395.0,0.2,41,Daily neighbourhood shopper
+C0330,3,99,828.0,82015.0,0.08,50,Daily neighbourhood shopper
+C0331,8,145,507.0,73464.0,0.08,54,Daily neighbourhood shopper
+C0332,6,28,2368.0,66305.0,0.77,29,Young online shopper
+C0333,20,15,4950.0,74246.0,0.1,48,Monthly bulk buyer
+C0334,5,141,642.0,90570.0,0.13,58,Daily neighbourhood shopper
+C0335,14,16,8131.0,130092.0,0.09,46,Monthly bulk buyer
+C0336,5,90,478.0,43039.0,0.13,62,Daily neighbourhood shopper
+C0337,17,8,8541.0,68329.0,0.14,39,Monthly bulk buyer
+C0338,144,7,3795.0,26562.0,0.23,31,Festival-only visitor
+C0339,4,90,589.0,53028.0,0.0,49,Daily neighbourhood shopper
+C0340,170,3,4454.0,13363.0,0.13,28,Festival-only visitor
+C0341,6,97,422.0,40967.0,0.07,37,Daily neighbourhood shopper
+C0342,20,28,2673.0,74853.0,0.7,34,Young online shopper
+C0343,22,9,6862.0,61758.0,0.1,38,Monthly bulk buyer
+C0344,17,21,4751.0,99775.0,0.0,45,Monthly bulk buyer
+C0345,8,93,891.0,82848.0,0.16,53,Daily neighbourhood shopper
+C0346,18,34,2234.0,75944.0,0.85,30,Young online shopper
+C0347,5,85,653.0,55469.0,0.12,57,Daily neighbourhood shopper
+C0348,32,5,5743.0,28713.0,0.03,34,Monthly bulk buyer
+C0349,31,17,6850.0,116452.0,0.15,43,Monthly bulk buyer
+C0350,24,25,5835.0,145883.0,0.07,43,Monthly bulk buyer
+C0351,5,90,649.0,58434.0,0.0,51,Daily neighbourhood shopper
+C0352,17,36,2397.0,86305.0,0.64,32,Young online shopper
+C0353,29,21,7671.0,161097.0,0.05,29,Monthly bulk buyer
+C0354,5,120,522.0,62680.0,0.01,45,Daily neighbourhood shopper
+C0355,83,8,3773.0,30188.0,0.09,32,Festival-only visitor
+C0356,123,4,2440.0,9758.0,0.3,34,Festival-only visitor
+C0357,3,91,587.0,53443.0,0.0,50,Daily neighbourhood shopper
+C0358,4,94,491.0,46167.0,0.0,52,Daily neighbourhood shopper
+C0359,11,13,12475.0,162181.0,0.17,39,Monthly bulk buyer
+C0360,11,31,2545.0,78882.0,0.85,28,Young online shopper
+C0361,74,6,5695.0,34170.0,0.29,30,Festival-only visitor
+C0362,16,34,2175.0,73943.0,0.6,26,Young online shopper
+C0363,13,39,2957.0,115321.0,0.82,29,Young online shopper
+C0364,9,25,2920.0,72997.0,0.72,22,Young online shopper
+C0365,134,4,5844.0,23374.0,0.26,34,Festival-only visitor
+C0366,104,3,5030.0,15090.0,0.37,39,Festival-only visitor
+C0367,7,34,1672.0,56837.0,0.77,24,Young online shopper
+C0368,29,7,4972.0,34806.0,0.0,41,Monthly bulk buyer
+C0369,4,106,526.0,55753.0,0.0,37,Daily neighbourhood shopper
+C0370,27,19,5656.0,107471.0,0.14,47,Monthly bulk buyer
+C0371,5,78,749.0,58415.0,0.0,55,Daily neighbourhood shopper
+C0372,16,59,4255.0,251021.0,0.75,37,Young online shopper
+C0373,6,101,848.0,85632.0,0.11,47,Daily neighbourhood shopper
+C0374,88,2,4371.0,8742.0,0.28,37,Festival-only visitor
+C0375,2,116,358.0,41488.0,0.03,48,Daily neighbourhood shopper
+C0376,17,42,1800.0,75579.0,0.79,26,Young online shopper
+C0377,5,103,751.0,77327.0,0.0,38,Daily neighbourhood shopper
+C0378,14,7,7055.0,49386.0,0.08,50,Monthly bulk buyer
+C0379,4,88,1002.0,88220.0,0.0,58,Daily neighbourhood shopper
+C0380,3,88,651.0,57296.0,0.0,49,Daily neighbourhood shopper
+C0381,16,21,7272.0,152711.0,0.15,42,Monthly bulk buyer
+C0382,70,4,6280.0,25118.0,0.3,40,Festival-only visitor
+C0383,12,23,2796.0,64319.0,0.71,31,Young online shopper
+C0384,23,10,5989.0,59893.0,0.1,45,Monthly bulk buyer
+C0385,9,103,286.0,29460.0,0.13,54,Daily neighbourhood shopper
+C0386,276,7,5786.0,40504.0,0.11,42,Festival-only visitor
+C0387,19,43,1600.0,68786.0,0.9,35,Young online shopper
+C0388,17,34,3352.0,113971.0,0.82,24,Young online shopper
+C0389,11,28,1216.0,34040.0,0.94,35,Young online shopper
+C0390,12,5,8245.0,41227.0,0.23,41,Monthly bulk buyer
+C0391,7,123,687.0,84491.0,0.0,50,Daily neighbourhood shopper
+C0392,7,111,731.0,81145.0,0.1,46,Daily neighbourhood shopper
+C0393,24,47,5096.0,239534.0,0.75,32,Young online shopper
+C0394,9,36,4396.0,158269.0,0.75,29,Young online shopper
+C0395,3,82,768.0,62972.0,0.09,54,Daily neighbourhood shopper
+C0396,6,123,711.0,87457.0,0.1,54,Daily neighbourhood shopper
+C0397,91,5,4064.0,20319.0,0.31,32,Festival-only visitor
+C0398,172,1,3331.0,3331.0,0.28,40,Festival-only visitor
+C0399,10,20,2944.0,58878.0,0.18,45,Monthly bulk buyer
+C0400,3,111,938.0,104138.0,0.21,41,Daily neighbourhood shopper
+C0401,257,4,5077.0,20307.0,0.17,35,Festival-only visitor
+C0402,20,27,5870.0,158494.0,0.11,47,Monthly bulk buyer
+C0403,13,20,6110.0,122193.0,0.07,39,Monthly bulk buyer
+C0404,17,37,2076.0,76811.0,0.75,25,Young online shopper
+C0405,24,21,7832.0,164466.0,0.1,45,Monthly bulk buyer
+C0406,81,1,3370.0,3370.0,0.27,36,Festival-only visitor
+C0407,13,18,11078.0,199405.0,0.0,28,Monthly bulk buyer
+C0408,10,33,1787.0,58963.0,0.68,36,Young online shopper
+C0409,216,6,3381.0,20288.0,0.24,51,Festival-only visitor
+C0410,188,2,6028.0,12055.0,0.32,44,Festival-only visitor
+C0411,4,103,560.0,57663.0,0.0,43,Daily neighbourhood shopper
+C0412,5,90,646.0,58163.0,0.11,47,Daily neighbourhood shopper
+C0413,7,83,632.0,52421.0,0.0,58,Daily neighbourhood shopper
+C0414,9,53,749.0,39697.0,0.12,51,Daily neighbourhood shopper
+C0415,6,34,1582.0,53799.0,0.78,18,Young online shopper
+C0416,7,31,2269.0,70334.0,0.79,21,Young online shopper
+C0417,98,3,4148.0,12444.0,0.24,25,Festival-only visitor
+C0418,59,5,3825.0,19125.0,0.43,46,Festival-only visitor
+C0419,16,24,7668.0,184025.0,0.12,46,Monthly bulk buyer
+C0420,5,138,735.0,101402.0,0.0,55,Daily neighbourhood shopper
+C0421,17,12,11681.0,140168.0,0.0,34,Monthly bulk buyer
+C0422,13,27,1695.0,45760.0,0.79,29,Young online shopper
+C0423,6,87,748.0,65087.0,0.11,45,Daily neighbourhood shopper
+C0424,17,19,1792.0,34053.0,0.77,27,Young online shopper
+C0425,7,96,728.0,69922.0,0.03,46,Daily neighbourhood shopper
+C0426,88,3,3091.0,9272.0,0.21,37,Festival-only visitor
+C0427,10,84,801.0,67258.0,0.1,48,Daily neighbourhood shopper
+C0428,161,3,3756.0,11269.0,0.29,38,Festival-only visitor
+C0429,6,97,541.0,52509.0,0.04,44,Daily neighbourhood shopper
+C0430,20,26,1666.0,43313.0,0.91,32,Young online shopper
+C0431,11,94,896.0,84201.0,0.0,49,Daily neighbourhood shopper
+C0432,11,38,2121.0,80581.0,0.86,16,Young online shopper
+C0433,8,36,2672.0,96178.0,0.9,25,Young online shopper
+C0434,99,1,4658.0,4658.0,0.26,38,Festival-only visitor
+C0435,6,29,2292.0,66475.0,0.75,22,Young online shopper
+C0436,191,4,4251.0,17002.0,0.27,47,Festival-only visitor
+C0437,3,83,920.0,76321.0,0.08,43,Daily neighbourhood shopper
+C0438,65,4,5176.0,20703.0,0.17,47,Festival-only visitor
+C0439,27,8,5241.0,41931.0,0.19,41,Monthly bulk buyer
+C0440,18,27,1966.0,53080.0,0.97,25,Young online shopper
+C0441,13,9,6231.0,56082.0,0.0,49,Monthly bulk buyer
+C0442,19,13,6666.0,86656.0,0.22,55,Monthly bulk buyer
+C0443,13,26,3742.0,97302.0,0.77,19,Young online shopper
+C0444,18,29,1749.0,50713.0,0.65,30,Young online shopper
+C0445,16,14,4888.0,68434.0,0.16,33,Monthly bulk buyer
+C0446,6,67,622.0,41642.0,0.0,51,Daily neighbourhood shopper
+C0447,11,38,3978.0,151164.0,0.86,34,Young online shopper
+C0448,3,86,401.0,34469.0,0.03,48,Daily neighbourhood shopper
+C0449,3,122,500.0,61022.0,0.09,58,Daily neighbourhood shopper
+C0450,218,3,2931.0,8794.0,0.21,31,Festival-only visitor
+C0451,22,13,4623.0,60104.0,0.17,41,Monthly bulk buyer
+C0452,4,82,749.0,61427.0,0.0,49,Daily neighbourhood shopper
+C0453,7,108,509.0,54919.0,0.11,38,Daily neighbourhood shopper
+C0454,9,74,987.0,73001.0,0.0,61,Daily neighbourhood shopper
+C0455,7,88,891.0,78402.0,0.0,37,Daily neighbourhood shopper
+C0456,4,117,946.0,110704.0,0.02,44,Daily neighbourhood shopper
+C0457,11,38,1817.0,69032.0,0.89,31,Young online shopper
+C0458,7,121,680.0,82266.0,0.05,43,Daily neighbourhood shopper
+C0459,34,19,8046.0,152869.0,0.09,51,Monthly bulk buyer
+C0460,86,3,3226.0,9677.0,0.16,38,Festival-only visitor
+C0461,9,44,4034.0,177504.0,0.8,27,Young online shopper
+C0462,3,105,762.0,80001.0,0.05,59,Daily neighbourhood shopper
+C0463,15,39,4870.0,189930.0,0.72,28,Young online shopper
+C0464,8,48,2249.0,107943.0,0.72,19,Young online shopper
+C0465,22,14,5529.0,77412.0,0.0,44,Monthly bulk buyer
+C0466,69,3,3472.0,10417.0,0.38,36,Festival-only visitor
+C0467,11,35,2025.0,70858.0,0.88,35,Young online shopper
+C0468,24,33,2295.0,75745.0,0.9,18,Young online shopper
+C0469,28,33,2237.0,73837.0,0.88,25,Young online shopper
+C0470,12,30,2391.0,71729.0,0.97,19,Young online shopper
+C0471,12,29,2293.0,66491.0,0.86,28,Young online shopper
+C0472,13,19,5145.0,97753.0,0.04,36,Monthly bulk buyer
+C0473,10,42,1846.0,77537.0,0.91,35,Young online shopper
+C0474,15,47,3260.0,153243.0,0.9,33,Young online shopper
+C0475,6,105,534.0,56070.0,0.0,59,Daily neighbourhood shopper
+C0476,23,17,7691.0,130740.0,0.19,39,Monthly bulk buyer
+C0477,11,32,1312.0,41998.0,0.85,29,Young online shopper
+C0478,19,43,2714.0,116699.0,0.75,26,Young online shopper
+C0479,4,104,932.0,96962.0,0.0,55,Daily neighbourhood shopper
+C0480,7,35,3273.0,114548.0,0.68,21,Young online shopper
+C0481,17,13,7243.0,94156.0,0.11,48,Monthly bulk buyer
+C0482,14,27,1929.0,52090.0,0.8,32,Young online shopper
+C0483,216,2,4186.0,8371.0,0.13,31,Festival-only visitor
+C0484,23,13,5663.0,73620.0,0.1,33,Monthly bulk buyer
+C0485,18,39,1986.0,77448.0,0.8,30,Young online shopper
+C0486,85,2,3673.0,7345.0,0.17,41,Festival-only visitor
+C0487,13,30,2229.0,66884.0,0.81,19,Young online shopper
+C0488,13,11,5585.0,61437.0,0.03,53,Monthly bulk buyer
+C0489,13,36,3712.0,133625.0,0.92,27,Young online shopper
+C0490,26,20,5960.0,119196.0,0.11,43,Monthly bulk buyer
+C0491,10,38,1634.0,62100.0,0.84,23,Young online shopper
+C0492,200,6,3890.0,23342.0,0.23,29,Festival-only visitor
+C0493,7,34,1831.0,62262.0,0.71,27,Young online shopper
+C0494,3,103,586.0,60345.0,0.04,50,Daily neighbourhood shopper
+C0495,13,39,1734.0,67625.0,0.79,27,Young online shopper
+C0496,13,34,2058.0,69985.0,0.84,19,Young online shopper
+C0497,121,3,3886.0,11659.0,0.25,38,Festival-only visitor
+C0498,9,32,3327.0,106451.0,0.97,26,Young online shopper
+C0499,14,36,1963.0,70675.0,0.78,23,Young online shopper
+C0500,11,27,3908.0,105525.0,0.82,16,Young online shopper
+C0501,193,5,5170.0,25850.0,0.24,53,Festival-only visitor
+C0502,5,106,507.0,53716.0,0.13,49,Daily neighbourhood shopper
+C0503,8,86,505.0,43455.0,0.0,50,Daily neighbourhood shopper
+C0504,210,5,4579.0,22896.0,0.22,28,Festival-only visitor
+C0505,18,21,7144.0,150033.0,0.17,46,Monthly bulk buyer
+C0506,14,15,6439.0,96582.0,0.1,40,Monthly bulk buyer
+C0507,22,43,2352.0,101147.0,0.87,26,Young online shopper
+C0508,18,19,8948.0,170004.0,0.21,43,Monthly bulk buyer
+C0509,3,84,632.0,53098.0,0.12,45,Daily neighbourhood shopper
+C0510,12,13,11025.0,143329.0,0.17,41,Monthly bulk buyer
+C0511,21,38,2007.0,76254.0,0.82,26,Young online shopper
+C0512,10,34,2143.0,72861.0,0.88,19,Young online shopper
+C0513,7,67,720.0,48215.0,0.11,47,Daily neighbourhood shopper
+C0514,18,10,5522.0,55221.0,0.08,26,Monthly bulk buyer
+C0515,25,47,1178.0,55382.0,0.75,22,Young online shopper
+C0516,4,99,436.0,43195.0,0.03,44,Daily neighbourhood shopper
+C0517,95,9,4319.0,38872.0,0.21,41,Festival-only visitor
+C0518,178,3,2833.0,8498.0,0.19,37,Festival-only visitor
+C0519,109,3,4401.0,13202.0,0.17,33,Festival-only visitor
+C0520,6,135,694.0,93743.0,0.04,46,Daily neighbourhood shopper
+C0521,103,3,6656.0,19968.0,0.32,34,Festival-only visitor
+C0522,161,4,3553.0,14211.0,0.22,43,Festival-only visitor
+C0523,11,43,1666.0,71657.0,0.71,23,Young online shopper
+C0524,181,8,7170.0,57360.0,0.29,30,Festival-only visitor
+C0525,12,10,5649.0,56490.0,0.12,41,Monthly bulk buyer
+C0526,42,14,5801.0,81208.0,0.08,38,Monthly bulk buyer
+C0527,8,31,1558.0,48297.0,0.8,32,Young online shopper
+C0528,6,96,556.0,53419.0,0.0,55,Daily neighbourhood shopper
+C0529,76,2,2505.0,5010.0,0.37,41,Festival-only visitor
+C0530,101,3,3531.0,10594.0,0.2,31,Festival-only visitor
+C0531,144,3,4949.0,14847.0,0.28,32,Festival-only visitor
+C0532,14,11,6155.0,67706.0,0.16,45,Monthly bulk buyer
+C0533,6,50,1033.0,51668.0,0.0,32,Daily neighbourhood shopper
+C0534,132,4,4843.0,19371.0,0.22,34,Festival-only visitor
+C0535,31,17,9010.0,153169.0,0.0,38,Monthly bulk buyer
+C0536,8,68,742.0,50452.0,0.13,44,Daily neighbourhood shopper
+C0537,8,40,1670.0,66797.0,0.79,29,Young online shopper
+C0538,23,14,6474.0,90641.0,0.03,39,Monthly bulk buyer
+C0539,19,13,7862.0,102206.0,0.17,48,Monthly bulk buyer
+C0540,68,3,6102.0,18307.0,0.25,35,Festival-only visitor
+C0541,5,86,573.0,49256.0,0.0,52,Daily neighbourhood shopper
+C0542,13,33,2619.0,86416.0,0.99,19,Young online shopper
+C0543,28,40,2747.0,109890.0,0.66,18,Young online shopper
+C0544,17,37,2060.0,76228.0,0.96,25,Young online shopper
+C0545,22,12,6240.0,74880.0,0.17,46,Monthly bulk buyer
+C0546,21,12,14117.0,169400.0,0.08,37,Monthly bulk buyer
+C0547,7,88,370.0,32574.0,0.0,52,Daily neighbourhood shopper
+C0548,5,44,582.0,25626.0,0.0,42,Daily neighbourhood shopper
+C0549,13,34,2260.0,76854.0,0.81,16,Young online shopper
+C0550,13,20,3895.0,77899.0,0.16,43,Monthly bulk buyer
+C0551,6,87,643.0,55944.0,0.02,52,Daily neighbourhood shopper
+C0552,3,76,721.0,54794.0,0.05,38,Daily neighbourhood shopper
+C0553,13,73,674.0,49171.0,0.05,50,Daily neighbourhood shopper
+C0554,18,25,17238.0,430957.0,0.2,42,Monthly bulk buyer
+C0555,5,87,556.0,48383.0,0.02,52,Daily neighbourhood shopper
+C0556,161,8,5379.0,43036.0,0.15,30,Festival-only visitor
+C0557,10,39,1800.0,70204.0,0.74,35,Young online shopper
+C0558,7,110,663.0,72903.0,0.0,49,Daily neighbourhood shopper
+C0559,14,46,1985.0,91298.0,0.72,33,Young online shopper
+C0560,6,118,576.0,67996.0,0.0,45,Daily neighbourhood shopper
+C0561,10,76,790.0,60018.0,0.0,42,Daily neighbourhood shopper
+C0562,173,5,3976.0,19881.0,0.16,52,Festival-only visitor
+C0563,5,100,676.0,67590.0,0.13,43,Daily neighbourhood shopper
+C0564,3,75,531.0,39795.0,0.05,45,Daily neighbourhood shopper
+C0565,4,90,467.0,41989.0,0.07,45,Daily neighbourhood shopper
+C0566,5,57,605.0,34488.0,0.0,45,Daily neighbourhood shopper
+C0567,126,5,4817.0,24083.0,0.31,31,Festival-only visitor
+C0568,2,90,749.0,67416.0,0.0,55,Daily neighbourhood shopper
+C0569,14,13,7364.0,95728.0,0.13,30,Monthly bulk buyer
+C0570,15,19,7289.0,138490.0,0.11,50,Monthly bulk buyer
+C0571,21,10,7632.0,76316.0,0.0,38,Monthly bulk buyer
+C0572,4,86,567.0,48723.0,0.0,50,Daily neighbourhood shopper
+C0573,10,127,964.0,122375.0,0.17,53,Daily neighbourhood shopper
+C0574,7,119,939.0,111699.0,0.0,58,Daily neighbourhood shopper
+C0575,82,10,4013.0,40130.0,0.16,37,Festival-only visitor
+C0576,12,105,545.0,57223.0,0.02,50,Daily neighbourhood shopper
+C0577,14,13,8185.0,106404.0,0.09,47,Monthly bulk buyer
+C0578,3,118,521.0,61476.0,0.04,44,Daily neighbourhood shopper
+C0579,12,86,816.0,70215.0,0.17,54,Daily neighbourhood shopper
+C0580,6,80,542.0,43379.0,0.03,46,Daily neighbourhood shopper
+C0581,6,72,550.0,39569.0,0.05,55,Daily neighbourhood shopper
+C0582,13,23,6557.0,150805.0,0.17,37,Monthly bulk buyer
+C0583,4,89,883.0,78592.0,0.08,49,Daily neighbourhood shopper
+C0584,4,116,475.0,55053.0,0.04,43,Daily neighbourhood shopper
+C0585,7,111,803.0,89147.0,0.12,51,Daily neighbourhood shopper
+C0586,7,100,711.0,71086.0,0.0,50,Daily neighbourhood shopper
+C0587,25,17,6449.0,109631.0,0.07,41,Monthly bulk buyer
+C0588,7,105,403.0,42355.0,0.09,39,Daily neighbourhood shopper
+C0589,125,4,3001.0,12006.0,0.32,32,Festival-only visitor
+C0590,50,35,2416.0,84577.0,0.9,19,Young online shopper
+C0591,124,4,4177.0,16709.0,0.27,39,Festival-only visitor
+C0592,4,96,877.0,84202.0,0.08,50,Daily neighbourhood shopper
+C0593,11,29,3046.0,88347.0,0.84,16,Young online shopper
+C0594,120,4,4781.0,19123.0,0.22,42,Festival-only visitor
+C0595,11,42,2020.0,84848.0,0.64,28,Young online shopper
+C0596,19,11,5979.0,65765.0,0.16,50,Monthly bulk buyer
+C0597,6,28,3601.0,100833.0,0.91,31,Young online shopper
+C0598,24,10,5985.0,59855.0,0.1,42,Monthly bulk buyer
+C0599,31,31,1601.0,49639.0,0.71,39,Young online shopper
+C0600,4,71,640.0,45452.0,0.0,49,Daily neighbourhood shopper
+C0601,10,20,2120.0,42396.0,0.91,21,Young online shopper
+C0602,18,31,2306.0,71493.0,0.88,30,Young online shopper
+C0603,8,24,2167.0,52015.0,0.84,21,Young online shopper
+C0604,12,32,2659.0,85090.0,0.84,21,Young online shopper
+C0605,4,113,591.0,66727.0,0.17,47,Daily neighbourhood shopper
+C0606,13,31,2745.0,85104.0,0.87,34,Young online shopper
+C0607,165,1,4742.0,4742.0,0.31,50,Festival-only visitor
+C0608,113,4,5578.0,22314.0,0.17,39,Festival-only visitor
+C0609,91,7,3810.0,26667.0,0.22,42,Festival-only visitor
+C0610,9,18,3309.0,59562.0,0.78,36,Young online shopper
+C0611,13,19,6386.0,121330.0,0.1,37,Monthly bulk buyer
+C0612,33,22,1263.0,27784.0,0.89,23,Young online shopper
+C0613,11,16,8156.0,130489.0,0.12,46,Monthly bulk buyer
+C0614,17,34,1504.0,51121.0,0.88,25,Young online shopper
+C0615,4,86,666.0,57246.0,0.03,39,Daily neighbourhood shopper
+C0616,70,3,3818.0,11453.0,0.21,30,Festival-only visitor
+C0617,129,6,4056.0,24335.0,0.26,35,Festival-only visitor
+C0618,5,131,731.0,95707.0,0.08,52,Daily neighbourhood shopper
+C0619,26,24,6652.0,159637.0,0.06,39,Monthly bulk buyer
+C0620,283,2,3832.0,7663.0,0.28,37,Festival-only visitor
+C0621,5,117,720.0,84208.0,0.08,46,Daily neighbourhood shopper
+C0622,7,108,891.0,96210.0,0.0,46,Daily neighbourhood shopper
+C0623,6,103,889.0,91559.0,0.05,47,Daily neighbourhood shopper
+C0624,81,5,6512.0,32561.0,0.21,31,Festival-only visitor
+C0625,123,3,3675.0,11025.0,0.42,41,Festival-only visitor
+C0626,131,3,2959.0,8877.0,0.31,38,Festival-only visitor
+C0627,192,7,3143.0,21999.0,0.31,32,Festival-only visitor
+C0628,3,85,668.0,56815.0,0.04,37,Daily neighbourhood shopper
+C0629,17,16,4644.0,74304.0,0.14,41,Monthly bulk buyer
+C0630,4,76,471.0,35783.0,0.0,46,Daily neighbourhood shopper
+C0631,11,19,8105.0,153987.0,0.08,38,Monthly bulk buyer
+C0632,4,79,995.0,78641.0,0.13,40,Daily neighbourhood shopper
+C0633,22,12,6307.0,75684.0,0.12,52,Monthly bulk buyer
+C0634,16,8,7008.0,56064.0,0.0,43,Monthly bulk buyer
+C0635,5,94,875.0,82264.0,0.12,49,Daily neighbourhood shopper
+C0636,6,80,925.0,74028.0,0.01,46,Daily neighbourhood shopper
+C0637,19,14,5855.0,81969.0,0.0,48,Monthly bulk buyer
+C0638,3,107,649.0,69398.0,0.0,61,Daily neighbourhood shopper
+C0639,167,7,3048.0,21337.0,0.21,31,Festival-only visitor
+C0640,8,32,3399.0,108774.0,0.96,19,Young online shopper
+C0641,123,7,2924.0,20471.0,0.31,36,Festival-only visitor
+C0642,9,55,1966.0,108152.0,0.74,23,Young online shopper
+C0643,17,20,6234.0,124689.0,0.0,46,Monthly bulk buyer
+C0644,7,42,1963.0,82430.0,0.83,20,Young online shopper
+C0645,10,37,2187.0,80912.0,0.86,20,Young online shopper
+C0646,6,89,839.0,74636.0,0.0,51,Daily neighbourhood shopper
+C0647,12,22,3869.0,85118.0,0.07,39,Monthly bulk buyer
+C0648,7,107,837.0,89574.0,0.11,46,Daily neighbourhood shopper
+C0649,102,2,4996.0,9992.0,0.22,34,Festival-only visitor
+C0650,138,5,3781.0,18907.0,0.13,38,Festival-only visitor
+C0651,15,22,1519.0,33427.0,0.74,29,Young online shopper
+C0652,109,1,4236.0,4236.0,0.18,47,Festival-only visitor
+C0653,20,20,6344.0,126887.0,0.04,44,Monthly bulk buyer
+C0654,11,19,6745.0,128151.0,0.18,45,Monthly bulk buyer
+C0655,16,30,1594.0,47833.0,0.77,23,Young online shopper
+C0656,84,6,6293.0,37760.0,0.21,34,Festival-only visitor
+C0657,8,72,449.0,32326.0,0.16,50,Daily neighbourhood shopper
+C0658,36,15,7519.0,112786.0,0.0,32,Monthly bulk buyer
+C0659,7,135,457.0,61663.0,0.03,42,Daily neighbourhood shopper
+C0660,162,6,3895.0,23371.0,0.09,39,Festival-only visitor
+C0661,111,6,3647.0,21881.0,0.33,28,Festival-only visitor
+C0662,157,7,4842.0,33891.0,0.2,35,Festival-only visitor
+C0663,10,30,2395.0,71852.0,0.8,34,Young online shopper
+C0664,169,3,5426.0,16278.0,0.24,38,Festival-only visitor
+C0665,15,24,7535.0,180835.0,0.05,54,Monthly bulk buyer
+C0666,9,45,2471.0,111186.0,0.89,35,Young online shopper
+C0667,13,24,7652.0,183640.0,0.14,37,Monthly bulk buyer
+C0668,39,23,7734.0,177879.0,0.14,39,Monthly bulk buyer
+C0669,6,98,764.0,74892.0,0.0,43,Daily neighbourhood shopper
+C0670,11,18,7108.0,127937.0,0.17,46,Monthly bulk buyer
+C0671,12,42,1717.0,72120.0,0.83,26,Young online shopper
+C0672,11,51,2997.0,152870.0,0.81,25,Young online shopper
+C0673,16,26,2130.0,55374.0,0.69,27,Young online shopper
+C0674,6,147,751.0,110346.0,0.02,42,Daily neighbourhood shopper
+C0675,11,117,581.0,67945.0,0.01,49,Daily neighbourhood shopper
+C0676,22,17,7883.0,134012.0,0.23,50,Monthly bulk buyer
+C0677,148,2,3469.0,6939.0,0.36,40,Festival-only visitor
+C0678,4,69,836.0,57699.0,0.08,49,Daily neighbourhood shopper
+C0679,7,88,472.0,41552.0,0.0,51,Daily neighbourhood shopper
+C0680,14,84,777.0,65243.0,0.11,56,Daily neighbourhood shopper
+C0681,215,9,3429.0,30862.0,0.2,37,Festival-only visitor
+C0682,37,20,5484.0,109681.0,0.05,44,Monthly bulk buyer
+C0683,8,74,1062.0,78584.0,0.0,42,Daily neighbourhood shopper
+C0684,2,135,622.0,83954.0,0.06,66,Daily neighbourhood shopper
+C0685,5,85,823.0,69978.0,0.08,48,Daily neighbourhood shopper
+C0686,8,114,697.0,79434.0,0.16,43,Daily neighbourhood shopper
+C0687,94,7,3687.0,25810.0,0.32,37,Festival-only visitor
+C0688,14,26,2465.0,64093.0,0.79,26,Young online shopper
+C0689,19,59,2519.0,148645.0,0.84,24,Young online shopper
+C0690,6,30,2549.0,76462.0,0.73,28,Young online shopper
+C0691,103,6,3833.0,22997.0,0.24,42,Festival-only visitor
+C0692,32,17,8130.0,138207.0,0.14,34,Monthly bulk buyer
+C0693,4,76,472.0,35907.0,0.0,49,Daily neighbourhood shopper
+C0694,14,11,7685.0,84531.0,0.25,51,Monthly bulk buyer
+C0695,11,48,2792.0,134022.0,0.74,16,Young online shopper
+C0696,16,12,7282.0,87378.0,0.07,42,Monthly bulk buyer
+C0697,146,3,3357.0,10070.0,0.2,32,Festival-only visitor
+C0698,22,24,8421.0,202099.0,0.06,47,Monthly bulk buyer
+C0699,12,28,1744.0,48828.0,0.92,22,Young online shopper
+C0700,11,120,534.0,64134.0,0.23,49,Daily neighbourhood shopper
+C0701,2,155,733.0,113543.0,0.2,34,Daily neighbourhood shopper
+C0702,3,103,701.0,72171.0,0.06,48,Daily neighbourhood shopper
+C0703,13,40,2784.0,111354.0,0.85,26,Young online shopper
+C0704,7,46,3088.0,142038.0,0.72,20,Young online shopper
+C0705,12,22,2479.0,54534.0,0.89,18,Young online shopper
+C0706,3,71,518.0,36764.0,0.0,52,Daily neighbourhood shopper
+C0707,7,18,3655.0,65781.0,0.88,25,Young online shopper
+C0708,18,21,5829.0,122417.0,0.0,34,Monthly bulk buyer
+C0709,22,11,8971.0,98676.0,0.2,46,Monthly bulk buyer
+C0710,98,6,4177.0,25061.0,0.1,36,Festival-only visitor
+C0711,15,11,8558.0,94138.0,0.14,37,Monthly bulk buyer
+C0712,8,21,2091.0,43902.0,0.75,34,Young online shopper
+C0713,5,129,978.0,126197.0,0.0,48,Daily neighbourhood shopper
+C0714,23,30,2547.0,76415.0,0.83,29,Young online shopper
+C0715,6,59,1784.0,105268.0,0.63,25,Young online shopper
+C0716,14,24,2168.0,52020.0,0.75,33,Young online shopper
+C0717,26,17,6325.0,107518.0,0.06,44,Monthly bulk buyer
+C0718,118,4,5210.0,20839.0,0.24,45,Festival-only visitor
+C0719,16,17,3234.0,54976.0,0.94,25,Young online shopper
+C0720,5,74,533.0,39467.0,0.15,48,Daily neighbourhood shopper
+C0721,17,12,7195.0,86336.0,0.23,41,Monthly bulk buyer
+C0722,6,91,590.0,53734.0,0.06,43,Daily neighbourhood shopper
+C0723,6,62,674.0,41762.0,0.0,58,Daily neighbourhood shopper
+C0724,9,40,2078.0,83108.0,0.79,19,Young online shopper
+C0725,16,20,5693.0,113851.0,0.02,40,Monthly bulk buyer
+C0726,16,16,9628.0,154047.0,0.08,39,Monthly bulk buyer
+C0727,10,34,2401.0,81640.0,0.83,27,Young online shopper
+C0728,4,84,481.0,40446.0,0.0,51,Daily neighbourhood shopper
+C0729,6,98,640.0,62706.0,0.11,53,Daily neighbourhood shopper
+C0730,13,23,4279.0,98410.0,0.01,51,Monthly bulk buyer
+C0731,13,51,1738.0,88656.0,0.88,34,Young online shopper
+C0732,13,50,3486.0,174309.0,0.79,23,Young online shopper
+C0733,19,31,1910.0,59197.0,0.72,22,Young online shopper
+C0734,18,25,2904.0,72609.0,0.72,33,Young online shopper
+C0735,16,16,6862.0,109792.0,0.05,45,Monthly bulk buyer
+C0736,14,18,7144.0,128589.0,0.15,52,Monthly bulk buyer
+C0737,89,2,2873.0,5746.0,0.3,36,Festival-only visitor
+C0738,5,83,872.0,72345.0,0.0,48,Daily neighbourhood shopper
+C0739,13,21,4609.0,96794.0,0.0,41,Monthly bulk buyer
+C0740,33,14,11724.0,164142.0,0.1,49,Monthly bulk buyer
+C0741,79,2,6317.0,12635.0,0.36,46,Festival-only visitor
+C0742,86,2,3778.0,7555.0,0.39,37,Festival-only visitor
+C0743,4,80,1178.0,94202.0,0.0,56,Daily neighbourhood shopper
+C0744,5,86,818.0,70347.0,0.16,46,Daily neighbourhood shopper
+C0745,120,4,5176.0,20705.0,0.18,32,Festival-only visitor
+C0746,5,99,1111.0,109984.0,0.01,54,Daily neighbourhood shopper
+C0747,18,12,4341.0,52095.0,0.2,39,Monthly bulk buyer
+C0748,26,31,7595.0,235446.0,0.17,41,Monthly bulk buyer
+C0749,11,110,717.0,78838.0,0.08,58,Daily neighbourhood shopper
+C0750,9,26,2654.0,68995.0,0.67,22,Young online shopper
+C0751,110,1,2919.0,2919.0,0.13,35,Festival-only visitor
+C0752,125,3,4004.0,12012.0,0.3,32,Festival-only visitor
+C0753,8,85,475.0,40370.0,0.02,49,Daily neighbourhood shopper
+C0754,23,8,5511.0,44092.0,0.16,43,Monthly bulk buyer
+C0755,23,12,6984.0,83806.0,0.04,44,Monthly bulk buyer
+C0756,13,76,405.0,30785.0,0.06,46,Daily neighbourhood shopper
+C0757,4,114,671.0,76492.0,0.05,48,Daily neighbourhood shopper
+C0758,5,71,659.0,46802.0,0.0,43,Daily neighbourhood shopper
+C0759,5,136,516.0,70210.0,0.02,52,Daily neighbourhood shopper
+C0760,97,5,3784.0,18922.0,0.29,34,Festival-only visitor
+C0761,17,16,6152.0,98425.0,0.11,45,Monthly bulk buyer
+C0762,180,7,3637.0,25458.0,0.14,28,Festival-only visitor
+C0763,17,23,2799.0,64368.0,0.87,22,Young online shopper
+C0764,9,10,7529.0,75288.0,0.13,29,Monthly bulk buyer
+C0765,10,108,800.0,86387.0,0.04,47,Daily neighbourhood shopper
+C0766,3,105,695.0,72980.0,0.06,50,Daily neighbourhood shopper
+C0767,12,34,3566.0,121240.0,0.18,38,Monthly bulk buyer
+C0768,12,16,6884.0,110147.0,0.15,32,Monthly bulk buyer
+C0769,13,98,838.0,82107.0,0.0,53,Daily neighbourhood shopper
+C0770,6,85,709.0,60228.0,0.0,51,Daily neighbourhood shopper
+C0771,128,3,2977.0,8931.0,0.43,34,Festival-only visitor
+C0772,23,15,10167.0,152499.0,0.16,33,Monthly bulk buyer
+C0773,6,126,657.0,82765.0,0.15,46,Daily neighbourhood shopper
+C0774,30,18,9018.0,162327.0,0.14,39,Monthly bulk buyer
+C0775,15,48,1981.0,95102.0,0.73,24,Young online shopper
+C0776,20,46,3343.0,153777.0,0.73,42,Young online shopper
+C0777,5,64,967.0,61907.0,0.02,51,Daily neighbourhood shopper
+C0778,2,105,828.0,86978.0,0.07,49,Daily neighbourhood shopper
+C0779,8,48,1727.0,82877.0,0.71,24,Young online shopper
+C0780,14,16,6598.0,105563.0,0.07,49,Monthly bulk buyer
+C0781,2,69,783.0,54040.0,0.1,54,Daily neighbourhood shopper
+C0782,24,23,6020.0,138455.0,0.03,30,Monthly bulk buyer
+C0783,11,25,2352.0,58805.0,0.88,30,Young online shopper
+C0784,17,13,5031.0,65399.0,0.1,43,Monthly bulk buyer
+C0785,108,4,4737.0,18948.0,0.23,39,Festival-only visitor
+C0786,2,85,592.0,50336.0,0.11,44,Daily neighbourhood shopper
+C0787,20,20,6314.0,126279.0,0.05,34,Monthly bulk buyer
+C0788,15,21,6993.0,146857.0,0.04,40,Monthly bulk buyer
+C0789,14,21,3133.0,65789.0,0.88,32,Young online shopper
+C0790,24,22,1905.0,41908.0,0.74,16,Young online shopper
+C0791,12,28,6230.0,174435.0,0.17,42,Monthly bulk buyer
+C0792,5,86,532.0,45785.0,0.12,51,Daily neighbourhood shopper
+C0793,18,11,5535.0,60881.0,0.22,47,Monthly bulk buyer
+C0794,3,123,847.0,104232.0,0.08,47,Daily neighbourhood shopper
+C0795,10,29,1983.0,57521.0,0.69,28,Young online shopper
+C0796,6,53,975.0,51656.0,0.15,55,Daily neighbourhood shopper
+C0797,10,19,2616.0,49702.0,0.75,27,Young online shopper
+C0798,7,61,817.0,49817.0,0.07,46,Daily neighbourhood shopper
+C0799,18,31,3581.0,111024.0,0.9,33,Young online shopper
+C0800,160,2,4660.0,9321.0,0.44,45,Festival-only visitor
+C0801,23,15,6317.0,94753.0,0.1,38,Monthly bulk buyer
+C0802,4,93,434.0,40372.0,0.02,54,Daily neighbourhood shopper
+C0803,7,121,688.0,83232.0,0.21,57,Daily neighbourhood shopper
+C0804,3,104,536.0,55707.0,0.0,52,Daily neighbourhood shopper
+C0805,13,39,1944.0,75807.0,0.75,23,Young online shopper
+C0806,10,39,1840.0,71749.0,0.77,26,Young online shopper
+C0807,78,7,6095.0,42662.0,0.36,29,Festival-only visitor
+C0808,5,119,568.0,67602.0,0.03,50,Daily neighbourhood shopper
+C0809,90,6,4109.0,24655.0,0.28,46,Festival-only visitor
+C0810,6,63,550.0,34678.0,0.19,41,Daily neighbourhood shopper
+C0811,7,117,957.0,111962.0,0.14,49,Daily neighbourhood shopper
+C0812,6,108,778.0,84075.0,0.07,46,Daily neighbourhood shopper
+C0813,7,138,684.0,94412.0,0.0,47,Daily neighbourhood shopper
+C0814,6,83,829.0,68798.0,0.0,54,Daily neighbourhood shopper
+C0815,19,17,8854.0,150516.0,0.03,34,Monthly bulk buyer
+C0816,11,23,1793.0,41247.0,0.69,26,Young online shopper
+C0817,7,105,665.0,69860.0,0.14,38,Daily neighbourhood shopper
+C0818,242,2,3484.0,6967.0,0.24,38,Festival-only visitor
+C0819,180,4,3036.0,12145.0,0.25,38,Festival-only visitor
+C0820,4,98,586.0,57420.0,0.13,43,Daily neighbourhood shopper
+C0821,2,82,772.0,63297.0,0.0,45,Daily neighbourhood shopper
+C0822,15,48,2882.0,138360.0,0.69,16,Young online shopper
+C0823,4,153,807.0,123535.0,0.14,47,Daily neighbourhood shopper
+C0824,20,14,4607.0,64499.0,0.04,37,Monthly bulk buyer
+C0825,15,11,5902.0,64920.0,0.06,46,Monthly bulk buyer
+C0826,3,99,982.0,97222.0,0.0,49,Daily neighbourhood shopper
+C0827,25,14,6261.0,87650.0,0.04,45,Monthly bulk buyer
+C0828,14,14,6374.0,89235.0,0.07,43,Monthly bulk buyer
+C0829,157,2,5478.0,10955.0,0.15,39,Festival-only visitor
+C0830,22,13,5454.0,70896.0,0.0,40,Monthly bulk buyer
+C0831,10,27,2137.0,57696.0,0.92,19,Young online shopper
+C0832,5,105,664.0,69697.0,0.0,44,Daily neighbourhood shopper
+C0833,127,2,2396.0,4792.0,0.32,35,Festival-only visitor
+C0834,9,89,493.0,43901.0,0.09,38,Daily neighbourhood shopper
+C0835,22,16,9013.0,144213.0,0.12,43,Monthly bulk buyer
+C0836,14,19,3345.0,63550.0,0.85,34,Young online shopper
+C0837,14,16,6589.0,105426.0,0.1,50,Monthly bulk buyer
+C0838,135,8,3767.0,30137.0,0.19,32,Festival-only visitor
+C0839,16,12,7140.0,85684.0,0.06,39,Monthly bulk buyer
+C0840,15,31,2836.0,87921.0,0.86,26,Young online shopper
+C0841,8,68,793.0,53893.0,0.0,40,Daily neighbourhood shopper
+C0842,231,4,3994.0,15977.0,0.0,47,Festival-only visitor
+C0843,217,6,4438.0,26631.0,0.47,44,Festival-only visitor
+C0844,4,119,519.0,61787.0,0.0,59,Daily neighbourhood shopper
+C0845,14,21,6486.0,136205.0,0.22,33,Monthly bulk buyer
+C0846,12,8,6841.0,54724.0,0.09,49,Monthly bulk buyer
+C0847,16,11,9285.0,102136.0,0.02,40,Monthly bulk buyer
+C0848,7,112,613.0,68645.0,0.0,42,Daily neighbourhood shopper
+C0849,121,6,4894.0,29363.0,0.24,33,Festival-only visitor
+C0850,10,83,666.0,55287.0,0.1,52,Daily neighbourhood shopper
+C0851,51,4,3784.0,15136.0,0.17,38,Festival-only visitor
+C0852,4,126,565.0,71148.0,0.06,45,Daily neighbourhood shopper
+C0853,28,20,9470.0,189393.0,0.24,50,Monthly bulk buyer
+C0854,7,139,545.0,75688.0,0.08,54,Daily neighbourhood shopper
+C0855,12,129,542.0,69879.0,0.08,47,Daily neighbourhood shopper
+C0856,66,1,4692.0,4692.0,0.23,32,Festival-only visitor
+C0857,13,29,2996.0,86885.0,0.84,26,Young online shopper
+C0858,29,24,7502.0,180037.0,0.19,40,Monthly bulk buyer
+C0859,4,110,638.0,70142.0,0.03,41,Daily neighbourhood shopper
+C0860,3,55,610.0,33532.0,0.06,47,Daily neighbourhood shopper
+C0861,91,5,4464.0,22320.0,0.35,40,Festival-only visitor
+C0862,21,18,6279.0,113027.0,0.09,48,Monthly bulk buyer
+C0863,3,80,879.0,70317.0,0.0,43,Daily neighbourhood shopper
+C0864,10,15,12769.0,191530.0,0.16,49,Monthly bulk buyer
+C0865,5,80,384.0,30737.0,0.04,38,Daily neighbourhood shopper
+C0866,19,27,1923.0,51925.0,0.89,35,Young online shopper
+C0867,13,27,1742.0,47025.0,0.72,28,Young online shopper
+C0868,14,17,5242.0,89122.0,0.1,38,Monthly bulk buyer
+C0869,21,11,5149.0,56635.0,0.07,44,Monthly bulk buyer
+C0870,8,77,671.0,51640.0,0.05,48,Daily neighbourhood shopper
+C0871,7,72,744.0,53542.0,0.04,53,Daily neighbourhood shopper
+C0872,19,14,5340.0,74760.0,0.0,41,Monthly bulk buyer
+C0873,6,101,866.0,87491.0,0.0,47,Daily neighbourhood shopper
+C0874,15,48,2300.0,110377.0,0.87,23,Young online shopper
+C0875,3,88,589.0,51808.0,0.07,45,Daily neighbourhood shopper
+C0876,5,130,945.0,122884.0,0.0,58,Daily neighbourhood shopper
+C0877,127,4,4227.0,16907.0,0.18,32,Festival-only visitor
+C0878,28,22,6286.0,138293.0,0.17,39,Monthly bulk buyer
+C0879,9,102,896.0,91353.0,0.0,53,Daily neighbourhood shopper
+C0880,5,89,817.0,72686.0,0.17,42,Daily neighbourhood shopper
+C0881,28,12,5632.0,67580.0,0.21,33,Monthly bulk buyer
+C0882,4,79,506.0,39951.0,0.0,50,Daily neighbourhood shopper
+C0883,15,17,7217.0,122697.0,0.0,40,Monthly bulk buyer
+C0884,8,47,2299.0,108064.0,0.79,30,Young online shopper
+C0885,4,87,375.0,32617.0,0.0,42,Daily neighbourhood shopper
+C0886,9,23,7235.0,166406.0,0.22,38,Monthly bulk buyer
+C0887,3,100,501.0,50097.0,0.06,48,Daily neighbourhood shopper
+C0888,4,126,596.0,75058.0,0.07,40,Daily neighbourhood shopper
+C0889,5,34,2642.0,89824.0,0.81,45,Young online shopper
+C0890,59,5,5062.0,25312.0,0.27,36,Festival-only visitor
+C0891,18,11,8810.0,96909.0,0.24,42,Monthly bulk buyer
+C0892,10,23,9859.0,226762.0,0.13,41,Monthly bulk buyer
+C0893,17,21,4461.0,93682.0,0.05,40,Monthly bulk buyer
+C0894,16,11,6056.0,66618.0,0.18,35,Monthly bulk buyer
+C0895,13,32,8716.0,278921.0,0.0,44,Monthly bulk buyer
+C0896,9,20,8350.0,166992.0,0.11,42,Monthly bulk buyer
+C0897,20,41,2767.0,113464.0,0.69,38,Young online shopper
+C0898,9,104,1022.0,106320.0,0.1,45,Daily neighbourhood shopper
+C0899,7,106,785.0,83204.0,0.0,42,Daily neighbourhood shopper
+C0900,16,21,5671.0,119093.0,0.16,36,Monthly bulk buyer

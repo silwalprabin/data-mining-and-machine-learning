@@ -1,0 +1,9 @@
+# Only what the labs need, so that hosting services install quickly
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+scikit-learn>=1.5
+matplotlib>=3.8
+streamlit>=1.50
+plotly>=5.24
+networkx>=3.2

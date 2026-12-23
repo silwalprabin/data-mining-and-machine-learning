@@ -1,0 +1,147 @@
+# =====================================
+# PYTHON CACHE
+# =====================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# =====================================
+# VIRTUAL ENVIRONMENTS
+# =====================================
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+
+# =====================================
+# PYTHON PACKAGING
+# =====================================
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# =====================================
+# JUPYTER NOTEBOOKS
+# =====================================
+.ipynb_checkpoints/
+
+# =====================================
+# TESTING AND COVERAGE
+# =====================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+
+# =====================================
+# IDE AND EDITORS
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =====================================
+# MACOS
+# =====================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# =====================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# =====================================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets/
+credentials.json
+*.pem
+*.key
+
+# =====================================
+# LOGS AND TEMPORARY FILES
+# =====================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# =====================================
+# MACHINE LEARNING MODELS
+# =====================================
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.pb
+*.tflite
+
+# =====================================
+# DATA SCIENCE OUTPUTS
+# =====================================
+mlruns/
+mlartifacts/
+wandb/
+lightning_logs/
+tensorboard/
+outputs/
+artifacts/
+
+# =====================================
+# GENERATED DATA AND DATABASES
+# =====================================
+*.parquet
+*.feather
+*.arrow
+*.sqlite
+*.db
+
+# =====================================
+# PYTHON TYPE CHECKERS AND LINTERS
+# =====================================
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.dmypy.json
+
+# =====================================
+# STREAMLIT
+# =====================================
+.streamlit/secrets.toml
+
+# =====================================
+# OS TEMPORARY FILES
+# =====================================
+Thumbs.db
+Desktop.ini
+
+# macOS Finder metadata (all directories and subdirectories)
+.DS_Store
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*.pyo

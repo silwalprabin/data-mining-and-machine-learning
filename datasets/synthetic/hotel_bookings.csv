@@ -1,0 +1,3001 @@
+town,month,lead_time_days,nights,guests,guest_type,channel,deposit,price_per_night_npr,repeat_guest,previous_cancellations,cancelled
+Kathmandu,5,17,1,6,Domestic,Direct,None,4590.0,0,0,1
+Pokhara,9,16,1,3,Domestic,Direct,None,4160.0,0,0,1
+Lumbini,8,0,1,1,Domestic,Walk-in,Partial,2760.0,1,0,0
+Kathmandu,10,0,3,3,International,Walk-in,Full,5190.0,0,0,0
+Kathmandu,10,29,2,1,SAARC,Online agency,Partial,6720.0,0,0,0
+Kathmandu,11,3,1,3,International,Online agency,None,4770.0,0,0,0
+Kathmandu,9,24,4,2,SAARC,Trekking agency,None,12400.0,0,0,0
+Chitwan,8,0,5,1,International,Walk-in,Partial,3180.0,1,0,0
+Chitwan,11,8,5,1,SAARC,Trekking agency,None,2400.0,0,0,0
+Chitwan,3,76,1,2,SAARC,Online agency,Partial,2860.0,0,0,0
+Kathmandu,2,58,1,1,Domestic,Direct,Partial,8640.0,0,0,0
+Kathmandu,2,51,5,4,SAARC,Trekking agency,Partial,13170.0,0,0,0
+Kathmandu,7,9,2,4,International,Online agency,None,9140.0,0,1,1
+Pokhara,5,8,4,1,Domestic,Direct,Partial,5020.0,0,0,0
+Namche,3,27,4,2,SAARC,Trekking agency,None,5540.0,0,0,0
+Pokhara,5,20,2,1,SAARC,Online agency,None,6750.0,0,0,0
+Lumbini,10,55,2,2,Domestic,Online agency,Partial,3190.0,1,0,0
+Kathmandu,10,37,2,3,Domestic,Online agency,Partial,6340.0,0,0,1
+Kathmandu,10,85,5,4,International,Online agency,None,9370.0,0,0,0
+Pokhara,4,9,1,1,International,Trekking agency,None,3270.0,0,0,1
+Pokhara,1,162,1,1,SAARC,Online agency,Partial,13570.0,0,0,0
+Kathmandu,10,26,3,1,Domestic,Online agency,None,7480.0,0,1,1
+Pokhara,10,10,2,2,International,Direct,None,2520.0,0,0,1
+Pokhara,7,60,2,1,Domestic,Online agency,None,4030.0,0,0,0
+Kathmandu,5,12,2,1,SAARC,Direct,None,8200.0,0,0,1
+Kathmandu,10,58,5,2,Domestic,Trekking agency,Full,3090.0,0,0,0
+Lumbini,11,124,1,1,SAARC,Online agency,Partial,3540.0,0,0,0
+Kathmandu,3,0,1,3,Domestic,Walk-in,None,2380.0,0,0,0
+Kathmandu,4,79,2,1,Domestic,Online agency,None,7040.0,0,0,1
+Namche,5,8,1,3,International,Trekking agency,None,5240.0,0,1,1
+Pokhara,12,2,3,1,Domestic,Online agency,None,5200.0,0,0,0
+Pokhara,2,37,1,1,SAARC,Trekking agency,Partial,1200.0,0,0,0
+Pokhara,7,89,5,1,SAARC,Trekking agency,None,4630.0,0,0,1
+Kathmandu,4,0,2,2,Domestic,Walk-in,None,4570.0,0,0,0
+Pokhara,11,39,4,2,Domestic,Trekking agency,None,5100.0,0,1,1
+Pokhara,11,13,1,2,Domestic,Trekking agency,None,8110.0,0,0,1
+Pokhara,11,4,2,2,International,Trekking agency,None,3930.0,0,0,1
+Pokhara,6,40,3,2,Domestic,Trekking agency,Full,6650.0,1,1,1
+Kathmandu,2,60,3,3,International,Trekking agency,None,4420.0,0,0,0
+Kathmandu,9,38,2,2,SAARC,Trekking agency,None,4960.0,0,0,0
+Kathmandu,9,16,1,3,Domestic,Trekking agency,Partial,5990.0,0,0,0
+Pokhara,4,49,2,2,Domestic,Online agency,Partial,5800.0,0,0,1
+Kathmandu,3,0,3,1,Domestic,Walk-in,Partial,1660.0,0,0,0
+Kathmandu,4,14,1,1,Domestic,Online agency,Full,3490.0,0,0,0
+Kathmandu,2,13,4,3,Domestic,Online agency,Partial,3820.0,0,0,0
+Chitwan,12,25,3,4,Domestic,Online agency,None,8470.0,1,0,1
+Chitwan,1,98,1,1,Domestic,Online agency,Partial,3340.0,0,0,1
+Pokhara,5,11,3,5,Domestic,Trekking agency,None,5010.0,0,1,1
+Kathmandu,9,19,1,1,International,Trekking agency,None,3780.0,0,0,0
+Chitwan,3,9,1,1,SAARC,Online agency,Partial,3790.0,1,0,0
+Pokhara,5,83,1,2,International,Direct,None,3910.0,0,0,0
+Pokhara,12,99,3,1,SAARC,Online agency,None,4050.0,0,0,1
+Pokhara,9,0,1,1,Domestic,Walk-in,None,5680.0,0,0,0
+Lumbini,12,35,1,1,Domestic,Direct,None,7540.0,0,0,1
+Kathmandu,12,15,1,2,Domestic,Trekking agency,Partial,13620.0,0,0,0
+Chitwan,11,0,3,1,Domestic,Walk-in,Partial,4740.0,0,0,0
+Namche,1,7,2,3,Domestic,Trekking agency,Partial,5560.0,1,0,0
+Kathmandu,3,9,3,2,SAARC,Online agency,None,6230.0,0,1,1
+Pokhara,4,176,2,2,Domestic,Direct,Partial,3000.0,0,0,1
+Kathmandu,5,50,2,1,International,Trekking agency,None,2320.0,0,0,0
+Pokhara,12,4,3,1,International,Direct,Partial,5520.0,0,0,0
+Pokhara,10,68,2,2,SAARC,Trekking agency,None,2590.0,0,1,0
+Kathmandu,9,3,3,3,Domestic,Online agency,None,2160.0,0,0,1
+Pokhara,3,45,8,3,Domestic,Online agency,None,5080.0,0,0,1
+Pokhara,10,51,2,1,SAARC,Online agency,None,5170.0,0,0,0
+Lumbini,1,54,2,5,Domestic,Trekking agency,None,7300.0,0,0,0
+Chitwan,10,95,3,2,International,Trekking agency,Partial,3910.0,0,0,0
+Lumbini,9,158,2,4,Domestic,Online agency,Partial,5760.0,0,0,0
+Kathmandu,2,0,1,2,Domestic,Walk-in,None,13060.0,0,0,0
+Kathmandu,11,14,1,1,SAARC,Online agency,None,10610.0,0,0,1
+Kathmandu,4,141,1,1,Domestic,Trekking agency,None,3130.0,0,0,0
+Pokhara,7,36,3,1,Domestic,Trekking agency,Full,1950.0,0,1,0
+Pokhara,2,10,1,4,Domestic,Online agency,Partial,3900.0,0,1,1
+Pokhara,2,17,2,1,SAARC,Trekking agency,Partial,3860.0,1,0,0
+Kathmandu,9,52,2,1,Domestic,Trekking agency,Partial,6020.0,0,0,0
+Kathmandu,6,65,4,1,Domestic,Online agency,Full,2590.0,0,1,0
+Pokhara,10,104,1,1,Domestic,Online agency,None,6860.0,1,1,1
+Namche,12,24,1,1,International,Direct,None,6810.0,0,1,0
+Kathmandu,6,60,3,1,Domestic,Online agency,None,4100.0,0,0,0
+Chitwan,3,152,3,2,SAARC,Direct,None,13740.0,0,0,0
+Kathmandu,8,28,1,4,SAARC,Online agency,Partial,4990.0,1,0,0
+Kathmandu,4,191,1,1,Domestic,Direct,Partial,10730.0,0,0,1
+Kathmandu,5,10,4,1,International,Online agency,None,9190.0,0,0,1
+Chitwan,11,24,1,2,SAARC,Online agency,None,4610.0,0,0,1
+Namche,1,38,3,1,International,Direct,Partial,6200.0,0,0,0
+Chitwan,4,75,1,1,SAARC,Trekking agency,None,2600.0,1,1,1
+Kathmandu,6,6,1,4,International,Online agency,None,4200.0,0,0,1
+Pokhara,10,0,3,1,SAARC,Walk-in,Partial,4260.0,0,0,0
+Kathmandu,4,78,5,2,International,Direct,Full,2270.0,0,0,0
+Pokhara,7,34,3,1,International,Online agency,Full,3690.0,0,0,0
+Pokhara,10,69,1,2,Domestic,Online agency,None,4570.0,0,0,1
+Pokhara,12,164,3,2,Domestic,Trekking agency,Partial,1980.0,0,1,1
+Chitwan,4,34,4,3,Domestic,Online agency,Partial,1650.0,0,1,1
+Lumbini,10,82,2,3,Domestic,Direct,Full,5080.0,0,0,0
+Pokhara,11,66,1,2,SAARC,Trekking agency,None,3330.0,0,1,1
+Chitwan,12,65,3,1,SAARC,Direct,None,4310.0,0,0,1
+Pokhara,10,65,2,2,SAARC,Direct,None,4850.0,0,0,1
+Kathmandu,1,29,2,2,SAARC,Trekking agency,Partial,2480.0,0,0,0
+Kathmandu,9,0,2,2,SAARC,Walk-in,Partial,2890.0,0,1,0
+Kathmandu,3,163,1,1,Domestic,Trekking agency,Partial,3800.0,0,0,1
+Pokhara,4,29,1,2,International,Online agency,None,2130.0,0,0,0
+Kathmandu,11,26,1,2,International,Online agency,Full,3690.0,1,0,0
+Pokhara,6,32,2,1,Domestic,Direct,Partial,6160.0,0,1,0
+Pokhara,11,65,4,2,SAARC,Online agency,None,11280.0,0,0,1
+Kathmandu,1,73,4,1,International,Online agency,None,6670.0,0,0,0
+Chitwan,5,12,4,1,International,Trekking agency,None,2500.0,0,0,0
+Kathmandu,10,0,2,3,Domestic,Walk-in,None,4370.0,0,1,0
+Chitwan,11,0,3,3,Domestic,Walk-in,None,7160.0,0,0,0
+Pokhara,11,43,6,1,International,Online agency,None,6210.0,0,0,1
+Chitwan,10,6,1,3,SAARC,Direct,Partial,1790.0,0,0,0
+Pokhara,11,23,1,1,SAARC,Online agency,Partial,1470.0,0,0,0
+Kathmandu,4,55,5,3,SAARC,Trekking agency,Partial,2230.0,0,0,0
+Lumbini,10,12,3,1,Domestic,Trekking agency,Partial,6660.0,0,0,0
+Pokhara,4,10,3,1,SAARC,Online agency,None,5600.0,1,0,0
+Pokhara,5,95,3,2,SAARC,Direct,Partial,6360.0,0,0,1
+Chitwan,5,0,3,2,International,Walk-in,None,4810.0,0,0,0
+Namche,9,62,5,2,Domestic,Online agency,Partial,3450.0,0,0,0
+Pokhara,11,18,3,1,Domestic,Online agency,Partial,5050.0,0,0,0
+Kathmandu,11,103,1,2,Domestic,Online agency,Full,9440.0,1,1,1
+Lumbini,3,41,1,1,Domestic,Trekking agency,Partial,7670.0,0,0,0
+Pokhara,5,34,4,1,International,Online agency,None,3730.0,0,0,1
+Lumbini,2,25,1,3,International,Trekking agency,Partial,2960.0,0,0,0
+Kathmandu,9,22,2,3,Domestic,Online agency,Full,3670.0,0,0,0
+Kathmandu,2,82,3,1,Domestic,Online agency,None,5620.0,0,0,1
+Kathmandu,11,8,3,1,SAARC,Direct,Partial,1800.0,0,1,0
+Namche,4,34,4,1,International,Online agency,None,6490.0,0,0,0
+Kathmandu,9,1,1,1,Domestic,Direct,None,1700.0,1,0,0
+Pokhara,10,3,2,1,Domestic,Direct,Full,6950.0,0,0,0
+Kathmandu,4,5,1,5,Domestic,Direct,None,4330.0,0,0,0
+Lumbini,12,63,3,1,International,Online agency,None,1690.0,0,1,0
+Pokhara,2,32,1,3,SAARC,Direct,Partial,4860.0,0,0,0
+Kathmandu,4,10,1,3,SAARC,Direct,Full,2370.0,0,0,0
+Lumbini,10,24,3,3,International,Online agency,None,4510.0,0,0,0
+Lumbini,3,87,5,2,International,Direct,None,2600.0,0,0,0
+Kathmandu,5,0,2,2,SAARC,Walk-in,None,1940.0,0,0,0
+Lumbini,3,9,3,3,SAARC,Online agency,None,4930.0,0,0,1
+Pokhara,10,9,3,1,Domestic,Online agency,Full,3350.0,0,0,0
+Chitwan,1,40,1,2,International,Online agency,Partial,10870.0,0,0,0
+Pokhara,3,5,1,3,International,Online agency,None,3330.0,0,0,0
+Kathmandu,11,45,1,1,SAARC,Online agency,None,5390.0,0,1,0
+Kathmandu,10,17,1,1,Domestic,Online agency,Partial,8370.0,0,1,0
+Pokhara,8,10,1,2,International,Online agency,Full,4280.0,0,0,0
+Kathmandu,3,44,3,3,International,Online agency,None,4890.0,0,0,0
+Chitwan,6,18,2,1,Domestic,Trekking agency,Full,2060.0,0,0,0
+Kathmandu,1,4,5,2,SAARC,Online agency,Partial,5560.0,0,0,0
+Kathmandu,9,24,6,3,SAARC,Trekking agency,None,3330.0,0,0,0
+Namche,12,0,1,1,Domestic,Walk-in,None,3600.0,0,0,0
+Chitwan,7,18,4,1,SAARC,Online agency,None,4590.0,0,1,1
+Lumbini,10,54,1,3,Domestic,Online agency,Partial,8480.0,0,0,0
+Kathmandu,10,28,3,1,SAARC,Direct,Partial,3400.0,0,0,0
+Chitwan,10,2,2,2,International,Trekking agency,Partial,3300.0,0,0,0
+Kathmandu,4,33,3,1,International,Direct,None,4170.0,0,0,0
+Pokhara,12,23,2,2,Domestic,Online agency,Full,4810.0,0,0,0
+Kathmandu,10,1,1,3,SAARC,Online agency,Partial,8350.0,1,0,0
+Pokhara,12,56,4,4,Domestic,Direct,Partial,7700.0,0,0,0
+Chitwan,7,58,3,2,International,Online agency,None,4440.0,0,0,0
+Kathmandu,9,17,1,1,SAARC,Trekking agency,Full,2410.0,0,0,0
+Chitwan,10,29,5,1,International,Trekking agency,None,2300.0,0,1,0
+Chitwan,4,19,2,1,International,Online agency,None,1890.0,0,1,1
+Lumbini,12,49,1,6,International,Online agency,None,4430.0,0,0,0
+Lumbini,6,30,3,1,Domestic,Online agency,None,4510.0,0,0,1
+Pokhara,5,47,3,1,International,Direct,None,5120.0,0,0,0
+Kathmandu,10,43,3,2,International,Online agency,None,3120.0,1,0,0
+Pokhara,4,98,3,1,Domestic,Online agency,None,2090.0,0,0,1
+Kathmandu,6,0,3,2,Domestic,Walk-in,None,2730.0,0,0,0
+Kathmandu,4,39,1,1,SAARC,Trekking agency,None,10690.0,0,0,1
+Pokhara,11,56,2,3,SAARC,Online agency,Partial,2510.0,0,0,0
+Kathmandu,12,31,5,3,SAARC,Online agency,Partial,6560.0,0,1,0
+Pokhara,5,2,3,1,Domestic,Direct,None,5650.0,0,0,0
+Pokhara,11,138,2,2,Domestic,Trekking agency,None,5440.0,0,0,1
+Pokhara,2,49,1,5,International,Direct,None,3950.0,0,0,0
+Pokhara,9,46,1,1,SAARC,Online agency,None,10160.0,1,0,0
+Pokhara,4,24,2,2,Domestic,Direct,None,6460.0,1,0,0
+Lumbini,11,59,2,2,Domestic,Direct,None,3360.0,0,0,1
+Namche,11,16,2,3,International,Online agency,None,4730.0,0,0,1
+Chitwan,6,9,1,1,SAARC,Online agency,None,12630.0,0,0,1
+Kathmandu,10,11,5,3,Domestic,Online agency,None,1880.0,0,0,0
+Lumbini,10,0,1,1,Domestic,Walk-in,Partial,2770.0,0,1,0
+Pokhara,3,50,1,1,International,Direct,None,8020.0,0,0,0
+Kathmandu,4,84,1,2,International,Online agency,Full,1710.0,0,0,0
+Kathmandu,3,9,3,3,SAARC,Trekking agency,None,2160.0,0,0,1
+Pokhara,10,7,3,4,Domestic,Direct,Partial,5630.0,0,0,0
+Pokhara,9,5,3,2,Domestic,Online agency,Partial,2470.0,0,0,1
+Chitwan,9,96,2,1,Domestic,Direct,Partial,4730.0,0,0,0
+Pokhara,11,44,2,1,International,Direct,None,6020.0,0,0,1
+Chitwan,11,7,1,3,International,Online agency,None,4800.0,0,0,0
+Pokhara,12,69,1,1,SAARC,Online agency,None,3700.0,0,1,1
+Namche,3,74,2,3,International,Trekking agency,Partial,3840.0,0,0,0
+Lumbini,10,248,3,2,International,Trekking agency,Full,5030.0,0,0,0
+Kathmandu,11,6,3,2,International,Direct,Full,5410.0,0,0,0
+Pokhara,11,55,1,2,International,Direct,Partial,6710.0,0,0,0
+Chitwan,10,30,1,2,International,Direct,None,6750.0,0,0,0
+Kathmandu,4,0,2,1,Domestic,Walk-in,Full,4920.0,0,0,0
+Pokhara,6,14,4,2,Domestic,Trekking agency,None,7590.0,1,0,0
+Pokhara,3,90,1,1,Domestic,Trekking agency,None,4060.0,0,0,0
+Chitwan,3,8,3,1,International,Online agency,None,5660.0,0,0,0
+Chitwan,2,9,1,2,Domestic,Online agency,Partial,3460.0,0,0,0
+Kathmandu,9,9,1,1,SAARC,Direct,Partial,2340.0,0,0,0
+Lumbini,12,19,4,3,SAARC,Online agency,None,2820.0,0,0,1
+Kathmandu,1,10,1,1,SAARC,Online agency,None,3080.0,0,0,0
+Pokhara,5,106,1,3,SAARC,Trekking agency,None,3150.0,0,0,0
+Chitwan,10,131,5,3,International,Online agency,Full,7670.0,0,0,0
+Kathmandu,3,19,4,3,International,Trekking agency,None,3080.0,0,1,0
+Chitwan,2,22,2,2,SAARC,Online agency,Partial,5520.0,0,0,0
+Chitwan,3,0,1,3,Domestic,Walk-in,Full,13070.0,0,0,0
+Kathmandu,9,22,4,3,International,Direct,None,4350.0,0,0,1
+Kathmandu,7,36,2,1,Domestic,Direct,None,2840.0,0,0,1
+Namche,8,20,2,2,Domestic,Direct,None,2590.0,0,0,1
+Pokhara,3,12,1,2,International,Direct,None,5510.0,0,0,1
+Lumbini,2,5,2,1,Domestic,Direct,None,5800.0,0,0,0
+Chitwan,6,18,3,1,International,Online agency,Full,6810.0,0,0,0
+Pokhara,10,27,1,3,International,Direct,Full,3990.0,1,1,0
+Pokhara,4,16,1,4,Domestic,Online agency,None,5600.0,0,1,1
+Pokhara,3,16,1,2,SAARC,Trekking agency,None,9050.0,1,0,0
+Chitwan,3,36,2,5,SAARC,Online agency,None,2190.0,0,0,1
+Pokhara,11,36,4,1,International,Direct,Full,5130.0,0,0,0
+Lumbini,6,25,5,1,SAARC,Online agency,None,4050.0,0,0,1
+Pokhara,5,19,2,1,Domestic,Online agency,None,3740.0,0,0,0
+Chitwan,4,66,2,1,Domestic,Trekking agency,None,7280.0,0,1,1
+Pokhara,1,63,2,2,Domestic,Online agency,Partial,6480.0,0,0,1
+Chitwan,4,1,1,2,Domestic,Trekking agency,Full,4690.0,0,0,0
+Lumbini,6,3,1,1,Domestic,Direct,None,8160.0,0,0,0
+Pokhara,12,79,2,1,SAARC,Direct,Full,6540.0,0,0,0
+Kathmandu,11,92,1,2,Domestic,Online agency,None,9650.0,0,0,0
+Lumbini,11,18,1,3,Domestic,Online agency,None,4500.0,0,0,0
+Pokhara,11,24,3,1,Domestic,Trekking agency,Partial,11460.0,1,0,0
+Kathmandu,11,4,2,2,Domestic,Trekking agency,Full,6870.0,0,0,0
+Kathmandu,10,34,3,2,Domestic,Direct,Full,3510.0,1,0,0
+Kathmandu,8,15,4,2,Domestic,Trekking agency,Partial,2500.0,0,0,1
+Lumbini,4,111,1,3,SAARC,Direct,None,3020.0,0,0,0
+Pokhara,12,25,1,2,Domestic,Online agency,Partial,7510.0,0,0,0
+Kathmandu,3,63,4,3,SAARC,Trekking agency,None,4470.0,0,0,0
+Pokhara,9,114,2,2,Domestic,Direct,Partial,5010.0,0,1,1
+Kathmandu,7,15,3,1,SAARC,Online agency,None,7880.0,1,0,0
+Kathmandu,3,135,4,2,Domestic,Trekking agency,None,6680.0,1,1,1
+Chitwan,9,169,3,4,International,Direct,Full,4330.0,0,0,0
+Namche,10,16,1,1,Domestic,Direct,None,5660.0,0,1,0
+Chitwan,6,75,1,4,International,Trekking agency,Partial,4420.0,1,0,0
+Kathmandu,4,9,1,2,International,Trekking agency,None,8900.0,0,0,0
+Pokhara,7,73,1,3,Domestic,Online agency,Full,4700.0,0,0,0
+Kathmandu,4,1,2,3,International,Online agency,None,2520.0,0,0,1
+Pokhara,12,114,2,1,Domestic,Online agency,Full,3420.0,0,0,1
+Pokhara,12,20,1,1,Domestic,Online agency,None,2040.0,0,0,0
+Kathmandu,4,136,2,2,Domestic,Online agency,Partial,8800.0,0,0,0
+Chitwan,10,31,3,1,Domestic,Online agency,Partial,10800.0,0,0,1
+Kathmandu,10,52,4,1,Domestic,Online agency,Full,10350.0,0,0,0
+Chitwan,10,2,3,3,Domestic,Trekking agency,None,8230.0,0,0,0
+Pokhara,1,160,1,1,Domestic,Direct,None,2910.0,1,1,0
+Pokhara,4,11,3,2,International,Online agency,Full,2850.0,0,0,0
+Chitwan,3,14,2,2,International,Trekking agency,Full,9520.0,1,0,0
+Kathmandu,3,24,5,1,SAARC,Trekking agency,Partial,2880.0,1,0,0
+Kathmandu,8,16,2,2,SAARC,Online agency,None,2580.0,0,0,1
+Lumbini,5,41,1,3,Domestic,Online agency,None,2080.0,0,0,0
+Lumbini,3,35,5,1,Domestic,Direct,Full,5570.0,0,0,0
+Namche,9,79,3,1,Domestic,Direct,None,3010.0,0,0,1
+Pokhara,2,12,2,3,International,Direct,Full,2430.0,0,1,0
+Lumbini,3,17,2,2,International,Trekking agency,None,3520.0,0,0,1
+Pokhara,10,134,1,2,International,Online agency,Partial,5470.0,1,0,0
+Namche,2,28,1,1,Domestic,Direct,None,4830.0,0,0,0
+Pokhara,10,28,1,1,Domestic,Trekking agency,None,1380.0,0,0,0
+Chitwan,9,3,3,1,Domestic,Online agency,Partial,6120.0,0,0,0
+Namche,11,10,2,1,SAARC,Direct,Partial,6360.0,0,0,1
+Namche,3,32,2,1,SAARC,Trekking agency,None,5330.0,0,0,0
+Chitwan,3,0,4,2,International,Walk-in,None,4340.0,0,1,0
+Lumbini,9,12,2,5,International,Online agency,None,6730.0,0,0,0
+Pokhara,2,31,3,3,International,Online agency,None,7400.0,0,1,1
+Kathmandu,4,22,3,1,International,Trekking agency,None,4990.0,1,0,0
+Chitwan,4,18,3,1,SAARC,Online agency,None,4320.0,0,0,1
+Pokhara,4,38,3,1,SAARC,Trekking agency,Partial,3170.0,0,0,0
+Pokhara,5,6,2,1,Domestic,Trekking agency,Partial,2750.0,0,0,1
+Kathmandu,10,0,2,1,International,Walk-in,None,3280.0,0,0,0
+Chitwan,4,31,1,1,Domestic,Direct,None,3470.0,0,1,0
+Pokhara,10,3,2,1,International,Online agency,Partial,8370.0,0,0,0
+Chitwan,3,12,1,2,Domestic,Trekking agency,Full,3010.0,0,0,0
+Kathmandu,11,55,3,1,Domestic,Online agency,Full,3720.0,0,0,0
+Pokhara,4,57,2,2,Domestic,Online agency,None,6940.0,0,0,0
+Chitwan,3,62,6,1,International,Online agency,Partial,3610.0,1,0,0
+Kathmandu,12,0,2,3,Domestic,Walk-in,None,7330.0,1,0,0
+Chitwan,3,1,2,3,Domestic,Trekking agency,Full,5190.0,1,1,0
+Kathmandu,10,37,4,2,International,Direct,Partial,6300.0,0,1,1
+Kathmandu,11,33,4,1,International,Direct,Partial,3540.0,1,0,0
+Kathmandu,10,6,4,2,Domestic,Online agency,Partial,4720.0,0,0,1
+Kathmandu,2,26,1,3,International,Direct,Partial,3610.0,1,1,0
+Pokhara,3,73,7,2,SAARC,Online agency,None,2840.0,1,0,0
+Kathmandu,10,61,4,1,Domestic,Online agency,None,6180.0,0,0,1
+Chitwan,7,21,1,5,Domestic,Online agency,None,6890.0,0,0,1
+Pokhara,9,5,3,1,International,Trekking agency,Partial,5490.0,0,0,1
+Chitwan,1,29,1,1,SAARC,Trekking agency,None,2710.0,0,1,0
+Pokhara,12,0,3,2,SAARC,Walk-in,None,4050.0,0,0,0
+Pokhara,4,0,1,1,International,Walk-in,None,2960.0,0,0,0
+Kathmandu,9,108,1,1,International,Online agency,None,3690.0,0,0,1
+Chitwan,2,15,3,4,Domestic,Direct,Full,11120.0,0,0,0
+Lumbini,11,2,1,1,SAARC,Online agency,Partial,6210.0,0,0,1
+Kathmandu,7,25,1,3,SAARC,Trekking agency,Partial,3470.0,0,1,1
+Pokhara,11,141,3,1,Domestic,Online agency,None,3440.0,1,0,1
+Chitwan,10,11,1,2,Domestic,Trekking agency,None,2460.0,0,0,0
+Kathmandu,11,45,2,1,International,Online agency,None,5080.0,0,0,1
+Chitwan,12,23,3,1,Domestic,Trekking agency,None,11210.0,0,1,0
+Kathmandu,11,52,6,1,International,Direct,None,8400.0,1,0,0
+Pokhara,11,4,3,2,International,Online agency,Full,12040.0,0,0,0
+Pokhara,9,3,1,2,SAARC,Direct,None,7260.0,0,0,0
+Kathmandu,11,14,3,5,SAARC,Online agency,Partial,7720.0,0,0,0
+Pokhara,11,22,1,2,International,Trekking agency,Partial,9570.0,0,0,0
+Namche,8,54,1,3,International,Online agency,Full,14020.0,0,0,0
+Kathmandu,11,51,2,6,International,Direct,None,3320.0,0,0,0
+Kathmandu,12,5,2,3,Domestic,Online agency,Full,8020.0,0,0,0
+Kathmandu,9,0,3,1,Domestic,Walk-in,None,7280.0,0,0,0
+Kathmandu,10,16,2,1,Domestic,Trekking agency,Partial,3350.0,0,0,0
+Pokhara,3,89,5,1,Domestic,Online agency,None,14620.0,0,0,1
+Lumbini,4,1,3,1,SAARC,Online agency,None,1800.0,0,0,0
+Kathmandu,3,50,2,1,Domestic,Direct,Full,9500.0,0,0,1
+Lumbini,12,5,3,1,International,Trekking agency,None,4850.0,0,0,0
+Chitwan,4,67,3,2,SAARC,Online agency,None,2640.0,1,0,0
+Chitwan,11,66,1,3,SAARC,Direct,Partial,7530.0,0,0,1
+Pokhara,9,28,2,2,Domestic,Online agency,None,7870.0,0,0,1
+Pokhara,5,64,5,1,International,Online agency,Full,4750.0,0,0,0
+Kathmandu,10,33,3,2,SAARC,Online agency,None,3890.0,0,0,0
+Kathmandu,12,16,2,2,Domestic,Online agency,None,8090.0,0,0,1
+Pokhara,5,30,1,3,SAARC,Trekking agency,None,3400.0,0,0,0
+Pokhara,10,9,1,4,SAARC,Online agency,None,5620.0,0,0,0
+Kathmandu,1,47,3,1,International,Online agency,Partial,5510.0,0,0,1
+Kathmandu,9,0,1,1,SAARC,Walk-in,None,6220.0,0,0,0
+Pokhara,3,28,2,1,SAARC,Online agency,None,2710.0,0,0,0
+Pokhara,10,0,1,1,SAARC,Walk-in,None,1490.0,0,0,0
+Namche,11,30,1,6,International,Trekking agency,None,7410.0,0,0,0
+Pokhara,11,0,2,1,Domestic,Walk-in,None,5280.0,0,0,0
+Pokhara,4,2,4,3,Domestic,Direct,None,1800.0,0,0,0
+Kathmandu,9,11,3,4,Domestic,Direct,Partial,3750.0,0,0,0
+Chitwan,4,3,2,2,International,Direct,None,5430.0,0,0,0
+Kathmandu,4,1,5,1,SAARC,Direct,Partial,2290.0,1,0,0
+Pokhara,11,18,3,3,Domestic,Online agency,Full,2240.0,0,0,0
+Kathmandu,10,54,2,1,SAARC,Trekking agency,None,3630.0,0,0,0
+Namche,11,5,2,3,International,Online agency,None,4610.0,0,0,1
+Namche,9,0,1,1,SAARC,Walk-in,Partial,5300.0,0,0,0
+Kathmandu,8,9,1,1,SAARC,Direct,None,8330.0,0,1,1
+Kathmandu,8,11,4,2,Domestic,Online agency,None,7790.0,0,0,1
+Pokhara,11,22,2,4,International,Trekking agency,Partial,3600.0,0,0,1
+Kathmandu,4,8,4,1,SAARC,Trekking agency,None,5130.0,0,0,1
+Namche,5,80,3,2,International,Trekking agency,None,1880.0,0,0,1
+Chitwan,3,32,1,4,SAARC,Trekking agency,None,3960.0,1,0,0
+Kathmandu,12,16,3,1,Domestic,Online agency,Partial,3060.0,1,0,0
+Pokhara,11,19,4,2,Domestic,Online agency,None,3160.0,0,0,0
+Lumbini,10,7,3,2,International,Trekking agency,Partial,5110.0,0,0,1
+Chitwan,7,41,1,1,Domestic,Online agency,Partial,3660.0,0,0,0
+Kathmandu,4,24,1,1,Domestic,Online agency,None,2610.0,0,0,0
+Chitwan,12,26,2,1,International,Online agency,None,4280.0,0,0,1
+Pokhara,1,56,2,2,International,Online agency,None,2630.0,0,0,1
+Kathmandu,4,20,1,1,International,Trekking agency,Partial,2840.0,0,0,0
+Kathmandu,3,37,5,2,Domestic,Direct,Full,12260.0,0,0,0
+Kathmandu,5,5,3,2,Domestic,Direct,Partial,4800.0,0,1,1
+Chitwan,3,109,2,5,Domestic,Online agency,None,5420.0,0,0,1
+Lumbini,9,0,1,1,International,Walk-in,Partial,5630.0,0,0,0
+Kathmandu,11,8,2,5,International,Online agency,Full,8440.0,0,0,0
+Pokhara,12,58,2,2,International,Direct,Partial,2960.0,0,0,0
+Kathmandu,4,74,1,2,Domestic,Direct,Partial,5700.0,0,0,1
+Lumbini,11,180,2,1,Domestic,Online agency,Full,4300.0,0,0,0
+Kathmandu,6,18,3,4,Domestic,Trekking agency,None,7910.0,0,0,1
+Kathmandu,12,29,1,5,Domestic,Online agency,None,4640.0,0,0,1
+Namche,10,17,4,2,International,Trekking agency,None,5820.0,0,0,1
+Chitwan,9,162,2,2,Domestic,Trekking agency,Partial,4080.0,0,0,0
+Pokhara,2,81,6,2,Domestic,Online agency,None,1680.0,0,1,1
+Pokhara,4,36,4,4,Domestic,Online agency,Partial,2760.0,1,0,0
+Kathmandu,11,79,1,3,International,Direct,Partial,2250.0,0,0,0
+Pokhara,5,0,2,3,International,Walk-in,None,8350.0,0,0,0
+Lumbini,3,38,1,1,SAARC,Trekking agency,Partial,6020.0,0,0,0
+Kathmandu,3,32,1,1,International,Online agency,None,14190.0,0,1,1
+Pokhara,10,14,1,3,Domestic,Online agency,None,17540.0,0,0,0
+Kathmandu,12,20,2,1,Domestic,Online agency,None,6690.0,1,0,0
+Chitwan,8,25,1,3,SAARC,Trekking agency,Partial,3680.0,0,0,1
+Lumbini,11,255,1,1,Domestic,Online agency,Partial,4340.0,1,0,0
+Kathmandu,10,12,1,1,International,Online agency,Partial,3890.0,0,1,0
+Pokhara,12,4,2,1,International,Online agency,None,1360.0,0,0,1
+Kathmandu,6,94,1,1,Domestic,Direct,None,6450.0,0,0,1
+Namche,4,0,2,2,SAARC,Walk-in,None,5170.0,0,0,0
+Chitwan,10,39,2,2,International,Online agency,None,2980.0,1,0,0
+Kathmandu,11,63,3,2,SAARC,Online agency,None,3640.0,0,0,0
+Namche,11,55,1,2,International,Online agency,None,2340.0,0,0,1
+Namche,3,27,1,1,Domestic,Trekking agency,Partial,13170.0,0,0,1
+Kathmandu,2,19,1,1,International,Direct,Partial,1870.0,0,0,0
+Kathmandu,8,51,1,6,Domestic,Online agency,Full,3280.0,0,0,0
+Pokhara,2,221,2,2,International,Online agency,None,3970.0,0,0,1
+Kathmandu,11,49,4,3,Domestic,Online agency,None,2520.0,0,0,0
+Kathmandu,11,51,3,2,International,Trekking agency,Full,10510.0,0,0,0
+Pokhara,5,38,1,1,Domestic,Trekking agency,None,6080.0,0,0,0
+Pokhara,11,59,2,4,Domestic,Trekking agency,Partial,2790.0,0,0,0
+Lumbini,4,63,2,2,Domestic,Trekking agency,Partial,3370.0,0,0,0
+Pokhara,10,0,3,4,Domestic,Online agency,Partial,3340.0,0,0,1
+Kathmandu,5,9,2,2,Domestic,Online agency,Full,2920.0,0,0,0
+Kathmandu,11,1,2,3,International,Online agency,Partial,3330.0,0,0,1
+Kathmandu,10,14,1,2,Domestic,Trekking agency,None,3340.0,0,0,1
+Chitwan,1,139,1,2,International,Online agency,Partial,6310.0,0,0,0
+Lumbini,3,51,1,1,Domestic,Trekking agency,Full,3770.0,0,0,0
+Chitwan,11,16,2,1,International,Online agency,None,4990.0,1,0,0
+Kathmandu,4,124,4,2,Domestic,Trekking agency,None,3130.0,0,0,1
+Pokhara,3,59,1,1,Domestic,Online agency,Full,4170.0,0,0,0
+Chitwan,9,16,1,1,International,Online agency,None,3730.0,0,0,1
+Pokhara,11,30,5,1,Domestic,Online agency,Full,2650.0,0,0,0
+Lumbini,12,130,1,2,International,Trekking agency,None,5880.0,0,0,0
+Lumbini,4,32,2,1,SAARC,Trekking agency,None,5950.0,0,0,0
+Chitwan,4,33,4,1,Domestic,Trekking agency,None,4300.0,0,0,0
+Chitwan,9,7,2,3,Domestic,Online agency,Full,3950.0,0,0,0
+Chitwan,6,0,2,1,International,Walk-in,Full,4980.0,0,0,0
+Pokhara,12,65,3,2,Domestic,Online agency,None,18390.0,1,1,1
+Namche,11,32,3,2,International,Direct,None,11180.0,0,0,1
+Pokhara,3,76,2,1,Domestic,Online agency,Partial,2420.0,0,0,1
+Pokhara,11,68,3,2,Domestic,Online agency,None,6290.0,1,0,0
+Kathmandu,4,66,3,1,SAARC,Online agency,Partial,8280.0,0,0,0
+Kathmandu,4,41,2,2,Domestic,Online agency,Full,10550.0,0,0,0
+Kathmandu,12,0,3,4,SAARC,Walk-in,None,4240.0,0,0,0
+Pokhara,1,28,4,1,International,Direct,Partial,10180.0,0,0,0
+Pokhara,4,8,1,1,International,Direct,None,10550.0,0,0,0
+Lumbini,2,37,3,1,Domestic,Online agency,Partial,10730.0,0,0,1
+Kathmandu,10,11,2,3,International,Trekking agency,None,3350.0,0,0,0
+Chitwan,2,19,1,8,Domestic,Direct,None,6590.0,0,1,1
+Chitwan,8,1,1,2,Domestic,Online agency,None,4070.0,0,0,1
+Lumbini,1,56,1,1,International,Online agency,Partial,7260.0,0,0,1
+Kathmandu,2,31,5,2,SAARC,Direct,None,5690.0,0,1,0
+Kathmandu,9,48,4,2,International,Direct,Partial,3750.0,0,0,0
+Chitwan,11,6,3,4,SAARC,Online agency,Full,3680.0,1,0,0
+Namche,1,23,3,5,International,Online agency,None,2340.0,0,0,0
+Pokhara,10,10,5,2,SAARC,Online agency,None,2410.0,0,0,1
+Pokhara,9,41,3,1,International,Online agency,None,3080.0,0,0,1
+Kathmandu,11,7,4,1,International,Direct,None,3420.0,0,1,0
+Chitwan,4,66,1,1,Domestic,Trekking agency,None,3540.0,0,0,0
+Pokhara,10,28,1,2,SAARC,Online agency,None,3550.0,0,0,0
+Kathmandu,3,31,3,4,Domestic,Online agency,None,2980.0,0,0,1
+Chitwan,7,5,2,1,SAARC,Direct,Full,4160.0,1,1,0
+Lumbini,8,19,1,2,International,Online agency,None,5510.0,0,0,0
+Kathmandu,9,85,1,3,Domestic,Online agency,None,2450.0,0,0,0
+Pokhara,11,30,1,2,Domestic,Trekking agency,Full,5600.0,0,0,0
+Pokhara,3,95,3,1,Domestic,Online agency,None,6290.0,0,0,1
+Chitwan,10,14,3,4,SAARC,Trekking agency,None,1890.0,0,1,1
+Kathmandu,9,9,4,1,SAARC,Trekking agency,Partial,3190.0,0,0,0
+Kathmandu,10,50,3,3,International,Online agency,Partial,3140.0,0,0,0
+Chitwan,12,31,2,1,International,Trekking agency,None,7090.0,1,0,0
+Chitwan,12,6,2,7,SAARC,Online agency,None,6520.0,0,0,0
+Pokhara,9,25,1,4,International,Online agency,Partial,3800.0,0,0,0
+Pokhara,3,4,5,3,SAARC,Direct,Partial,5460.0,0,0,0
+Kathmandu,3,0,2,2,Domestic,Walk-in,Partial,3950.0,1,0,0
+Kathmandu,4,37,2,3,International,Online agency,Full,4330.0,0,0,1
+Pokhara,10,100,4,1,International,Online agency,Partial,2630.0,0,0,0
+Chitwan,11,39,1,2,International,Trekking agency,None,2860.0,0,0,0
+Pokhara,10,66,1,1,Domestic,Trekking agency,None,2570.0,0,0,0
+Kathmandu,3,0,3,1,International,Walk-in,None,11640.0,0,0,0
+Lumbini,10,26,1,1,Domestic,Direct,None,4590.0,1,0,0
+Pokhara,2,9,2,1,Domestic,Trekking agency,Full,5090.0,0,0,0
+Kathmandu,5,56,2,1,SAARC,Online agency,Full,4810.0,0,0,0
+Pokhara,4,75,3,1,Domestic,Direct,None,5640.0,0,0,1
+Chitwan,9,4,3,1,Domestic,Online agency,None,1780.0,0,0,0
+Lumbini,10,31,1,2,SAARC,Online agency,None,6080.0,0,0,0
+Namche,9,29,1,1,International,Online agency,Full,9690.0,0,1,0
+Kathmandu,2,2,4,2,Domestic,Online agency,None,3790.0,0,0,1
+Kathmandu,12,17,3,2,Domestic,Online agency,Full,3830.0,0,0,0
+Lumbini,4,188,1,3,SAARC,Online agency,Full,2880.0,0,0,1
+Chitwan,3,18,2,1,Domestic,Online agency,None,6040.0,0,1,0
+Namche,11,112,1,2,Domestic,Trekking agency,None,2490.0,0,0,0
+Chitwan,10,34,3,3,Domestic,Trekking agency,None,5660.0,0,0,1
+Pokhara,3,19,4,3,SAARC,Online agency,Full,9320.0,0,0,0
+Kathmandu,11,17,1,1,Domestic,Trekking agency,Full,12910.0,0,0,0
+Lumbini,3,30,2,3,SAARC,Trekking agency,Partial,6840.0,0,0,1
+Chitwan,10,24,1,3,Domestic,Direct,Partial,5710.0,1,0,0
+Kathmandu,11,0,3,4,International,Walk-in,None,6240.0,0,0,0
+Kathmandu,10,167,2,2,Domestic,Online agency,None,5490.0,1,0,0
+Kathmandu,3,0,2,1,International,Walk-in,Partial,5450.0,0,0,0
+Kathmandu,4,46,2,3,Domestic,Direct,Full,2070.0,0,0,0
+Chitwan,5,1,5,1,Domestic,Online agency,None,2870.0,0,0,0
+Chitwan,3,38,1,2,International,Online agency,None,3380.0,0,0,0
+Namche,6,193,1,5,Domestic,Online agency,None,2000.0,0,1,1
+Chitwan,9,32,1,1,SAARC,Direct,Partial,3540.0,0,0,0
+Kathmandu,3,82,3,1,Domestic,Online agency,None,2660.0,1,0,1
+Namche,4,1,3,4,International,Online agency,None,7450.0,0,0,0
+Pokhara,6,2,1,1,Domestic,Online agency,None,3590.0,0,0,1
+Lumbini,2,87,2,5,Domestic,Trekking agency,None,8650.0,0,0,0
+Kathmandu,10,147,2,1,Domestic,Online agency,Partial,6650.0,0,0,0
+Kathmandu,10,0,3,3,SAARC,Walk-in,None,3330.0,0,1,0
+Kathmandu,10,0,3,5,Domestic,Walk-in,None,1680.0,0,0,0
+Chitwan,4,38,3,1,SAARC,Trekking agency,Full,7750.0,1,1,0
+Pokhara,10,129,1,2,Domestic,Online agency,None,11310.0,0,1,1
+Pokhara,11,120,3,2,Domestic,Online agency,Full,7100.0,0,0,0
+Pokhara,3,15,1,1,SAARC,Online agency,Full,3760.0,0,0,0
+Lumbini,1,27,5,2,SAARC,Trekking agency,None,5070.0,0,0,0
+Namche,2,63,3,1,International,Online agency,None,5570.0,0,1,1
+Pokhara,11,19,1,3,SAARC,Online agency,None,3950.0,0,0,0
+Kathmandu,12,7,3,3,SAARC,Direct,None,8100.0,0,0,0
+Kathmandu,1,41,1,4,International,Direct,Partial,5500.0,0,0,0
+Kathmandu,5,9,5,3,International,Direct,None,4280.0,1,0,0
+Lumbini,4,0,1,3,Domestic,Walk-in,Partial,2140.0,0,0,0
+Kathmandu,5,114,4,4,SAARC,Online agency,None,10100.0,0,0,0
+Kathmandu,12,1,1,4,SAARC,Online agency,None,4160.0,0,0,0
+Lumbini,12,62,2,1,Domestic,Online agency,None,10610.0,0,0,0
+Kathmandu,4,14,1,1,International,Trekking agency,Partial,1800.0,0,1,0
+Pokhara,5,0,2,4,Domestic,Online agency,None,4600.0,0,0,0
+Kathmandu,5,29,1,2,International,Direct,None,2560.0,0,0,1
+Kathmandu,3,27,1,4,International,Online agency,None,2230.0,0,0,0
+Chitwan,11,19,4,3,International,Online agency,Full,8030.0,0,0,0
+Namche,7,9,2,4,SAARC,Online agency,None,3550.0,0,0,1
+Pokhara,12,114,3,2,SAARC,Trekking agency,None,5980.0,1,0,0
+Chitwan,4,37,2,1,Domestic,Online agency,None,5620.0,0,0,0
+Namche,11,26,1,3,Domestic,Online agency,None,8730.0,0,0,1
+Pokhara,4,17,2,7,International,Online agency,None,2960.0,0,0,0
+Kathmandu,3,0,3,3,SAARC,Walk-in,None,7590.0,0,0,0
+Lumbini,6,10,4,2,Domestic,Online agency,Partial,5140.0,0,0,1
+Namche,5,66,2,2,International,Online agency,None,3320.0,1,0,1
+Pokhara,6,20,4,1,SAARC,Direct,None,6380.0,0,1,0
+Pokhara,11,40,3,2,Domestic,Trekking agency,None,3960.0,0,0,1
+Pokhara,9,87,3,1,SAARC,Online agency,None,6300.0,0,0,1
+Pokhara,9,168,2,1,SAARC,Online agency,Full,4630.0,0,0,0
+Pokhara,3,0,1,2,Domestic,Walk-in,None,4690.0,0,0,0
+Namche,11,135,1,1,Domestic,Online agency,Full,4930.0,1,0,0
+Pokhara,3,11,7,2,Domestic,Online agency,Partial,4960.0,1,0,0
+Kathmandu,4,5,3,2,International,Trekking agency,None,9310.0,0,0,1
+Chitwan,7,12,1,4,SAARC,Direct,Partial,7500.0,0,0,0
+Kathmandu,12,0,3,2,SAARC,Walk-in,None,9810.0,0,0,0
+Namche,10,78,2,1,Domestic,Online agency,None,4660.0,0,0,0
+Pokhara,5,43,2,2,SAARC,Online agency,Full,2840.0,0,0,0
+Kathmandu,5,41,2,3,Domestic,Online agency,None,5330.0,0,0,0
+Pokhara,1,0,2,2,International,Walk-in,Partial,5380.0,0,0,0
+Pokhara,10,55,5,1,International,Online agency,None,2320.0,0,0,0
+Kathmandu,1,23,4,2,International,Trekking agency,Full,2210.0,0,0,0
+Chitwan,5,18,1,1,International,Online agency,Partial,8480.0,0,0,0
+Pokhara,11,0,3,1,International,Walk-in,None,4170.0,0,0,0
+Lumbini,10,16,1,1,SAARC,Online agency,Full,3440.0,0,0,0
+Namche,12,66,5,1,International,Online agency,Partial,3210.0,0,0,0
+Pokhara,2,15,3,1,Domestic,Online agency,None,5970.0,0,0,0
+Lumbini,12,8,2,1,SAARC,Online agency,Partial,2370.0,0,0,0
+Kathmandu,4,8,2,1,SAARC,Online agency,Partial,3230.0,0,0,0
+Namche,6,0,1,3,Domestic,Walk-in,None,2240.0,0,0,0
+Kathmandu,1,27,4,2,Domestic,Online agency,None,5810.0,0,1,0
+Namche,10,147,1,1,Domestic,Online agency,Partial,5090.0,0,0,0
+Kathmandu,5,27,2,2,International,Trekking agency,Partial,4800.0,0,0,1
+Kathmandu,12,127,1,1,Domestic,Trekking agency,None,2430.0,0,0,0
+Lumbini,11,0,3,1,International,Walk-in,None,4230.0,0,0,0
+Pokhara,11,78,1,3,SAARC,Trekking agency,Full,4750.0,0,0,0
+Lumbini,6,158,1,2,Domestic,Online agency,None,4150.0,0,0,1
+Chitwan,10,0,2,1,SAARC,Walk-in,Partial,5390.0,0,0,0
+Kathmandu,11,17,3,3,International,Direct,None,2660.0,0,0,0
+Lumbini,6,38,3,3,International,Online agency,None,4850.0,0,1,1
+Chitwan,11,42,1,2,SAARC,Online agency,None,6110.0,0,0,1
+Kathmandu,11,35,5,1,Domestic,Direct,None,4890.0,0,0,1
+Kathmandu,3,58,2,3,International,Trekking agency,Full,3090.0,0,0,1
+Kathmandu,4,0,2,4,International,Walk-in,Partial,4260.0,1,1,0
+Kathmandu,4,24,1,2,SAARC,Online agency,None,3560.0,0,0,1
+Lumbini,12,37,2,2,Domestic,Trekking agency,Partial,10130.0,0,0,0
+Kathmandu,4,0,1,1,Domestic,Walk-in,Full,8350.0,0,0,0
+Kathmandu,3,55,4,1,SAARC,Online agency,None,5120.0,0,0,0
+Pokhara,4,83,1,2,SAARC,Online agency,Full,3910.0,0,0,0
+Pokhara,5,27,1,1,International,Online agency,Partial,4590.0,1,0,0
+Pokhara,11,39,2,2,International,Trekking agency,None,3600.0,0,0,0
+Lumbini,12,84,3,1,International,Trekking agency,None,6000.0,0,0,0
+Pokhara,9,0,2,2,Domestic,Walk-in,None,6880.0,0,0,0
+Lumbini,3,40,3,2,SAARC,Trekking agency,None,5160.0,0,0,0
+Pokhara,3,67,4,1,SAARC,Online agency,Partial,5770.0,0,0,1
+Namche,11,56,1,4,SAARC,Direct,None,7000.0,0,0,0
+Lumbini,8,18,1,2,Domestic,Online agency,None,9980.0,0,0,1
+Pokhara,4,25,2,1,Domestic,Online agency,None,1590.0,0,0,1
+Kathmandu,9,3,4,2,International,Online agency,Partial,6640.0,0,0,0
+Kathmandu,3,45,1,1,International,Trekking agency,None,5490.0,0,0,0
+Kathmandu,3,49,2,1,International,Trekking agency,None,3510.0,0,0,0
+Kathmandu,3,14,1,2,Domestic,Online agency,None,3080.0,0,0,0
+Lumbini,3,19,3,1,Domestic,Trekking agency,None,4290.0,0,0,1
+Pokhara,10,92,3,2,SAARC,Trekking agency,Full,6720.0,0,0,0
+Kathmandu,5,67,2,4,Domestic,Online agency,Partial,3520.0,0,1,1
+Kathmandu,7,7,2,2,International,Online agency,None,1570.0,1,0,1
+Pokhara,1,10,1,3,Domestic,Trekking agency,Partial,7940.0,0,0,0
+Pokhara,3,19,3,4,SAARC,Online agency,None,6340.0,0,0,0
+Pokhara,9,4,1,1,Domestic,Online agency,None,3660.0,0,0,0
+Pokhara,2,0,1,1,Domestic,Walk-in,None,6920.0,0,0,0
+Chitwan,3,38,5,2,International,Online agency,None,3960.0,0,0,0
+Kathmandu,10,59,2,3,International,Online agency,None,1620.0,1,0,0
+Kathmandu,2,112,3,3,International,Trekking agency,None,6270.0,0,0,0
+Pokhara,7,154,3,1,International,Trekking agency,Partial,4290.0,0,1,1
+Pokhara,9,42,2,5,SAARC,Online agency,None,9930.0,1,0,0
+Kathmandu,12,131,2,4,International,Direct,Partial,4750.0,0,0,0
+Chitwan,9,5,3,2,Domestic,Online agency,None,2850.0,0,0,1
+Kathmandu,3,5,2,2,International,Trekking agency,Partial,3760.0,0,0,0
+Chitwan,7,76,1,1,SAARC,Online agency,None,4070.0,0,0,1
+Pokhara,11,83,3,2,International,Online agency,None,3010.0,0,0,1
+Pokhara,6,13,1,2,Domestic,Direct,Partial,6260.0,0,0,1
+Pokhara,5,19,5,4,International,Online agency,Partial,3070.0,0,0,0
+Kathmandu,5,56,4,2,Domestic,Trekking agency,Partial,18680.0,0,0,0
+Lumbini,8,28,1,2,International,Online agency,None,5470.0,0,0,1
+Pokhara,1,6,1,1,International,Online agency,Partial,4470.0,1,0,0
+Kathmandu,2,209,2,2,Domestic,Trekking agency,None,26060.0,0,0,1
+Namche,10,68,3,1,International,Online agency,Full,6270.0,1,1,0
+Lumbini,10,9,2,2,International,Online agency,None,3450.0,0,0,1
+Pokhara,4,26,3,2,Domestic,Online agency,None,2330.0,0,0,1
+Pokhara,12,182,6,4,SAARC,Trekking agency,Full,3530.0,0,0,0
+Pokhara,4,5,2,4,Domestic,Online agency,None,3040.0,0,1,0
+Kathmandu,9,40,1,1,International,Direct,Full,5180.0,0,0,0
+Kathmandu,4,6,1,4,Domestic,Trekking agency,Full,2660.0,0,0,0
+Lumbini,11,20,5,3,Domestic,Direct,None,8230.0,1,0,0
+Pokhara,2,87,5,4,SAARC,Trekking agency,None,4880.0,0,0,0
+Pokhara,5,0,1,1,Domestic,Walk-in,None,3710.0,0,0,1
+Pokhara,10,5,1,3,International,Online agency,None,6140.0,0,0,1
+Pokhara,12,34,4,1,International,Online agency,Partial,4640.0,1,0,0
+Pokhara,11,0,3,1,Domestic,Walk-in,Full,5920.0,0,0,0
+Chitwan,7,61,5,2,International,Trekking agency,Partial,2560.0,0,0,1
+Chitwan,10,33,1,1,International,Trekking agency,Partial,5520.0,0,0,0
+Chitwan,10,5,3,1,Domestic,Trekking agency,Partial,2710.0,0,0,1
+Kathmandu,2,100,2,3,SAARC,Trekking agency,None,7170.0,0,0,1
+Pokhara,8,9,1,1,International,Trekking agency,Full,3960.0,1,0,0
+Pokhara,8,0,4,3,SAARC,Walk-in,Partial,6480.0,0,2,0
+Pokhara,5,29,1,3,Domestic,Online agency,None,4200.0,0,0,1
+Kathmandu,11,12,2,3,SAARC,Trekking agency,None,2820.0,0,0,1
+Kathmandu,10,0,3,3,SAARC,Walk-in,None,7460.0,0,0,0
+Kathmandu,4,13,1,4,International,Direct,None,3060.0,0,0,1
+Namche,5,12,4,1,SAARC,Online agency,None,3500.0,0,0,1
+Kathmandu,12,49,1,2,Domestic,Online agency,Full,2780.0,0,0,0
+Kathmandu,8,50,1,1,Domestic,Online agency,None,2240.0,0,0,1
+Pokhara,11,6,1,3,International,Online agency,None,4030.0,0,0,1
+Kathmandu,10,58,2,3,SAARC,Online agency,Partial,5830.0,0,0,0
+Kathmandu,9,17,1,1,Domestic,Online agency,None,2570.0,0,0,0
+Lumbini,3,63,2,1,SAARC,Direct,Partial,10320.0,0,0,1
+Lumbini,3,4,2,1,Domestic,Online agency,Partial,3970.0,0,0,0
+Lumbini,4,9,2,1,Domestic,Direct,None,4550.0,0,0,1
+Pokhara,9,22,6,1,Domestic,Online agency,None,4260.0,0,0,1
+Pokhara,11,73,1,1,International,Online agency,None,4390.0,0,0,0
+Chitwan,4,38,1,1,International,Trekking agency,Partial,5240.0,0,0,1
+Kathmandu,7,0,4,2,SAARC,Walk-in,None,3560.0,1,0,0
+Pokhara,3,25,3,2,SAARC,Trekking agency,None,4500.0,1,1,0
+Kathmandu,5,1,3,1,Domestic,Online agency,Partial,5250.0,0,0,0
+Kathmandu,11,19,1,1,International,Direct,Full,8300.0,0,0,0
+Kathmandu,8,6,2,1,International,Online agency,None,2990.0,0,0,0
+Pokhara,11,21,5,2,Domestic,Online agency,None,1680.0,0,0,0
+Kathmandu,4,0,1,1,SAARC,Walk-in,Full,4710.0,0,0,0
+Pokhara,6,0,4,1,International,Trekking agency,None,4840.0,0,0,0
+Pokhara,3,2,2,2,Domestic,Online agency,None,8710.0,0,0,0
+Kathmandu,4,17,5,2,International,Online agency,Partial,5760.0,0,0,0
+Kathmandu,11,27,4,2,SAARC,Online agency,None,3580.0,0,0,1
+Pokhara,6,17,2,2,Domestic,Trekking agency,None,5230.0,0,0,1
+Lumbini,4,53,2,2,Domestic,Online agency,None,2460.0,0,1,1
+Kathmandu,8,4,1,2,International,Online agency,Partial,3320.0,0,0,0
+Pokhara,4,1,2,2,International,Direct,None,3020.0,0,0,0
+Chitwan,9,7,5,1,Domestic,Trekking agency,Partial,7810.0,0,0,0
+Chitwan,10,93,4,2,Domestic,Online agency,None,4200.0,0,0,1
+Pokhara,10,45,1,1,International,Trekking agency,None,7080.0,0,0,0
+Kathmandu,3,13,1,5,SAARC,Online agency,Full,14500.0,0,0,0
+Lumbini,11,4,3,1,Domestic,Direct,Partial,6610.0,1,0,0
+Chitwan,4,76,1,2,Domestic,Direct,None,4180.0,0,0,0
+Kathmandu,10,4,1,3,Domestic,Online agency,None,7280.0,0,0,0
+Kathmandu,10,38,1,5,Domestic,Online agency,Partial,2350.0,0,0,0
+Pokhara,3,6,1,2,SAARC,Direct,Partial,4550.0,1,0,0
+Pokhara,12,25,1,1,SAARC,Online agency,Full,2610.0,0,0,0
+Kathmandu,4,136,1,1,International,Online agency,Full,2000.0,0,0,0
+Pokhara,9,3,2,1,Domestic,Direct,None,2990.0,0,0,0
+Namche,6,0,2,1,SAARC,Walk-in,None,4840.0,1,0,0
+Pokhara,1,192,2,1,International,Trekking agency,Full,3190.0,0,0,0
+Kathmandu,10,23,4,2,Domestic,Online agency,None,4360.0,0,0,1
+Kathmandu,10,74,1,1,SAARC,Online agency,Partial,3460.0,0,0,1
+Kathmandu,4,43,3,1,International,Online agency,None,5580.0,0,0,1
+Kathmandu,3,41,1,1,SAARC,Trekking agency,Full,6360.0,0,0,0
+Kathmandu,4,97,4,1,International,Direct,None,3860.0,0,0,1
+Kathmandu,3,107,3,2,Domestic,Online agency,Full,2550.0,0,0,1
+Chitwan,10,30,2,2,International,Online agency,None,8260.0,0,1,0
+Pokhara,11,99,3,2,SAARC,Online agency,None,3290.0,0,0,0
+Kathmandu,6,11,2,4,SAARC,Online agency,Partial,7740.0,1,0,0
+Chitwan,3,68,5,2,SAARC,Trekking agency,Full,4400.0,0,0,0
+Kathmandu,7,58,2,3,SAARC,Direct,Partial,4150.0,0,1,0
+Pokhara,11,138,2,2,International,Online agency,Full,3710.0,0,0,1
+Pokhara,4,2,1,3,International,Online agency,None,6460.0,0,0,1
+Kathmandu,10,0,2,2,Domestic,Walk-in,Full,3470.0,0,0,0
+Chitwan,1,68,1,6,Domestic,Online agency,Full,6500.0,0,1,1
+Pokhara,5,218,5,6,Domestic,Trekking agency,None,1860.0,1,0,1
+Namche,10,42,2,3,SAARC,Online agency,Full,8470.0,0,2,0
+Chitwan,8,13,5,2,International,Trekking agency,Partial,3330.0,0,0,1
+Chitwan,3,19,2,1,International,Online agency,None,6680.0,1,0,0
+Chitwan,11,18,2,2,Domestic,Online agency,Full,5280.0,0,0,0
+Kathmandu,7,77,1,1,International,Online agency,None,5700.0,0,1,1
+Kathmandu,11,0,3,4,International,Walk-in,None,6250.0,0,0,0
+Kathmandu,9,4,1,2,International,Online agency,Partial,1940.0,0,1,0
+Pokhara,5,30,3,1,International,Trekking agency,None,2380.0,0,0,0
+Kathmandu,9,0,1,1,International,Walk-in,None,4320.0,0,0,1
+Pokhara,2,63,3,1,International,Direct,Full,4620.0,0,0,0
+Lumbini,4,77,1,1,SAARC,Online agency,None,10800.0,0,1,1
+Kathmandu,11,71,3,2,Domestic,Trekking agency,Partial,1740.0,1,0,0
+Chitwan,3,20,3,2,International,Trekking agency,Partial,5210.0,0,1,0
+Namche,4,36,5,2,SAARC,Direct,Partial,5030.0,0,0,0
+Chitwan,11,24,1,1,Domestic,Online agency,Full,4980.0,0,0,0
+Kathmandu,8,4,3,1,SAARC,Direct,None,1890.0,0,0,0
+Namche,11,16,2,1,Domestic,Online agency,Partial,5590.0,0,0,0
+Chitwan,11,0,4,1,SAARC,Walk-in,None,4270.0,0,1,0
+Kathmandu,8,44,5,2,International,Online agency,None,5880.0,1,0,1
+Pokhara,9,19,3,3,SAARC,Trekking agency,None,2280.0,0,1,1
+Chitwan,1,43,5,1,Domestic,Online agency,None,3730.0,0,0,0
+Pokhara,5,30,2,1,SAARC,Direct,Partial,5110.0,0,0,0
+Kathmandu,10,41,2,4,Domestic,Online agency,None,11000.0,0,0,0
+Pokhara,10,39,3,1,SAARC,Online agency,None,4660.0,1,0,0
+Kathmandu,12,11,4,3,International,Online agency,Partial,7500.0,0,0,0
+Kathmandu,3,11,3,2,International,Direct,None,2490.0,0,0,1
+Namche,4,18,3,4,International,Online agency,Full,4130.0,0,0,0
+Kathmandu,10,32,1,1,SAARC,Direct,None,10990.0,0,0,0
+Pokhara,3,55,5,1,Domestic,Online agency,None,8360.0,0,0,1
+Chitwan,2,11,3,1,Domestic,Online agency,None,1860.0,0,0,0
+Lumbini,10,3,1,1,International,Online agency,None,8180.0,0,0,0
+Pokhara,11,0,1,2,Domestic,Walk-in,Partial,9760.0,1,0,0
+Pokhara,11,1,1,2,Domestic,Online agency,None,4150.0,0,0,0
+Kathmandu,4,64,1,3,Domestic,Trekking agency,Full,6350.0,0,0,0
+Chitwan,3,44,1,3,International,Direct,None,2420.0,0,0,1
+Lumbini,7,10,4,1,International,Trekking agency,Partial,1920.0,0,1,1
+Namche,3,108,1,2,International,Online agency,None,3800.0,0,1,1
+Kathmandu,10,7,2,2,Domestic,Trekking agency,None,2120.0,0,1,1
+Kathmandu,11,18,1,2,Domestic,Direct,None,4760.0,0,0,0
+Kathmandu,11,39,4,2,Domestic,Trekking agency,None,11070.0,0,0,1
+Pokhara,4,84,2,2,International,Online agency,None,1200.0,0,0,1
+Kathmandu,6,2,6,2,SAARC,Online agency,None,9220.0,1,0,0
+Chitwan,9,79,3,2,International,Online agency,None,7100.0,0,0,1
+Kathmandu,12,58,3,3,Domestic,Trekking agency,None,3680.0,0,0,0
+Chitwan,4,5,3,3,International,Online agency,None,3660.0,1,0,0
+Chitwan,10,74,2,3,SAARC,Trekking agency,Partial,2960.0,0,1,0
+Pokhara,10,34,2,3,SAARC,Online agency,None,4080.0,0,0,1
+Namche,10,3,4,3,Domestic,Online agency,Partial,7480.0,1,0,0
+Pokhara,5,11,2,1,Domestic,Online agency,Partial,10810.0,1,0,0
+Pokhara,9,119,1,2,International,Trekking agency,None,8590.0,0,0,1
+Chitwan,4,47,3,2,Domestic,Direct,None,1610.0,0,0,0
+Chitwan,10,47,3,1,Domestic,Online agency,Full,3980.0,0,0,0
+Pokhara,9,38,3,1,SAARC,Direct,None,2210.0,0,0,1
+Kathmandu,12,49,1,3,Domestic,Direct,None,8500.0,0,1,0
+Pokhara,4,19,3,1,International,Trekking agency,None,4160.0,0,0,1
+Lumbini,1,66,2,1,Domestic,Online agency,None,3600.0,0,1,1
+Pokhara,2,111,5,3,International,Trekking agency,Partial,4740.0,0,0,1
+Kathmandu,10,19,1,1,Domestic,Direct,Partial,6170.0,0,0,0
+Chitwan,2,26,1,6,International,Online agency,None,4870.0,0,1,1
+Namche,3,151,2,1,SAARC,Trekking agency,None,5080.0,0,0,1
+Kathmandu,7,11,2,1,International,Trekking agency,Partial,3440.0,0,0,0
+Pokhara,2,80,2,1,Domestic,Online agency,Partial,1680.0,0,0,1
+Lumbini,2,47,3,1,International,Online agency,None,7420.0,1,1,1
+Pokhara,9,68,2,2,Domestic,Online agency,Partial,3500.0,0,0,1
+Kathmandu,10,15,1,3,Domestic,Trekking agency,Partial,3870.0,1,0,0
+Pokhara,1,0,2,1,International,Walk-in,None,5070.0,0,0,0
+Kathmandu,6,15,2,3,Domestic,Direct,Partial,4410.0,0,1,1
+Pokhara,9,83,4,1,Domestic,Direct,Partial,2530.0,0,0,0
+Kathmandu,6,117,2,3,Domestic,Online agency,Partial,2130.0,0,0,1
+Lumbini,10,17,2,3,SAARC,Online agency,None,3250.0,0,0,1
+Kathmandu,10,37,1,3,International,Online agency,Partial,5800.0,0,0,1
+Kathmandu,3,26,1,3,International,Direct,None,8520.0,0,0,0
+Pokhara,9,1,2,1,Domestic,Direct,None,4780.0,0,0,1
+Chitwan,1,22,2,1,International,Online agency,None,2750.0,0,0,1
+Lumbini,5,69,1,2,International,Online agency,Full,3390.0,0,0,0
+Kathmandu,12,27,2,4,Domestic,Online agency,Full,6140.0,0,2,1
+Kathmandu,10,204,1,1,International,Online agency,None,10490.0,0,0,1
+Pokhara,4,115,1,3,International,Direct,None,4600.0,0,0,1
+Namche,9,53,2,6,Domestic,Direct,None,2930.0,0,0,0
+Pokhara,9,0,1,2,International,Walk-in,None,4640.0,0,1,0
+Kathmandu,10,2,2,4,SAARC,Trekking agency,None,3870.0,0,0,0
+Chitwan,4,24,1,4,International,Online agency,Partial,5420.0,0,0,0
+Kathmandu,11,102,1,1,International,Online agency,Partial,4920.0,0,0,0
+Kathmandu,11,59,1,3,SAARC,Online agency,Partial,4050.0,0,0,0
+Chitwan,10,48,2,1,International,Online agency,None,2160.0,0,0,0
+Chitwan,1,34,5,1,International,Online agency,None,1710.0,0,0,1
+Pokhara,2,63,2,3,Domestic,Online agency,Partial,3900.0,0,0,0
+Kathmandu,6,10,1,1,International,Trekking agency,None,5740.0,0,0,0
+Chitwan,1,22,3,2,International,Online agency,None,2920.0,0,0,0
+Kathmandu,9,27,1,2,Domestic,Online agency,Partial,2770.0,0,0,0
+Pokhara,11,139,2,2,Domestic,Online agency,Full,5160.0,0,0,1
+Lumbini,3,35,3,2,International,Online agency,Partial,6040.0,0,0,0
+Chitwan,2,279,1,4,Domestic,Direct,None,2970.0,0,0,1
+Chitwan,11,1,4,1,Domestic,Online agency,None,7720.0,0,1,1
+Kathmandu,10,77,1,1,Domestic,Online agency,None,5720.0,0,0,1
+Kathmandu,4,42,5,1,SAARC,Trekking agency,Partial,13880.0,0,0,0
+Namche,3,16,3,1,Domestic,Direct,None,2680.0,0,0,0
+Kathmandu,12,105,1,2,Domestic,Online agency,None,7560.0,0,0,0
+Kathmandu,4,160,1,2,Domestic,Trekking agency,None,5550.0,0,0,1
+Namche,9,12,2,3,International,Trekking agency,Partial,2150.0,0,0,0
+Kathmandu,10,47,1,2,Domestic,Trekking agency,Partial,4450.0,1,0,0
+Pokhara,9,11,1,2,Domestic,Trekking agency,None,6020.0,0,0,0
+Pokhara,2,3,2,2,International,Direct,None,2190.0,0,0,0
+Lumbini,11,149,3,3,Domestic,Trekking agency,Partial,2330.0,0,0,0
+Kathmandu,4,54,2,1,Domestic,Online agency,Full,6930.0,0,1,1
+Kathmandu,11,27,2,4,International,Trekking agency,None,7480.0,0,2,1
+Namche,8,12,2,2,Domestic,Trekking agency,None,5200.0,0,0,1
+Kathmandu,10,29,4,1,SAARC,Trekking agency,Partial,3020.0,0,0,0
+Pokhara,10,15,4,4,Domestic,Trekking agency,Partial,4280.0,0,0,0
+Pokhara,11,134,4,3,Domestic,Online agency,Partial,6650.0,0,0,1
+Pokhara,3,93,3,1,International,Online agency,Full,5200.0,0,0,0
+Kathmandu,4,60,2,3,International,Direct,Full,3600.0,0,0,0
+Kathmandu,10,12,1,2,Domestic,Online agency,None,1990.0,0,0,0
+Kathmandu,4,17,2,1,Domestic,Online agency,Partial,2160.0,1,0,0
+Kathmandu,1,20,1,3,SAARC,Online agency,Full,9540.0,0,1,0
+Kathmandu,4,69,3,1,International,Online agency,None,5000.0,0,0,0
+Namche,12,28,1,1,Domestic,Online agency,Partial,4090.0,0,0,0
+Kathmandu,12,162,4,2,SAARC,Trekking agency,None,8420.0,0,0,0
+Chitwan,10,12,1,2,International,Online agency,None,3200.0,0,0,0
+Namche,10,109,2,3,Domestic,Online agency,None,9340.0,0,0,0
+Kathmandu,2,50,1,2,International,Trekking agency,None,4150.0,0,0,0
+Kathmandu,9,17,2,4,International,Online agency,Partial,11390.0,0,0,0
+Kathmandu,4,5,3,2,International,Trekking agency,None,2780.0,0,0,0
+Pokhara,12,79,4,1,International,Trekking agency,None,2380.0,0,0,1
+Namche,10,27,2,3,SAARC,Direct,Partial,1390.0,0,0,0
+Pokhara,11,73,2,2,International,Direct,Partial,4590.0,0,0,0
+Kathmandu,2,6,3,1,Domestic,Trekking agency,None,8600.0,0,0,0
+Pokhara,12,52,2,1,SAARC,Direct,None,7360.0,0,0,1
+Pokhara,5,14,3,3,SAARC,Online agency,Partial,5380.0,0,1,0
+Namche,6,21,3,1,Domestic,Online agency,None,3140.0,0,0,0
+Chitwan,10,7,1,3,SAARC,Trekking agency,None,3650.0,0,0,0
+Namche,10,35,2,2,International,Online agency,None,8190.0,0,0,0
+Namche,6,24,1,1,Domestic,Trekking agency,None,5910.0,0,1,1
+Kathmandu,10,34,1,3,International,Direct,None,7200.0,0,2,0
+Kathmandu,12,330,1,2,International,Trekking agency,None,2360.0,0,0,1
+Kathmandu,4,11,2,5,International,Trekking agency,None,10450.0,0,0,0
+Kathmandu,10,4,1,3,Domestic,Trekking agency,Partial,1780.0,0,0,0
+Lumbini,9,73,7,1,SAARC,Online agency,None,4640.0,0,0,0
+Pokhara,6,72,4,3,SAARC,Direct,None,5730.0,0,0,0
+Kathmandu,12,16,3,2,SAARC,Trekking agency,None,2340.0,0,0,0
+Kathmandu,3,0,1,1,Domestic,Walk-in,None,3400.0,0,1,0
+Chitwan,4,54,2,1,SAARC,Direct,Partial,6320.0,0,0,0
+Kathmandu,4,102,1,2,Domestic,Trekking agency,Partial,5890.0,0,0,0
+Pokhara,10,89,1,2,Domestic,Trekking agency,None,5910.0,0,0,1
+Namche,11,29,3,1,Domestic,Direct,None,2770.0,0,0,0
+Pokhara,3,22,2,2,Domestic,Online agency,Full,6050.0,0,0,0
+Kathmandu,11,0,2,1,Domestic,Walk-in,Partial,2700.0,1,0,0
+Pokhara,1,129,4,1,Domestic,Direct,None,4360.0,0,1,1
+Kathmandu,3,26,1,2,Domestic,Trekking agency,None,3660.0,1,0,0
+Pokhara,6,128,3,1,SAARC,Trekking agency,None,4650.0,1,2,1
+Chitwan,7,3,4,2,SAARC,Direct,None,8370.0,1,0,1
+Pokhara,9,72,1,2,International,Online agency,None,3320.0,1,0,0
+Kathmandu,12,68,1,3,Domestic,Trekking agency,Partial,2410.0,1,0,0
+Kathmandu,1,4,1,1,Domestic,Online agency,Full,4770.0,1,1,0
+Namche,8,12,1,1,International,Direct,None,2100.0,0,2,0
+Pokhara,6,12,1,1,SAARC,Online agency,Partial,2960.0,0,0,0
+Pokhara,5,0,4,2,Domestic,Walk-in,None,2790.0,0,0,0
+Kathmandu,12,5,2,1,Domestic,Online agency,None,6520.0,0,0,0
+Kathmandu,3,0,2,3,SAARC,Walk-in,Partial,3560.0,0,0,0
+Chitwan,3,26,2,4,Domestic,Online agency,Partial,2700.0,1,1,0
+Kathmandu,5,64,1,4,International,Direct,Full,7360.0,0,0,0
+Kathmandu,4,54,1,5,Domestic,Online agency,None,3760.0,0,0,0
+Kathmandu,5,14,2,3,Domestic,Direct,Partial,3390.0,0,0,1
+Kathmandu,5,24,2,1,International,Direct,None,3300.0,0,0,0
+Kathmandu,4,0,3,2,Domestic,Walk-in,Partial,5020.0,0,0,0
+Pokhara,4,0,1,1,Domestic,Walk-in,Partial,7640.0,0,0,0
+Kathmandu,5,53,2,2,Domestic,Direct,Full,3630.0,0,1,0
+Kathmandu,3,126,1,3,International,Online agency,Partial,8280.0,1,0,0
+Pokhara,12,20,2,2,Domestic,Trekking agency,Partial,7820.0,1,0,0
+Kathmandu,4,18,3,1,SAARC,Online agency,Full,2050.0,0,0,0
+Namche,3,19,1,3,SAARC,Direct,Partial,2010.0,0,0,0
+Chitwan,3,50,2,3,Domestic,Direct,None,7680.0,0,0,0
+Pokhara,11,0,4,3,Domestic,Walk-in,None,4550.0,0,0,0
+Chitwan,3,0,3,2,Domestic,Walk-in,None,2530.0,0,0,0
+Kathmandu,5,26,3,4,International,Direct,None,4400.0,0,0,1
+Chitwan,8,59,1,4,Domestic,Online agency,Partial,4420.0,0,0,1
+Lumbini,4,21,2,1,Domestic,Online agency,None,3160.0,0,0,1
+Kathmandu,11,18,1,1,International,Trekking agency,None,2900.0,0,1,0
+Lumbini,11,129,1,1,Domestic,Online agency,Full,3670.0,0,0,1
+Kathmandu,12,50,1,1,International,Online agency,None,2980.0,0,0,0
+Pokhara,10,134,1,3,Domestic,Online agency,Full,2340.0,0,0,0
+Kathmandu,11,182,5,1,SAARC,Direct,None,8590.0,0,0,0
+Kathmandu,9,178,1,2,International,Online agency,None,7470.0,0,0,1
+Kathmandu,8,4,1,2,Domestic,Online agency,None,7650.0,0,0,1
+Chitwan,11,8,3,2,International,Online agency,Partial,5660.0,0,0,0
+Chitwan,11,5,1,2,International,Online agency,None,8600.0,0,0,1
+Lumbini,11,82,1,1,Domestic,Direct,None,11120.0,0,0,0
+Pokhara,6,16,5,1,Domestic,Online agency,Partial,2490.0,1,0,0
+Kathmandu,5,100,2,1,Domestic,Direct,None,6990.0,0,0,1
+Pokhara,4,19,1,2,SAARC,Online agency,None,6780.0,0,0,0
+Kathmandu,3,7,3,2,Domestic,Online agency,None,12320.0,0,0,0
+Namche,11,6,3,4,International,Online agency,None,2640.0,1,0,0
+Pokhara,4,0,3,3,SAARC,Walk-in,Partial,4020.0,0,0,0
+Pokhara,8,38,2,2,Domestic,Direct,None,2400.0,0,0,1
+Kathmandu,11,8,3,3,SAARC,Direct,None,4090.0,0,1,0
+Kathmandu,7,75,2,1,Domestic,Online agency,Partial,9650.0,0,0,0
+Pokhara,4,8,1,1,International,Trekking agency,None,9650.0,0,0,0
+Kathmandu,3,63,1,3,International,Direct,None,2980.0,0,0,0
+Pokhara,3,91,2,2,Domestic,Online agency,None,3930.0,0,1,1
+Pokhara,3,61,2,1,Domestic,Online agency,None,3370.0,0,0,1
+Lumbini,4,16,3,5,SAARC,Direct,None,6070.0,0,0,1
+Kathmandu,11,0,4,2,Domestic,Walk-in,None,3780.0,0,1,0
+Kathmandu,9,13,2,2,SAARC,Online agency,Partial,17200.0,0,0,0
+Kathmandu,5,26,1,1,International,Direct,Full,3310.0,0,0,0
+Pokhara,8,16,3,1,International,Online agency,Partial,5140.0,0,0,1
+Kathmandu,11,83,4,1,Domestic,Direct,Partial,9760.0,0,0,1
+Chitwan,9,40,1,2,Domestic,Direct,Partial,5870.0,0,0,0
+Pokhara,11,0,3,1,Domestic,Walk-in,Partial,2990.0,0,0,0
+Kathmandu,9,34,1,3,Domestic,Online agency,Full,5280.0,0,0,0
+Chitwan,9,0,1,1,Domestic,Walk-in,None,11970.0,0,0,0
+Kathmandu,7,39,4,1,International,Trekking agency,None,6460.0,0,0,0
+Kathmandu,10,0,1,4,SAARC,Walk-in,Full,4800.0,0,0,0
+Kathmandu,9,54,5,4,Domestic,Online agency,Partial,3730.0,0,1,0
+Kathmandu,8,59,2,3,Domestic,Trekking agency,None,4300.0,0,0,1
+Pokhara,1,21,3,4,International,Direct,Full,4410.0,0,0,0
+Pokhara,11,37,1,1,International,Online agency,None,4110.0,0,0,0
+Pokhara,2,1,3,2,Domestic,Online agency,Full,6950.0,0,0,0
+Kathmandu,4,104,4,2,International,Online agency,Partial,1590.0,0,1,1
+Kathmandu,3,0,2,3,International,Walk-in,None,3660.0,0,1,0
+Chitwan,4,35,2,2,Domestic,Online agency,None,4410.0,0,0,0
+Kathmandu,9,185,2,1,SAARC,Online agency,Full,3420.0,0,1,1
+Lumbini,5,63,3,3,Domestic,Online agency,None,6920.0,0,0,0
+Pokhara,12,67,3,1,Domestic,Direct,None,5150.0,0,0,0
+Kathmandu,3,12,1,2,Domestic,Online agency,Partial,3220.0,0,0,0
+Kathmandu,6,18,1,1,International,Trekking agency,Partial,7760.0,0,0,0
+Kathmandu,10,100,1,2,International,Trekking agency,Partial,3980.0,0,0,1
+Kathmandu,10,9,1,1,Domestic,Online agency,None,3780.0,0,0,0
+Pokhara,4,64,2,1,Domestic,Direct,Partial,4000.0,0,0,1
+Pokhara,10,32,4,4,SAARC,Online agency,None,2660.0,0,0,0
+Pokhara,3,78,1,3,SAARC,Direct,Full,5880.0,0,1,0
+Lumbini,5,17,2,1,Domestic,Online agency,None,6010.0,0,0,1
+Kathmandu,4,0,2,1,International,Walk-in,Partial,7750.0,0,0,0
+Lumbini,5,2,1,2,SAARC,Online agency,Full,5820.0,0,0,0
+Pokhara,2,199,3,1,Domestic,Online agency,Partial,3150.0,1,0,1
+Lumbini,9,64,2,5,Domestic,Direct,Full,12320.0,0,0,0
+Lumbini,10,33,3,3,International,Trekking agency,None,4430.0,0,0,1
+Lumbini,1,14,2,3,SAARC,Trekking agency,Full,5020.0,0,0,0
+Kathmandu,4,0,3,6,Domestic,Walk-in,Partial,3910.0,0,0,0
+Kathmandu,8,0,3,1,SAARC,Walk-in,Partial,3680.0,0,0,0
+Chitwan,3,7,1,3,SAARC,Online agency,None,2090.0,0,0,1
+Kathmandu,11,0,3,1,Domestic,Walk-in,None,2950.0,0,1,0
+Chitwan,3,23,2,1,International,Trekking agency,Full,4750.0,0,1,1
+Chitwan,8,68,2,3,Domestic,Direct,Partial,5850.0,0,0,0
+Pokhara,4,207,1,2,International,Online agency,None,5280.0,0,0,1
+Chitwan,10,13,4,1,Domestic,Trekking agency,Partial,2280.0,0,0,0
+Kathmandu,5,25,3,2,SAARC,Trekking agency,Partial,3900.0,0,1,1
+Chitwan,6,33,6,3,International,Trekking agency,None,2720.0,0,0,0
+Kathmandu,9,160,4,1,Domestic,Trekking agency,Partial,3950.0,0,0,0
+Kathmandu,12,10,4,3,SAARC,Trekking agency,Full,7790.0,0,0,0
+Pokhara,3,1,2,2,Domestic,Online agency,None,4140.0,0,0,0
+Pokhara,3,0,4,3,International,Walk-in,None,4960.0,0,0,0
+Kathmandu,12,19,1,1,Domestic,Online agency,Partial,4000.0,0,0,0
+Namche,2,7,2,2,SAARC,Online agency,None,4750.0,0,0,0
+Chitwan,9,4,1,1,Domestic,Direct,None,6270.0,0,0,0
+Kathmandu,3,70,3,2,Domestic,Trekking agency,None,5510.0,0,0,0
+Lumbini,3,24,1,4,SAARC,Direct,None,4410.0,0,0,1
+Chitwan,2,26,3,1,SAARC,Trekking agency,None,7980.0,0,0,0
+Kathmandu,3,12,3,1,International,Online agency,Full,9430.0,0,0,0
+Lumbini,11,13,1,3,International,Direct,None,9420.0,0,0,0
+Kathmandu,2,0,1,1,International,Walk-in,Partial,3380.0,0,0,0
+Kathmandu,10,28,1,2,SAARC,Direct,None,7850.0,1,1,0
+Chitwan,10,18,2,1,Domestic,Online agency,Partial,14140.0,0,0,0
+Namche,4,24,3,2,Domestic,Online agency,Partial,4550.0,0,1,0
+Pokhara,6,40,3,4,Domestic,Online agency,None,3800.0,0,0,1
+Kathmandu,3,0,4,2,Domestic,Walk-in,None,2100.0,0,0,0
+Lumbini,4,22,3,3,International,Direct,Partial,2820.0,0,0,1
+Chitwan,5,69,1,1,International,Direct,Partial,8820.0,0,0,1
+Kathmandu,10,155,1,2,Domestic,Online agency,None,2910.0,0,0,1
+Kathmandu,10,8,3,1,Domestic,Trekking agency,None,3940.0,0,1,1
+Pokhara,10,30,1,1,Domestic,Online agency,None,17120.0,1,0,0
+Kathmandu,3,57,1,3,SAARC,Online agency,Partial,8040.0,0,0,0
+Namche,3,12,2,1,Domestic,Trekking agency,Partial,3710.0,0,0,0
+Pokhara,4,4,2,2,International,Trekking agency,Partial,6950.0,0,1,0
+Kathmandu,4,177,1,4,International,Online agency,None,5030.0,1,0,0
+Chitwan,6,14,1,1,Domestic,Direct,Partial,3030.0,0,0,0
+Lumbini,9,8,2,1,International,Online agency,None,2590.0,0,0,1
+Kathmandu,5,8,1,1,Domestic,Online agency,Full,5300.0,0,0,0
+Chitwan,6,14,3,1,Domestic,Online agency,Partial,11700.0,0,0,0
+Kathmandu,7,0,4,1,International,Walk-in,None,6920.0,0,0,0
+Chitwan,6,1,1,1,Domestic,Direct,None,2120.0,0,1,0
+Pokhara,10,94,3,2,SAARC,Online agency,None,3030.0,1,0,0
+Kathmandu,1,11,1,4,SAARC,Direct,Partial,4700.0,0,0,0
+Pokhara,9,3,1,2,International,Direct,None,2090.0,0,0,0
+Lumbini,3,9,3,1,Domestic,Direct,Partial,3710.0,0,1,0
+Chitwan,2,1,1,3,Domestic,Trekking agency,None,2720.0,0,0,0
+Pokhara,10,63,1,1,Domestic,Trekking agency,None,3240.0,0,0,1
+Chitwan,4,1,3,2,Domestic,Online agency,Full,8950.0,0,0,0
+Namche,10,216,2,5,SAARC,Online agency,None,3700.0,0,1,1
+Namche,5,6,8,2,SAARC,Trekking agency,Partial,4040.0,0,0,0
+Pokhara,5,0,1,2,Domestic,Walk-in,Partial,4200.0,1,0,0
+Lumbini,11,26,2,1,Domestic,Direct,Full,4890.0,0,0,0
+Kathmandu,11,36,2,1,Domestic,Online agency,None,7870.0,0,0,0
+Pokhara,12,96,1,1,Domestic,Trekking agency,None,2100.0,0,0,0
+Kathmandu,7,22,1,2,SAARC,Direct,None,5000.0,0,0,1
+Pokhara,4,18,1,2,Domestic,Trekking agency,None,2530.0,0,0,0
+Kathmandu,7,12,1,1,International,Online agency,Full,3600.0,0,0,0
+Pokhara,11,4,1,2,International,Trekking agency,None,3190.0,1,0,0
+Kathmandu,2,60,2,1,International,Online agency,None,4120.0,0,0,0
+Pokhara,5,186,5,3,SAARC,Direct,Partial,3010.0,0,0,0
+Pokhara,2,8,2,2,International,Direct,None,1580.0,0,0,0
+Lumbini,1,17,2,2,Domestic,Online agency,Full,2260.0,0,0,0
+Lumbini,5,90,3,2,SAARC,Online agency,Full,4010.0,0,0,0
+Lumbini,10,69,2,1,International,Online agency,None,12090.0,0,0,1
+Chitwan,10,0,1,2,SAARC,Walk-in,None,5230.0,0,0,0
+Pokhara,11,0,3,1,International,Walk-in,None,1860.0,0,0,0
+Kathmandu,11,102,1,2,Domestic,Trekking agency,None,2780.0,0,1,1
+Kathmandu,12,85,1,1,International,Online agency,None,9820.0,0,0,1
+Kathmandu,9,56,1,5,SAARC,Online agency,Partial,4180.0,0,0,1
+Kathmandu,6,12,5,1,SAARC,Trekking agency,Partial,3830.0,0,0,0
+Kathmandu,2,40,2,3,SAARC,Direct,Partial,10200.0,0,0,0
+Chitwan,9,0,3,2,SAARC,Walk-in,Full,1690.0,0,0,0
+Kathmandu,9,46,1,1,Domestic,Trekking agency,None,5120.0,0,0,0
+Pokhara,4,23,3,3,Domestic,Trekking agency,None,2160.0,0,0,1
+Pokhara,2,61,2,2,SAARC,Trekking agency,Partial,2350.0,0,0,0
+Lumbini,5,48,2,1,International,Online agency,Partial,5980.0,0,0,0
+Kathmandu,12,42,3,3,Domestic,Direct,Partial,3860.0,0,0,0
+Pokhara,11,111,1,5,SAARC,Trekking agency,Full,6170.0,0,1,0
+Kathmandu,9,300,1,2,Domestic,Online agency,None,3140.0,0,0,1
+Pokhara,5,170,2,2,Domestic,Online agency,Partial,4260.0,0,0,1
+Kathmandu,4,1,1,1,SAARC,Online agency,None,3520.0,0,0,0
+Kathmandu,11,30,1,1,SAARC,Trekking agency,None,6850.0,0,0,1
+Chitwan,5,46,1,5,Domestic,Trekking agency,Partial,1910.0,0,0,0
+Kathmandu,4,7,2,1,Domestic,Direct,None,6280.0,0,1,0
+Lumbini,3,69,3,1,Domestic,Online agency,Full,3650.0,0,0,0
+Pokhara,11,118,1,4,Domestic,Direct,None,5270.0,0,0,1
+Namche,10,58,1,1,SAARC,Online agency,None,10030.0,0,0,0
+Pokhara,1,60,2,3,SAARC,Trekking agency,None,1490.0,0,0,1
+Pokhara,1,36,5,1,International,Online agency,None,3630.0,0,0,1
+Kathmandu,2,72,2,1,Domestic,Online agency,Partial,3120.0,0,0,0
+Pokhara,4,2,1,3,Domestic,Trekking agency,None,3370.0,0,1,1
+Chitwan,10,8,1,1,International,Online agency,None,3710.0,0,1,1
+Pokhara,11,73,2,1,International,Online agency,Partial,2530.0,0,0,1
+Chitwan,12,196,5,2,SAARC,Online agency,Partial,4990.0,0,0,0
+Namche,9,30,2,1,Domestic,Online agency,None,3380.0,0,0,0
+Chitwan,10,2,3,3,Domestic,Trekking agency,None,7650.0,1,0,0
+Lumbini,7,5,2,1,Domestic,Trekking agency,None,3940.0,0,0,1
+Lumbini,11,105,2,2,Domestic,Online agency,None,5900.0,0,0,1
+Kathmandu,6,12,2,1,International,Direct,None,2400.0,0,0,1
+Chitwan,10,59,1,1,SAARC,Online agency,None,3190.0,0,0,0
+Kathmandu,5,2,2,1,International,Online agency,None,2070.0,0,0,0
+Pokhara,5,55,2,2,SAARC,Direct,None,5530.0,0,0,1
+Kathmandu,12,194,1,1,SAARC,Online agency,Partial,1470.0,0,0,0
+Namche,11,4,2,3,SAARC,Direct,Partial,1630.0,0,0,0
+Pokhara,6,5,1,4,Domestic,Trekking agency,Partial,2410.0,0,0,0
+Pokhara,10,67,3,3,Domestic,Online agency,Partial,11110.0,0,1,0
+Pokhara,4,18,4,7,SAARC,Trekking agency,Partial,1930.0,0,0,0
+Pokhara,5,28,1,2,Domestic,Online agency,Partial,5760.0,0,0,0
+Pokhara,12,19,4,1,SAARC,Direct,None,3890.0,0,0,0
+Chitwan,2,47,1,1,Domestic,Trekking agency,None,3750.0,0,0,0
+Kathmandu,11,141,1,3,SAARC,Trekking agency,Partial,2410.0,1,0,0
+Kathmandu,4,1,3,1,Domestic,Online agency,None,4930.0,0,0,1
+Chitwan,11,8,2,4,Domestic,Online agency,None,1890.0,0,0,0
+Kathmandu,11,49,5,2,Domestic,Online agency,Full,3220.0,0,0,0
+Kathmandu,10,104,5,1,SAARC,Online agency,None,1810.0,0,0,1
+Namche,9,60,3,2,Domestic,Trekking agency,Partial,7510.0,0,0,0
+Chitwan,5,32,2,2,International,Online agency,None,6040.0,0,0,0
+Kathmandu,4,139,4,3,Domestic,Online agency,None,10150.0,0,0,1
+Lumbini,3,20,1,1,SAARC,Online agency,None,4140.0,0,0,0
+Lumbini,10,102,7,3,SAARC,Online agency,None,5540.0,0,0,1
+Chitwan,11,23,2,4,Domestic,Direct,None,2750.0,0,0,1
+Lumbini,4,49,2,3,Domestic,Direct,None,3800.0,0,0,0
+Pokhara,12,70,1,3,Domestic,Online agency,Partial,2610.0,1,0,0
+Lumbini,10,8,2,1,SAARC,Trekking agency,Full,2510.0,0,0,0
+Namche,3,81,2,2,Domestic,Online agency,None,4810.0,0,0,0
+Kathmandu,9,13,1,3,International,Online agency,None,2190.0,0,0,0
+Pokhara,12,67,1,1,SAARC,Online agency,None,6580.0,0,0,1
+Namche,12,54,1,1,International,Trekking agency,None,3030.0,0,1,0
+Lumbini,10,33,3,4,International,Online agency,None,6380.0,0,0,1
+Pokhara,10,37,3,1,SAARC,Online agency,None,6180.0,0,0,1
+Kathmandu,10,72,1,3,International,Online agency,None,7220.0,0,0,0
+Kathmandu,3,27,2,4,International,Direct,Partial,6670.0,0,0,0
+Chitwan,8,23,2,1,Domestic,Trekking agency,None,2160.0,0,0,1
+Kathmandu,2,34,2,3,Domestic,Online agency,Partial,2890.0,0,0,0
+Pokhara,8,0,1,1,SAARC,Walk-in,None,7390.0,0,0,0
+Pokhara,11,3,3,5,International,Online agency,Partial,7160.0,0,0,0
+Pokhara,4,43,5,1,Domestic,Online agency,None,4770.0,0,0,0
+Kathmandu,2,72,2,2,Domestic,Direct,None,2020.0,0,1,1
+Pokhara,11,54,2,1,International,Online agency,Partial,4380.0,1,0,0
+Pokhara,10,61,1,2,Domestic,Trekking agency,None,4130.0,1,0,0
+Kathmandu,4,44,2,1,SAARC,Trekking agency,None,13940.0,0,0,0
+Chitwan,11,72,1,1,SAARC,Trekking agency,None,2600.0,0,0,1
+Kathmandu,3,64,2,2,SAARC,Online agency,None,2600.0,0,0,1
+Pokhara,10,20,3,1,International,Direct,Full,4230.0,0,0,0
+Kathmandu,11,39,1,1,SAARC,Online agency,None,3930.0,0,0,0
+Kathmandu,1,0,1,2,SAARC,Walk-in,Partial,6070.0,0,0,0
+Kathmandu,4,9,5,1,Domestic,Online agency,Partial,5960.0,0,0,0
+Pokhara,3,7,2,1,SAARC,Trekking agency,None,4250.0,0,1,1
+Kathmandu,11,15,2,2,SAARC,Trekking agency,Partial,2620.0,1,0,0
+Lumbini,3,18,3,2,Domestic,Trekking agency,Partial,4540.0,0,0,0
+Kathmandu,8,24,4,4,SAARC,Online agency,None,4110.0,0,0,0
+Kathmandu,1,36,3,1,International,Direct,None,7410.0,0,0,0
+Pokhara,4,76,3,1,SAARC,Trekking agency,Partial,3740.0,0,0,0
+Kathmandu,12,7,5,1,SAARC,Direct,Full,5810.0,1,0,0
+Kathmandu,10,72,1,1,SAARC,Trekking agency,None,1760.0,0,0,0
+Lumbini,1,16,4,1,Domestic,Trekking agency,None,2360.0,0,0,0
+Pokhara,12,58,1,2,SAARC,Direct,Partial,5210.0,0,0,0
+Chitwan,10,27,2,1,SAARC,Online agency,None,6000.0,0,0,1
+Pokhara,11,0,1,2,Domestic,Walk-in,None,9480.0,0,0,0
+Kathmandu,11,19,1,1,Domestic,Direct,None,4110.0,0,0,0
+Chitwan,10,8,2,4,International,Online agency,Partial,1960.0,0,0,0
+Pokhara,11,9,1,2,International,Direct,None,6630.0,0,0,1
+Kathmandu,11,0,3,3,SAARC,Walk-in,None,4830.0,0,0,0
+Kathmandu,9,78,3,4,Domestic,Online agency,None,4550.0,0,0,1
+Kathmandu,10,0,3,3,Domestic,Trekking agency,Partial,5880.0,0,0,1
+Kathmandu,2,82,4,2,Domestic,Online agency,None,2710.0,1,0,1
+Pokhara,3,36,1,1,International,Direct,Partial,4070.0,1,0,0
+Pokhara,8,47,2,1,International,Direct,None,3570.0,0,0,0
+Pokhara,9,148,1,2,International,Online agency,None,4090.0,0,0,0
+Kathmandu,11,1,4,2,SAARC,Online agency,None,6630.0,0,0,0
+Pokhara,4,1,2,3,International,Online agency,None,5210.0,1,0,1
+Kathmandu,3,4,5,3,International,Trekking agency,None,6280.0,0,1,1
+Kathmandu,11,30,3,1,International,Trekking agency,None,18510.0,0,0,0
+Pokhara,3,24,3,3,International,Online agency,Partial,4790.0,0,0,0
+Chitwan,6,28,2,7,International,Online agency,Partial,2580.0,0,0,0
+Lumbini,5,54,3,2,International,Online agency,Full,9150.0,0,0,0
+Kathmandu,7,14,2,1,SAARC,Online agency,None,3030.0,0,0,0
+Kathmandu,5,54,2,2,International,Trekking agency,Partial,3000.0,0,0,0
+Pokhara,3,259,3,2,International,Online agency,Full,2340.0,0,0,1
+Kathmandu,2,28,3,3,International,Direct,None,6670.0,0,0,0
+Pokhara,4,47,1,6,International,Trekking agency,None,3310.0,0,0,0
+Kathmandu,5,42,1,3,International,Online agency,Full,2330.0,0,1,0
+Pokhara,4,20,2,1,Domestic,Direct,None,3960.0,1,0,0
+Kathmandu,10,3,2,2,Domestic,Online agency,None,10770.0,0,0,0
+Kathmandu,1,0,3,1,International,Walk-in,None,3420.0,0,0,0
+Chitwan,4,2,4,1,Domestic,Online agency,None,3720.0,0,0,0
+Kathmandu,2,56,3,2,SAARC,Direct,None,8360.0,0,1,1
+Kathmandu,11,21,1,1,International,Trekking agency,None,4280.0,1,0,0
+Namche,12,3,2,1,International,Trekking agency,Partial,5520.0,0,0,0
+Pokhara,4,6,1,2,International,Trekking agency,Partial,13130.0,0,0,0
+Lumbini,1,44,7,2,International,Online agency,None,6090.0,0,1,1
+Pokhara,11,36,3,1,Domestic,Online agency,None,13820.0,1,0,0
+Kathmandu,9,92,2,4,Domestic,Direct,None,2180.0,0,1,1
+Pokhara,10,43,3,3,Domestic,Trekking agency,Partial,8260.0,1,0,0
+Kathmandu,9,53,1,2,International,Online agency,Full,2660.0,0,0,0
+Kathmandu,4,3,2,4,International,Online agency,Partial,13970.0,0,0,0
+Kathmandu,6,31,1,2,Domestic,Online agency,None,14250.0,0,0,1
+Pokhara,10,114,2,1,SAARC,Direct,None,16640.0,0,0,0
+Kathmandu,4,1,1,4,International,Direct,None,5710.0,0,1,0
+Namche,10,16,3,1,Domestic,Online agency,Partial,3840.0,0,0,0
+Kathmandu,4,3,1,1,SAARC,Online agency,Full,2090.0,0,0,0
+Pokhara,10,9,1,1,International,Online agency,Full,4580.0,1,1,0
+Chitwan,3,143,1,1,International,Direct,Full,7590.0,1,0,0
+Pokhara,5,1,1,1,International,Online agency,Full,4740.0,0,0,1
+Pokhara,11,21,1,2,Domestic,Online agency,Full,2740.0,0,0,0
+Pokhara,1,14,1,3,Domestic,Direct,Partial,8850.0,0,0,0
+Chitwan,6,113,5,1,International,Online agency,None,4330.0,0,0,1
+Pokhara,11,137,2,1,SAARC,Online agency,Partial,3910.0,0,0,1
+Pokhara,12,5,2,1,SAARC,Online agency,Partial,10140.0,0,0,0
+Kathmandu,1,0,1,1,International,Walk-in,None,5220.0,0,0,0
+Kathmandu,11,24,1,1,Domestic,Trekking agency,None,2720.0,0,1,0
+Kathmandu,4,1,1,1,Domestic,Direct,None,3260.0,0,0,1
+Namche,8,70,3,1,International,Online agency,Partial,3670.0,0,0,1
+Kathmandu,12,18,2,3,SAARC,Online agency,None,3290.0,0,1,1
+Pokhara,10,21,2,4,Domestic,Trekking agency,Full,2260.0,0,0,0
+Kathmandu,1,51,1,3,Domestic,Online agency,None,3820.0,0,0,0
+Kathmandu,6,144,3,1,International,Online agency,Partial,3570.0,0,2,1
+Pokhara,4,85,2,6,Domestic,Online agency,None,4430.0,0,0,0
+Pokhara,3,34,3,4,Domestic,Direct,None,3040.0,0,0,0
+Chitwan,7,38,1,2,Domestic,Online agency,Partial,10340.0,0,0,1
+Pokhara,10,59,1,1,SAARC,Trekking agency,None,6350.0,1,1,0
+Kathmandu,9,9,1,1,SAARC,Direct,None,4650.0,0,0,1
+Kathmandu,6,43,3,1,Domestic,Online agency,None,6370.0,0,0,1
+Kathmandu,9,88,1,1,Domestic,Trekking agency,None,4270.0,0,0,0
+Kathmandu,12,3,2,2,Domestic,Trekking agency,None,9090.0,0,0,0
+Chitwan,4,9,4,2,International,Online agency,None,1900.0,0,0,1
+Kathmandu,10,48,3,2,Domestic,Direct,None,2270.0,0,0,0
+Kathmandu,8,23,2,1,Domestic,Online agency,Partial,2190.0,0,0,0
+Kathmandu,10,6,1,4,International,Trekking agency,Partial,4430.0,0,0,0
+Pokhara,11,0,1,2,International,Walk-in,None,6790.0,0,0,0
+Pokhara,7,119,1,3,Domestic,Online agency,Partial,12320.0,0,0,1
+Kathmandu,2,86,1,1,SAARC,Online agency,Full,3610.0,0,1,0
+Pokhara,10,10,4,3,Domestic,Online agency,None,2180.0,0,0,1
+Namche,4,140,2,4,Domestic,Direct,Partial,3810.0,0,1,1
+Pokhara,5,69,6,3,International,Online agency,None,5190.0,0,0,0
+Kathmandu,11,190,1,4,SAARC,Online agency,None,9750.0,0,0,1
+Kathmandu,1,67,4,1,International,Trekking agency,None,5020.0,0,0,0
+Pokhara,11,0,1,1,Domestic,Walk-in,Partial,2740.0,0,0,0
+Kathmandu,3,24,1,1,International,Direct,None,6170.0,0,0,0
+Kathmandu,10,44,2,1,Domestic,Trekking agency,None,1970.0,0,0,1
+Kathmandu,8,330,4,1,SAARC,Direct,None,1820.0,1,0,1
+Kathmandu,10,230,1,4,Domestic,Direct,Partial,6620.0,0,0,0
+Namche,8,45,5,1,International,Trekking agency,None,5840.0,0,0,0
+Lumbini,9,35,2,1,International,Trekking agency,None,1200.0,0,0,1
+Pokhara,6,13,3,1,SAARC,Online agency,None,4140.0,0,0,1
+Kathmandu,9,10,4,1,Domestic,Online agency,Full,10920.0,0,0,0
+Chitwan,5,20,1,2,Domestic,Online agency,Partial,5810.0,0,0,0
+Kathmandu,12,7,1,1,International,Online agency,Partial,10480.0,0,0,0
+Pokhara,5,48,3,5,Domestic,Online agency,None,3770.0,0,0,1
+Pokhara,1,26,4,1,Domestic,Direct,None,5940.0,0,0,0
+Kathmandu,10,41,4,2,Domestic,Online agency,None,9210.0,1,0,0
+Lumbini,4,0,3,1,Domestic,Walk-in,Partial,2920.0,0,0,0
+Pokhara,6,23,3,1,Domestic,Online agency,None,3600.0,0,0,0
+Chitwan,7,21,3,2,International,Trekking agency,Full,10400.0,0,0,1
+Pokhara,8,56,3,4,Domestic,Online agency,Partial,3440.0,0,0,0
+Pokhara,1,15,2,3,Domestic,Online agency,None,5020.0,0,0,1
+Pokhara,7,0,4,3,Domestic,Walk-in,Partial,7160.0,0,0,0
+Kathmandu,1,53,2,3,Domestic,Trekking agency,Partial,10610.0,0,0,0
+Pokhara,4,33,1,2,Domestic,Direct,Partial,3900.0,0,1,1
+Lumbini,12,9,3,1,SAARC,Direct,Partial,3990.0,0,0,0
+Pokhara,11,67,1,1,International,Trekking agency,None,1640.0,1,0,0
+Lumbini,6,10,2,3,SAARC,Trekking agency,None,4510.0,0,1,1
+Kathmandu,4,88,1,1,Domestic,Online agency,Partial,4010.0,0,0,0
+Chitwan,3,11,2,2,Domestic,Trekking agency,Partial,6630.0,0,0,0
+Namche,5,68,4,3,Domestic,Direct,Partial,1720.0,1,0,0
+Pokhara,3,7,2,4,International,Online agency,None,9250.0,0,0,0
+Pokhara,3,124,3,3,International,Direct,Partial,2170.0,0,0,0
+Pokhara,9,1,4,2,SAARC,Online agency,Full,7990.0,1,0,1
+Lumbini,10,12,2,1,Domestic,Online agency,None,5950.0,0,0,0
+Namche,9,49,4,3,Domestic,Trekking agency,None,2780.0,0,0,0
+Kathmandu,4,2,2,1,Domestic,Online agency,Full,4220.0,0,0,0
+Kathmandu,9,6,4,1,SAARC,Direct,None,2560.0,0,0,1
+Pokhara,9,77,1,1,International,Direct,None,3690.0,0,0,1
+Pokhara,3,38,1,2,International,Direct,Partial,4810.0,0,0,1
+Pokhara,5,95,2,3,Domestic,Trekking agency,Full,3190.0,0,0,0
+Kathmandu,4,33,3,1,SAARC,Online agency,Full,4540.0,0,0,0
+Namche,3,21,4,1,International,Trekking agency,Partial,4070.0,0,0,1
+Lumbini,8,90,1,2,Domestic,Online agency,None,4650.0,0,0,0
+Pokhara,1,108,1,4,SAARC,Direct,Partial,6530.0,0,0,0
+Chitwan,10,38,2,3,Domestic,Direct,None,4110.0,0,0,0
+Chitwan,1,35,2,5,International,Online agency,None,4770.0,0,0,0
+Kathmandu,10,21,1,4,International,Online agency,None,3210.0,0,0,1
+Pokhara,9,95,4,4,Domestic,Trekking agency,None,9150.0,0,0,0
+Namche,6,0,1,1,SAARC,Walk-in,Partial,3940.0,0,0,0
+Pokhara,3,22,2,1,SAARC,Online agency,None,1950.0,0,0,1
+Lumbini,4,0,3,2,SAARC,Walk-in,Full,2910.0,0,0,0
+Pokhara,11,20,1,1,Domestic,Direct,None,3000.0,0,0,1
+Kathmandu,3,17,2,2,Domestic,Trekking agency,None,5010.0,0,0,1
+Kathmandu,5,42,1,2,SAARC,Direct,Partial,6410.0,1,0,0
+Kathmandu,2,125,2,1,SAARC,Online agency,None,2120.0,0,0,0
+Kathmandu,3,24,2,1,Domestic,Direct,Partial,4950.0,0,0,0
+Chitwan,5,12,4,1,SAARC,Online agency,Partial,5680.0,0,0,0
+Kathmandu,10,10,2,2,International,Trekking agency,Full,4250.0,0,0,0
+Chitwan,3,8,1,3,Domestic,Trekking agency,None,2540.0,0,0,1
+Lumbini,3,60,3,2,Domestic,Trekking agency,Partial,3110.0,0,0,0
+Kathmandu,11,0,4,4,SAARC,Walk-in,None,6510.0,0,0,1
+Kathmandu,5,23,4,4,Domestic,Direct,None,13930.0,0,0,0
+Namche,12,0,4,2,Domestic,Walk-in,None,2590.0,0,0,0
+Chitwan,2,39,2,2,International,Direct,None,3040.0,0,0,1
+Kathmandu,6,99,1,2,International,Online agency,None,6140.0,0,0,0
+Lumbini,12,23,1,1,SAARC,Online agency,None,10890.0,0,0,0
+Kathmandu,8,0,2,2,SAARC,Online agency,None,5320.0,0,1,1
+Namche,9,15,2,1,Domestic,Online agency,None,4660.0,0,0,1
+Kathmandu,4,11,1,2,SAARC,Trekking agency,Full,5850.0,0,0,0
+Pokhara,7,62,2,2,International,Direct,None,9050.0,1,0,1
+Namche,12,43,2,1,Domestic,Online agency,None,5530.0,0,0,0
+Namche,11,5,1,1,Domestic,Online agency,None,5780.0,1,0,1
+Chitwan,10,3,3,1,Domestic,Trekking agency,None,6640.0,0,0,0
+Pokhara,10,33,2,1,SAARC,Online agency,None,5010.0,0,0,1
+Namche,11,16,2,1,International,Trekking agency,Partial,2020.0,0,0,0
+Kathmandu,6,71,1,2,Domestic,Direct,Partial,3730.0,1,0,0
+Kathmandu,5,23,4,2,Domestic,Online agency,None,2670.0,0,0,0
+Lumbini,10,2,2,1,SAARC,Online agency,Partial,2140.0,0,0,0
+Pokhara,9,33,2,1,Domestic,Online agency,Partial,6570.0,0,0,0
+Kathmandu,12,49,1,1,Domestic,Online agency,Partial,5390.0,0,0,0
+Kathmandu,5,2,3,1,Domestic,Direct,Full,2720.0,0,0,0
+Kathmandu,6,41,1,2,Domestic,Online agency,Partial,2070.0,0,0,1
+Lumbini,10,222,1,1,International,Online agency,Partial,7780.0,0,0,1
+Kathmandu,1,19,1,1,International,Online agency,None,5590.0,0,0,1
+Kathmandu,7,72,5,6,Domestic,Trekking agency,None,2630.0,0,0,1
+Pokhara,11,80,1,3,Domestic,Trekking agency,None,8670.0,0,0,1
+Chitwan,5,60,3,1,Domestic,Trekking agency,None,5340.0,0,0,0
+Kathmandu,10,31,4,1,Domestic,Online agency,Partial,7860.0,0,0,0
+Pokhara,9,1,4,1,Domestic,Online agency,None,6060.0,0,0,0
+Chitwan,12,95,1,4,SAARC,Online agency,None,2560.0,0,0,1
+Pokhara,1,83,5,2,International,Direct,None,3700.0,0,0,1
+Kathmandu,3,31,1,2,International,Direct,Partial,4450.0,0,0,0
+Lumbini,8,31,3,2,International,Online agency,None,20100.0,0,0,1
+Kathmandu,2,34,3,1,International,Trekking agency,None,9280.0,0,0,0
+Lumbini,11,2,1,2,International,Direct,None,1560.0,0,0,0
+Pokhara,10,35,2,1,International,Trekking agency,None,5140.0,0,0,1
+Kathmandu,6,100,2,3,International,Direct,Partial,3830.0,1,0,0
+Lumbini,9,44,2,1,SAARC,Online agency,None,8600.0,0,0,1
+Chitwan,3,84,3,1,Domestic,Trekking agency,None,3410.0,0,0,1
+Namche,11,27,1,5,Domestic,Online agency,None,2760.0,0,0,0
+Pokhara,10,150,3,3,Domestic,Online agency,Partial,3330.0,0,0,0
+Pokhara,12,63,3,1,Domestic,Online agency,None,1380.0,0,0,0
+Kathmandu,3,20,1,1,International,Direct,None,2580.0,1,0,0
+Pokhara,9,161,1,1,Domestic,Online agency,Partial,3610.0,0,0,1
+Lumbini,12,19,1,2,SAARC,Trekking agency,None,9670.0,0,0,0
+Kathmandu,10,68,2,2,SAARC,Online agency,None,3750.0,0,0,0
+Pokhara,8,8,1,2,Domestic,Online agency,Partial,3990.0,0,0,1
+Pokhara,3,129,2,1,Domestic,Online agency,Partial,3160.0,1,0,0
+Kathmandu,11,0,3,6,SAARC,Walk-in,Full,10720.0,0,0,0
+Kathmandu,1,102,2,3,International,Online agency,Partial,2960.0,0,1,0
+Pokhara,6,10,1,2,SAARC,Online agency,None,3440.0,0,0,0
+Pokhara,4,125,1,3,International,Online agency,None,4000.0,1,0,0
+Kathmandu,5,56,3,3,International,Trekking agency,Partial,2480.0,0,0,0
+Kathmandu,10,125,2,1,Domestic,Online agency,None,2760.0,1,1,1
+Chitwan,4,54,1,2,Domestic,Online agency,Full,5470.0,0,0,0
+Kathmandu,3,94,1,3,SAARC,Online agency,None,4340.0,0,0,1
+Namche,3,59,3,1,International,Trekking agency,None,10260.0,0,0,1
+Kathmandu,3,0,1,4,Domestic,Walk-in,Full,2970.0,0,0,0
+Kathmandu,10,96,7,1,International,Direct,Partial,3270.0,0,0,0
+Kathmandu,1,48,3,2,SAARC,Direct,Partial,2200.0,0,0,1
+Namche,3,51,5,3,Domestic,Online agency,None,8420.0,0,0,0
+Kathmandu,7,107,2,2,Domestic,Online agency,Full,2310.0,0,0,1
+Chitwan,11,26,2,1,International,Trekking agency,None,4110.0,0,1,0
+Kathmandu,10,48,1,3,SAARC,Online agency,None,2520.0,1,0,0
+Namche,5,1,4,1,International,Direct,None,6510.0,0,0,0
+Kathmandu,10,82,1,2,Domestic,Trekking agency,None,8930.0,0,0,1
+Chitwan,11,29,1,4,International,Online agency,None,2090.0,0,0,0
+Pokhara,2,27,4,4,Domestic,Trekking agency,None,5220.0,0,0,0
+Pokhara,11,19,1,1,Domestic,Direct,Full,7940.0,1,1,0
+Chitwan,11,45,3,2,Domestic,Online agency,Partial,3780.0,0,0,0
+Pokhara,8,0,1,1,International,Walk-in,Full,7390.0,0,0,0
+Pokhara,7,33,1,1,SAARC,Trekking agency,None,4760.0,0,0,0
+Kathmandu,5,41,4,2,Domestic,Online agency,None,8390.0,0,0,1
+Kathmandu,12,23,3,1,Domestic,Direct,Partial,2340.0,0,0,0
+Kathmandu,2,86,4,4,Domestic,Online agency,Partial,4960.0,0,0,0
+Chitwan,4,107,1,1,International,Direct,Full,6820.0,0,1,1
+Chitwan,2,10,1,1,Domestic,Direct,None,5100.0,0,0,0
+Kathmandu,2,133,1,1,SAARC,Online agency,Partial,1760.0,0,0,1
+Kathmandu,11,31,2,5,Domestic,Trekking agency,Full,4300.0,1,1,0
+Pokhara,9,10,5,1,SAARC,Online agency,None,1580.0,0,1,1
+Kathmandu,4,63,2,3,Domestic,Online agency,None,8100.0,0,1,0
+Lumbini,4,0,1,2,Domestic,Walk-in,None,3590.0,0,0,0
+Chitwan,8,36,1,2,International,Direct,None,2190.0,0,0,0
+Chitwan,5,32,1,3,Domestic,Direct,Partial,6350.0,0,0,1
+Kathmandu,10,15,1,2,SAARC,Online agency,Full,6090.0,0,0,0
+Kathmandu,10,8,3,1,Domestic,Direct,Partial,7510.0,0,0,0
+Chitwan,11,222,1,1,Domestic,Trekking agency,Full,2120.0,0,0,1
+Pokhara,5,25,2,1,Domestic,Online agency,None,6490.0,0,0,0
+Pokhara,11,18,3,1,International,Direct,None,6810.0,1,0,0
+Chitwan,3,85,5,1,International,Online agency,None,1830.0,0,0,1
+Pokhara,1,70,1,1,SAARC,Direct,Partial,2870.0,0,0,0
+Pokhara,4,108,2,3,SAARC,Online agency,None,2490.0,0,0,1
+Pokhara,12,57,2,1,SAARC,Online agency,None,3670.0,0,0,0
+Pokhara,5,117,2,1,Domestic,Online agency,Full,8460.0,0,0,0
+Pokhara,11,51,5,2,SAARC,Online agency,Partial,8270.0,0,1,0
+Pokhara,11,88,2,2,International,Trekking agency,None,3170.0,0,0,0
+Kathmandu,3,15,3,3,Domestic,Online agency,None,6270.0,0,0,1
+Kathmandu,4,21,4,2,SAARC,Trekking agency,None,2700.0,1,1,1
+Pokhara,2,49,2,1,International,Direct,None,2280.0,0,1,1
+Pokhara,1,65,1,4,International,Trekking agency,None,11670.0,1,0,1
+Pokhara,5,27,5,1,International,Trekking agency,None,1200.0,0,0,1
+Pokhara,11,55,4,1,International,Online agency,None,1200.0,0,0,1
+Namche,11,6,4,1,International,Online agency,Partial,3660.0,0,0,0
+Chitwan,5,26,5,3,International,Online agency,None,5680.0,0,0,0
+Pokhara,5,0,5,1,Domestic,Walk-in,None,7080.0,0,0,0
+Pokhara,10,25,1,1,Domestic,Online agency,None,1680.0,0,0,0
+Chitwan,11,9,4,3,Domestic,Trekking agency,None,4570.0,0,0,0
+Kathmandu,1,90,3,1,Domestic,Direct,Partial,2920.0,0,0,0
+Pokhara,12,46,1,4,Domestic,Online agency,None,5780.0,0,1,1
+Kathmandu,9,2,3,1,Domestic,Online agency,None,4190.0,0,0,0
+Kathmandu,5,89,2,5,Domestic,Trekking agency,None,5240.0,0,1,0
+Kathmandu,10,14,3,2,Domestic,Direct,None,4660.0,0,0,1
+Lumbini,10,6,5,2,International,Online agency,None,6450.0,0,0,1
+Namche,3,159,3,1,International,Trekking agency,Partial,2240.0,0,0,0
+Namche,8,81,2,1,SAARC,Online agency,None,4660.0,0,0,1
+Kathmandu,4,5,3,2,International,Online agency,Partial,2450.0,0,0,0
+Pokhara,11,9,1,2,International,Trekking agency,None,4270.0,0,0,0
+Kathmandu,3,47,2,5,SAARC,Direct,Partial,9320.0,0,0,0
+Lumbini,3,0,1,2,Domestic,Walk-in,None,6200.0,0,0,0
+Kathmandu,10,21,4,2,Domestic,Trekking agency,None,6990.0,0,0,1
+Pokhara,6,0,3,2,International,Walk-in,None,6360.0,0,0,0
+Chitwan,10,16,4,3,Domestic,Online agency,Partial,6120.0,0,1,0
+Namche,9,19,2,2,SAARC,Online agency,None,2320.0,0,0,0
+Pokhara,12,50,1,2,Domestic,Online agency,None,6330.0,0,0,0
+Kathmandu,3,26,2,2,SAARC,Online agency,Full,5430.0,0,0,0
+Chitwan,5,5,2,1,Domestic,Direct,Full,5280.0,1,0,0
+Namche,12,1,1,2,International,Direct,None,5700.0,0,0,1
+Kathmandu,8,87,2,1,International,Online agency,None,4360.0,0,1,1
+Kathmandu,5,0,4,2,SAARC,Walk-in,None,5560.0,0,0,0
+Kathmandu,11,7,1,1,International,Trekking agency,None,2850.0,1,0,1
+Kathmandu,4,65,2,3,SAARC,Trekking agency,None,5500.0,0,0,0
+Pokhara,3,31,1,1,Domestic,Trekking agency,Full,4770.0,0,0,0
+Pokhara,12,46,3,2,International,Online agency,None,5540.0,1,0,0
+Chitwan,10,0,1,3,Domestic,Walk-in,None,4260.0,0,0,0
+Chitwan,4,60,1,3,Domestic,Direct,None,7160.0,0,0,1
+Lumbini,3,45,3,1,SAARC,Online agency,None,2140.0,0,0,0
+Kathmandu,11,9,3,1,Domestic,Trekking agency,Full,1440.0,0,0,0
+Kathmandu,12,78,1,2,SAARC,Trekking agency,None,2130.0,1,0,0
+Kathmandu,12,12,1,5,International,Trekking agency,None,10460.0,0,0,0
+Pokhara,10,4,5,2,International,Trekking agency,Full,2880.0,0,1,0
+Pokhara,3,20,1,3,International,Online agency,None,7490.0,0,0,0
+Kathmandu,4,10,2,1,SAARC,Trekking agency,None,5190.0,1,0,0
+Lumbini,4,58,1,1,SAARC,Online agency,None,3860.0,0,0,1
+Pokhara,9,68,5,1,International,Online agency,Partial,7730.0,0,0,0
+Pokhara,3,40,3,1,SAARC,Trekking agency,None,4610.0,1,0,0
+Kathmandu,12,21,1,2,SAARC,Online agency,Partial,4910.0,0,0,1
+Pokhara,2,52,4,1,SAARC,Trekking agency,Partial,6120.0,0,0,0
+Pokhara,12,70,1,1,Domestic,Online agency,Full,2250.0,0,0,0
+Pokhara,7,30,1,2,Domestic,Trekking agency,Partial,2910.0,1,0,0
+Chitwan,3,11,5,3,International,Direct,None,6130.0,0,0,0
+Kathmandu,5,17,1,2,Domestic,Online agency,None,6270.0,0,0,1
+Chitwan,9,36,3,2,SAARC,Online agency,Full,3090.0,0,0,0
+Pokhara,8,10,1,3,Domestic,Trekking agency,Full,9240.0,0,1,0
+Chitwan,9,122,4,1,Domestic,Direct,None,1930.0,0,1,1
+Pokhara,10,9,1,1,SAARC,Trekking agency,Full,4180.0,0,0,0
+Pokhara,10,39,2,2,SAARC,Trekking agency,Partial,5100.0,0,0,0
+Pokhara,8,60,1,1,SAARC,Online agency,None,2480.0,0,0,1
+Chitwan,11,207,2,1,Domestic,Direct,Partial,3920.0,0,1,1
+Kathmandu,10,40,1,2,Domestic,Trekking agency,None,4490.0,0,0,0
+Kathmandu,3,66,4,2,International,Trekking agency,None,2870.0,0,0,0
+Pokhara,11,69,2,2,SAARC,Direct,None,6000.0,0,0,0
+Lumbini,2,0,2,2,Domestic,Walk-in,Partial,7970.0,0,0,0
+Pokhara,5,6,1,1,SAARC,Trekking agency,None,6700.0,0,0,0
+Namche,10,10,3,4,International,Direct,None,4270.0,0,0,0
+Kathmandu,3,36,1,2,International,Trekking agency,Full,4450.0,0,1,0
+Kathmandu,2,51,5,2,Domestic,Direct,None,3040.0,0,0,0
+Pokhara,11,3,1,1,International,Trekking agency,None,8630.0,0,1,0
+Namche,8,95,2,1,SAARC,Online agency,None,2670.0,0,1,1
+Pokhara,10,195,2,3,International,Direct,Partial,5870.0,0,0,0
+Lumbini,8,6,2,3,SAARC,Trekking agency,None,3460.0,0,1,1
+Kathmandu,11,90,1,3,Domestic,Direct,Full,3630.0,0,0,0
+Namche,4,0,2,3,International,Walk-in,Partial,5400.0,0,0,0
+Pokhara,12,6,1,1,Domestic,Direct,None,17370.0,0,1,0
+Chitwan,3,29,7,2,SAARC,Trekking agency,Partial,5880.0,0,0,0
+Kathmandu,9,14,2,3,Domestic,Direct,Partial,4730.0,0,0,0
+Kathmandu,9,87,1,3,International,Online agency,None,1520.0,0,0,0
+Kathmandu,10,85,3,2,Domestic,Trekking agency,None,6490.0,0,0,0
+Pokhara,11,42,2,2,SAARC,Online agency,None,3450.0,1,0,0
+Chitwan,11,69,2,1,Domestic,Direct,None,2940.0,0,0,0
+Kathmandu,2,9,4,3,SAARC,Trekking agency,Partial,4810.0,1,0,0
+Kathmandu,4,18,2,3,Domestic,Direct,None,13400.0,0,0,1
+Pokhara,9,88,1,4,International,Direct,Partial,3130.0,0,0,0
+Pokhara,12,56,1,2,SAARC,Trekking agency,None,9430.0,0,0,1
+Kathmandu,3,7,1,1,International,Trekking agency,Partial,7270.0,0,0,1
+Chitwan,5,38,3,1,Domestic,Direct,Partial,2850.0,0,0,0
+Pokhara,6,50,2,2,Domestic,Online agency,None,8640.0,0,0,1
+Namche,4,0,3,2,Domestic,Walk-in,Partial,3330.0,0,0,0
+Kathmandu,5,6,1,1,SAARC,Direct,Full,11110.0,0,0,0
+Kathmandu,9,0,2,1,Domestic,Walk-in,None,5510.0,0,0,0
+Chitwan,12,0,1,1,Domestic,Direct,None,4770.0,0,0,0
+Pokhara,11,14,5,1,SAARC,Trekking agency,None,3570.0,0,0,0
+Chitwan,11,11,4,1,International,Online agency,Partial,3830.0,0,0,0
+Kathmandu,2,4,2,2,International,Direct,None,17590.0,0,0,0
+Lumbini,11,17,5,1,International,Online agency,None,8180.0,0,0,1
+Chitwan,1,21,4,2,Domestic,Online agency,Partial,6540.0,1,0,0
+Kathmandu,3,112,2,1,Domestic,Trekking agency,None,4840.0,0,0,1
+Pokhara,11,48,3,1,Domestic,Direct,None,5560.0,0,0,0
+Kathmandu,12,11,2,3,Domestic,Online agency,None,5750.0,0,0,1
+Kathmandu,8,20,3,2,International,Online agency,Partial,1770.0,0,0,0
+Pokhara,12,8,1,3,SAARC,Direct,None,5770.0,0,0,0
+Kathmandu,12,9,1,3,Domestic,Direct,None,6920.0,0,0,0
+Kathmandu,10,29,5,1,Domestic,Online agency,None,6510.0,0,1,0
+Pokhara,11,16,2,2,SAARC,Online agency,Partial,4760.0,1,0,0
+Chitwan,11,161,1,3,Domestic,Trekking agency,None,4530.0,0,0,1
+Kathmandu,3,38,1,1,SAARC,Trekking agency,None,3420.0,0,0,1
+Lumbini,12,15,5,2,Domestic,Trekking agency,Partial,1890.0,0,0,0
+Kathmandu,11,141,3,2,International,Trekking agency,None,3530.0,0,1,1
+Lumbini,11,56,1,3,SAARC,Online agency,Partial,2230.0,0,0,0
+Kathmandu,5,214,4,3,International,Online agency,Full,2040.0,1,0,0
+Pokhara,1,49,4,1,Domestic,Direct,None,7010.0,0,1,0
+Pokhara,8,21,3,2,SAARC,Online agency,None,11040.0,0,0,0
+Pokhara,9,9,3,1,International,Direct,None,3780.0,0,0,0
+Kathmandu,10,0,3,3,Domestic,Walk-in,None,3670.0,0,0,0
+Pokhara,8,15,2,1,SAARC,Trekking agency,None,6610.0,0,1,0
+Chitwan,3,14,4,1,SAARC,Online agency,Full,2680.0,0,0,1
+Chitwan,9,0,3,2,SAARC,Walk-in,None,5760.0,0,0,0
+Lumbini,12,1,7,2,Domestic,Online agency,None,2930.0,1,0,1
+Kathmandu,11,7,1,5,SAARC,Online agency,None,4670.0,0,0,1
+Kathmandu,5,0,1,1,SAARC,Walk-in,Partial,9070.0,1,0,0
+Pokhara,4,115,2,1,International,Online agency,Partial,3650.0,0,1,0
+Lumbini,10,91,1,2,International,Direct,Full,3470.0,0,0,0
+Lumbini,4,0,1,1,International,Walk-in,None,7550.0,0,1,0
+Chitwan,6,49,1,4,International,Trekking agency,Full,3220.0,0,0,0
+Kathmandu,10,92,3,4,Domestic,Online agency,Full,3010.0,0,0,0
+Pokhara,8,100,4,3,International,Online agency,None,10630.0,0,0,1
+Chitwan,5,22,2,2,SAARC,Direct,Full,2340.0,0,0,0
+Pokhara,4,17,3,3,International,Online agency,None,7430.0,0,1,1
+Pokhara,12,10,3,1,SAARC,Online agency,Partial,8030.0,0,0,0
+Kathmandu,12,47,2,5,Domestic,Online agency,None,4190.0,0,0,0
+Lumbini,11,6,6,5,International,Trekking agency,None,4290.0,0,0,1
+Pokhara,2,0,2,2,SAARC,Walk-in,Full,2890.0,0,0,0
+Kathmandu,8,0,2,2,SAARC,Walk-in,Full,4310.0,0,0,0
+Kathmandu,3,23,2,1,International,Online agency,Partial,3560.0,1,0,0
+Kathmandu,3,124,1,2,Domestic,Trekking agency,Partial,7550.0,1,1,0
+Pokhara,11,0,2,2,SAARC,Walk-in,None,2190.0,0,0,0
+Kathmandu,9,72,2,2,Domestic,Online agency,Partial,4060.0,0,0,0
+Pokhara,11,80,1,1,International,Online agency,None,2650.0,0,0,0
+Pokhara,3,31,1,1,International,Trekking agency,None,5240.0,0,0,1
+Pokhara,3,29,2,2,International,Online agency,None,3070.0,0,2,1
+Lumbini,9,64,4,1,International,Trekking agency,None,2270.0,0,0,0
+Lumbini,5,31,4,1,Domestic,Online agency,Partial,7420.0,0,0,0
+Chitwan,5,25,4,1,International,Online agency,None,4350.0,0,0,1
+Kathmandu,3,26,3,4,SAARC,Direct,Partial,4020.0,0,0,0
+Kathmandu,8,63,3,6,SAARC,Online agency,None,8710.0,0,1,1
+Kathmandu,2,4,4,2,Domestic,Trekking agency,Partial,6330.0,0,0,1
+Kathmandu,9,31,1,1,International,Trekking agency,Partial,4170.0,0,0,0
+Pokhara,11,35,2,1,SAARC,Trekking agency,None,4300.0,0,0,0
+Pokhara,2,18,5,2,SAARC,Online agency,Partial,5990.0,0,0,0
+Lumbini,10,53,1,1,Domestic,Online agency,Partial,4960.0,0,0,0
+Pokhara,9,121,1,2,SAARC,Trekking agency,None,7380.0,0,0,0
+Pokhara,11,23,3,3,Domestic,Direct,None,2800.0,0,0,0
+Pokhara,9,53,2,1,International,Online agency,None,3810.0,0,0,1
+Kathmandu,3,3,3,1,Domestic,Trekking agency,None,1810.0,0,0,0
+Namche,5,1,2,1,International,Online agency,Partial,4360.0,0,0,0
+Lumbini,3,50,2,1,Domestic,Trekking agency,None,2440.0,0,0,0
+Chitwan,7,57,3,3,International,Trekking agency,None,2260.0,0,0,1
+Kathmandu,11,21,3,2,International,Trekking agency,None,5760.0,0,0,0
+Pokhara,2,56,1,1,Domestic,Online agency,None,5080.0,0,0,0
+Kathmandu,10,13,6,2,SAARC,Trekking agency,Partial,7940.0,0,0,1
+Lumbini,4,38,4,3,Domestic,Direct,None,3290.0,0,0,0
+Namche,10,24,5,1,International,Direct,Partial,8860.0,0,0,1
+Lumbini,10,20,2,6,SAARC,Trekking agency,Partial,4220.0,0,0,0
+Namche,4,19,2,2,Domestic,Trekking agency,None,4730.0,0,0,0
+Pokhara,12,4,1,1,SAARC,Online agency,None,3430.0,0,0,1
+Kathmandu,3,24,4,2,Domestic,Direct,Partial,1830.0,0,0,0
+Pokhara,4,30,1,1,Domestic,Online agency,Partial,6330.0,0,0,0
+Kathmandu,5,69,1,1,Domestic,Direct,None,3620.0,0,0,1
+Pokhara,3,109,1,1,SAARC,Direct,None,4190.0,0,0,0
+Namche,4,12,4,1,International,Trekking agency,Full,4790.0,0,0,1
+Lumbini,12,28,4,1,Domestic,Online agency,None,6220.0,0,0,0
+Lumbini,12,24,3,1,International,Trekking agency,Partial,5780.0,0,0,1
+Chitwan,6,36,3,1,Domestic,Online agency,None,4760.0,0,1,1
+Lumbini,10,25,1,3,Domestic,Trekking agency,Full,5160.0,0,1,0
+Pokhara,4,72,1,1,Domestic,Online agency,Partial,7620.0,0,0,0
+Namche,9,38,3,2,SAARC,Direct,Full,2690.0,0,0,0
+Pokhara,4,5,2,4,Domestic,Online agency,None,4150.0,0,2,1
+Pokhara,4,31,1,2,International,Online agency,Partial,2980.0,0,0,0
+Chitwan,2,78,2,1,International,Online agency,None,6840.0,0,1,1
+Chitwan,10,30,1,2,Domestic,Online agency,None,5010.0,0,0,1
+Kathmandu,4,13,1,3,SAARC,Online agency,Full,4320.0,0,0,0
+Kathmandu,9,79,1,1,SAARC,Trekking agency,None,6620.0,0,1,1
+Kathmandu,10,35,4,5,SAARC,Online agency,None,4800.0,0,0,0
+Chitwan,2,1,2,1,Domestic,Trekking agency,None,3590.0,0,0,0
+Chitwan,11,161,2,2,SAARC,Online agency,None,7490.0,0,0,0
+Chitwan,12,9,1,2,International,Online agency,Full,3720.0,1,0,0
+Kathmandu,2,38,1,1,Domestic,Direct,Partial,7300.0,1,0,1
+Namche,7,32,4,3,SAARC,Online agency,Partial,7980.0,0,0,0
+Kathmandu,1,135,3,3,Domestic,Direct,Partial,6010.0,0,0,0
+Kathmandu,2,17,2,2,International,Online agency,None,3210.0,0,0,0
+Namche,2,33,1,3,International,Direct,None,2170.0,0,0,1
+Pokhara,3,16,1,1,Domestic,Online agency,Partial,1690.0,0,0,0
+Chitwan,10,116,3,2,International,Trekking agency,Full,7660.0,0,0,0
+Kathmandu,11,26,1,1,International,Trekking agency,None,2230.0,0,0,0
+Lumbini,11,14,4,1,International,Online agency,None,2330.0,0,0,0
+Pokhara,3,35,3,2,International,Trekking agency,None,3240.0,0,0,0
+Pokhara,3,20,2,1,SAARC,Online agency,None,7840.0,0,0,0
+Kathmandu,1,131,3,2,SAARC,Online agency,Full,10260.0,0,0,0
+Kathmandu,12,178,1,3,International,Trekking agency,None,3880.0,0,1,1
+Kathmandu,11,32,3,1,Domestic,Online agency,Partial,10500.0,1,0,0
+Pokhara,10,106,1,1,Domestic,Online agency,None,1980.0,0,0,1
+Pokhara,10,39,1,1,SAARC,Direct,None,4350.0,0,0,0
+Kathmandu,1,72,5,2,SAARC,Online agency,Full,5000.0,0,1,0
+Pokhara,8,28,1,1,International,Direct,None,2520.0,0,0,1
+Chitwan,8,25,3,1,Domestic,Trekking agency,Partial,3250.0,0,0,0
+Pokhara,8,9,2,1,International,Online agency,Partial,8440.0,0,0,0
+Pokhara,11,5,2,1,Domestic,Online agency,None,2650.0,0,0,1
+Pokhara,12,78,4,1,SAARC,Online agency,None,6740.0,0,0,1
+Kathmandu,4,40,3,2,International,Online agency,Partial,3720.0,0,0,1
+Lumbini,3,39,1,3,SAARC,Online agency,Partial,5080.0,0,1,1
+Chitwan,1,1,1,2,SAARC,Online agency,Full,2640.0,0,1,0
+Chitwan,5,62,3,3,SAARC,Online agency,Full,4210.0,0,0,0
+Kathmandu,4,87,3,1,SAARC,Online agency,Partial,15890.0,0,0,0
+Lumbini,10,10,1,2,Domestic,Online agency,None,1200.0,0,0,0
+Pokhara,5,48,2,3,International,Online agency,Partial,8680.0,0,0,1
+Kathmandu,2,59,3,2,Domestic,Direct,None,3820.0,0,0,0
+Pokhara,9,31,1,1,Domestic,Online agency,Partial,4460.0,0,0,1
+Namche,9,24,1,1,SAARC,Online agency,Partial,2080.0,0,0,0
+Pokhara,2,0,2,1,International,Walk-in,Partial,2490.0,0,0,0
+Chitwan,6,0,2,1,SAARC,Online agency,None,4510.0,0,0,1
+Kathmandu,2,21,5,1,SAARC,Direct,Partial,2720.0,0,0,0
+Lumbini,7,16,1,1,Domestic,Trekking agency,None,4010.0,0,0,1
+Kathmandu,5,36,1,4,International,Online agency,None,5910.0,1,0,0
+Chitwan,8,58,1,1,SAARC,Online agency,None,7980.0,0,0,1
+Lumbini,10,40,3,3,Domestic,Trekking agency,None,2720.0,1,0,0
+Kathmandu,2,17,3,3,Domestic,Trekking agency,None,5370.0,0,0,0
+Pokhara,2,0,1,1,International,Walk-in,None,3120.0,0,0,0
+Chitwan,2,0,2,1,Domestic,Walk-in,None,4440.0,0,0,0
+Lumbini,11,18,2,1,SAARC,Direct,None,3130.0,0,0,0
+Pokhara,9,0,1,3,Domestic,Walk-in,None,7060.0,0,0,0
+Chitwan,10,42,7,1,Domestic,Trekking agency,None,4500.0,0,0,0
+Lumbini,3,1,6,3,Domestic,Trekking agency,None,13350.0,0,0,0
+Kathmandu,10,88,4,2,International,Direct,None,4180.0,0,0,0
+Chitwan,4,44,4,2,Domestic,Direct,Partial,1620.0,1,1,0
+Lumbini,9,46,2,2,Domestic,Direct,Full,8720.0,0,0,0
+Kathmandu,12,42,1,2,SAARC,Online agency,None,4770.0,0,0,0
+Kathmandu,11,10,2,1,SAARC,Online agency,Partial,5830.0,0,0,0
+Pokhara,4,7,1,4,International,Online agency,Partial,6710.0,1,1,0
+Kathmandu,11,66,2,1,International,Trekking agency,None,3540.0,0,0,0
+Kathmandu,12,39,3,3,International,Direct,None,4030.0,0,1,1
+Namche,12,5,1,3,SAARC,Trekking agency,None,5180.0,0,0,0
+Pokhara,10,0,3,1,SAARC,Walk-in,None,1200.0,0,0,0
+Pokhara,9,11,1,1,SAARC,Online agency,None,4920.0,0,0,0
+Namche,1,16,5,1,SAARC,Direct,None,6340.0,0,0,0
+Kathmandu,10,9,2,1,International,Online agency,Partial,6130.0,0,0,1
+Pokhara,5,49,2,4,Domestic,Trekking agency,None,6560.0,1,0,0
+Chitwan,11,0,1,4,International,Walk-in,None,2830.0,1,0,0
+Kathmandu,4,85,3,2,SAARC,Online agency,None,4410.0,0,0,0
+Kathmandu,3,11,5,1,International,Online agency,Partial,12180.0,0,0,0
+Chitwan,3,200,1,1,International,Online agency,Full,5280.0,0,0,1
+Chitwan,7,50,1,1,Domestic,Direct,None,10070.0,0,0,0
+Kathmandu,11,134,1,1,Domestic,Online agency,None,8470.0,0,0,0
+Lumbini,10,1,1,2,Domestic,Online agency,None,2580.0,0,0,1
+Pokhara,5,33,2,1,Domestic,Online agency,Full,5430.0,0,0,0
+Pokhara,4,0,1,1,SAARC,Walk-in,Partial,10600.0,0,0,0
+Kathmandu,10,41,2,1,International,Direct,Partial,1530.0,0,0,0
+Lumbini,11,75,3,1,Domestic,Online agency,None,7490.0,0,1,0
+Lumbini,6,0,1,3,SAARC,Walk-in,None,4150.0,0,1,0
+Kathmandu,10,57,1,2,SAARC,Trekking agency,None,3280.0,1,0,0
+Pokhara,10,92,3,1,SAARC,Online agency,Partial,4880.0,0,0,1
+Chitwan,4,24,1,1,Domestic,Direct,None,4000.0,1,0,0
+Kathmandu,10,40,2,4,Domestic,Trekking agency,None,3250.0,0,1,0
+Kathmandu,1,0,3,1,International,Walk-in,None,4950.0,0,0,0
+Pokhara,4,10,6,3,International,Trekking agency,None,3850.0,0,0,0
+Chitwan,1,11,3,3,International,Online agency,Partial,5610.0,0,0,1
+Kathmandu,12,36,1,2,International,Online agency,Partial,1810.0,1,0,0
+Namche,3,14,4,6,Domestic,Direct,Full,3710.0,1,0,0
+Kathmandu,3,61,2,2,International,Trekking agency,Partial,3450.0,0,0,0
+Chitwan,10,73,3,2,Domestic,Online agency,Partial,4060.0,0,1,1
+Kathmandu,5,49,3,1,Domestic,Direct,None,2340.0,1,1,0
+Pokhara,4,135,3,1,Domestic,Trekking agency,None,6900.0,0,0,0
+Lumbini,11,14,2,1,Domestic,Trekking agency,None,3120.0,1,0,1
+Kathmandu,10,111,2,3,Domestic,Online agency,Partial,3860.0,0,0,0
+Pokhara,10,60,1,1,SAARC,Direct,None,3260.0,0,0,0
+Kathmandu,11,52,2,3,International,Direct,None,2540.0,0,0,0
+Pokhara,3,7,3,1,SAARC,Direct,None,1320.0,0,1,0
+Chitwan,4,30,1,1,Domestic,Direct,None,3920.0,1,2,0
+Kathmandu,12,6,1,1,SAARC,Trekking agency,Full,3070.0,0,1,0
+Pokhara,9,55,1,1,Domestic,Online agency,None,5420.0,1,0,0
+Chitwan,10,58,1,1,SAARC,Trekking agency,Full,4700.0,0,0,0
+Kathmandu,11,21,3,2,Domestic,Online agency,None,5220.0,0,0,0
+Kathmandu,11,8,1,3,International,Trekking agency,None,7030.0,0,0,1
+Chitwan,3,38,1,1,Domestic,Online agency,Partial,4880.0,0,0,0
+Namche,2,18,4,4,SAARC,Trekking agency,None,2520.0,0,0,0
+Kathmandu,10,56,2,1,Domestic,Online agency,None,5750.0,0,0,0
+Kathmandu,3,6,4,1,Domestic,Online agency,None,8290.0,0,0,0
+Pokhara,11,0,2,2,Domestic,Walk-in,Partial,8170.0,0,0,0
+Namche,10,9,4,3,Domestic,Online agency,Partial,4660.0,0,1,1
+Pokhara,2,75,3,4,SAARC,Online agency,None,2390.0,0,1,1
+Pokhara,6,102,1,1,Domestic,Direct,None,6420.0,0,0,1
+Kathmandu,11,30,1,1,International,Trekking agency,Partial,3080.0,0,1,0
+Kathmandu,12,29,3,1,SAARC,Direct,None,2170.0,0,1,0
+Lumbini,9,20,2,3,Domestic,Trekking agency,None,4490.0,0,0,0
+Pokhara,12,120,1,2,Domestic,Trekking agency,None,3070.0,0,1,1
+Pokhara,9,18,1,3,International,Online agency,None,5370.0,0,0,1
+Pokhara,2,153,2,1,Domestic,Online agency,Partial,3030.0,0,0,0
+Kathmandu,4,105,1,3,SAARC,Trekking agency,Full,3220.0,0,0,0
+Pokhara,2,23,1,1,SAARC,Trekking agency,Partial,5770.0,0,0,0
+Chitwan,4,1,1,2,Domestic,Online agency,Partial,5180.0,0,0,0
+Pokhara,4,0,1,1,International,Walk-in,Partial,3090.0,0,0,0
+Kathmandu,10,10,2,1,Domestic,Online agency,Full,7170.0,0,0,0
+Lumbini,2,53,2,2,Domestic,Online agency,Partial,8690.0,0,0,0
+Chitwan,2,12,5,2,International,Trekking agency,None,5800.0,0,0,0
+Pokhara,5,75,2,1,Domestic,Trekking agency,None,4800.0,0,0,1
+Kathmandu,8,55,2,2,International,Direct,Partial,14070.0,0,0,1
+Kathmandu,2,26,3,1,International,Direct,Partial,4100.0,1,0,0
+Chitwan,11,0,1,1,Domestic,Walk-in,Full,5290.0,0,0,0
+Pokhara,11,89,1,1,International,Online agency,None,3110.0,0,0,1
+Pokhara,7,8,1,1,Domestic,Direct,Full,2830.0,0,1,0
+Namche,7,39,3,2,International,Online agency,Full,5290.0,0,0,0
+Pokhara,9,62,1,3,Domestic,Online agency,Partial,5970.0,0,0,0
+Kathmandu,3,1,4,4,International,Trekking agency,None,2930.0,0,0,0
+Pokhara,2,5,1,5,International,Online agency,Full,3110.0,0,0,0
+Lumbini,10,11,3,3,SAARC,Online agency,None,12090.0,0,0,1
+Pokhara,10,63,3,1,International,Online agency,None,4430.0,0,0,1
+Chitwan,11,91,1,3,Domestic,Online agency,Partial,4950.0,1,0,0
+Pokhara,3,75,2,1,SAARC,Online agency,None,3640.0,1,0,0
+Kathmandu,2,43,1,2,SAARC,Direct,Partial,5550.0,0,0,0
+Namche,12,66,1,1,Domestic,Direct,None,3310.0,0,0,0
+Namche,4,7,1,2,Domestic,Direct,None,3580.0,0,0,0
+Kathmandu,5,16,1,5,Domestic,Trekking agency,None,12480.0,0,0,1
+Pokhara,12,31,2,2,International,Online agency,Partial,2800.0,0,1,0
+Kathmandu,2,0,1,1,Domestic,Walk-in,Full,12180.0,1,0,0
+Pokhara,4,1,2,2,SAARC,Online agency,Partial,5840.0,0,1,0
+Lumbini,9,67,3,2,SAARC,Trekking agency,None,18150.0,0,0,0
+Chitwan,4,49,1,1,SAARC,Online agency,Partial,9830.0,1,0,0
+Chitwan,12,14,3,2,Domestic,Trekking agency,None,3160.0,0,0,0
+Lumbini,1,22,3,1,SAARC,Online agency,None,3960.0,0,1,1
+Namche,11,12,2,1,SAARC,Trekking agency,Full,12670.0,0,0,0
+Lumbini,9,67,2,2,International,Online agency,Partial,8340.0,0,0,0
+Pokhara,1,58,3,2,International,Online agency,Full,9830.0,1,1,0
+Namche,10,0,1,1,Domestic,Walk-in,None,11460.0,0,0,0
+Kathmandu,10,31,3,1,International,Direct,None,2380.0,0,0,0
+Kathmandu,12,101,4,1,Domestic,Online agency,Partial,3320.0,0,0,0
+Kathmandu,1,0,2,2,Domestic,Walk-in,Partial,6690.0,0,0,0
+Lumbini,6,19,2,1,Domestic,Trekking agency,Partial,4120.0,0,0,1
+Pokhara,12,0,3,3,International,Walk-in,Partial,7880.0,1,0,0
+Pokhara,11,76,1,5,International,Direct,Full,5740.0,0,2,0
+Kathmandu,12,10,2,3,SAARC,Trekking agency,None,4420.0,0,0,0
+Pokhara,3,28,1,4,SAARC,Trekking agency,None,2540.0,0,0,1
+Pokhara,5,17,2,1,Domestic,Trekking agency,None,5650.0,0,0,1
+Namche,10,63,4,1,Domestic,Trekking agency,Full,3450.0,0,0,0
+Pokhara,4,12,4,1,International,Trekking agency,None,3260.0,0,0,1
+Pokhara,4,31,3,1,Domestic,Online agency,Full,3400.0,0,0,1
+Pokhara,9,36,2,4,SAARC,Online agency,None,2050.0,0,0,0
+Kathmandu,5,7,4,1,SAARC,Online agency,Full,5330.0,0,1,0
+Kathmandu,3,2,1,7,SAARC,Direct,None,10460.0,0,0,0
+Chitwan,11,18,1,2,Domestic,Direct,None,6390.0,0,1,0
+Namche,11,25,3,3,SAARC,Online agency,Full,4570.0,0,0,0
+Kathmandu,8,2,1,3,SAARC,Trekking agency,None,5080.0,0,0,0
+Kathmandu,6,39,3,2,Domestic,Online agency,Partial,4020.0,0,0,0
+Kathmandu,3,3,1,2,SAARC,Online agency,None,5040.0,0,0,0
+Lumbini,12,0,2,3,SAARC,Walk-in,Partial,8300.0,0,0,0
+Pokhara,8,0,4,1,Domestic,Walk-in,None,9890.0,0,0,0
+Lumbini,5,32,2,2,International,Direct,None,7250.0,0,0,1
+Kathmandu,10,13,1,1,Domestic,Online agency,None,4260.0,0,0,1
+Kathmandu,3,67,2,1,SAARC,Online agency,None,5670.0,0,0,0
+Kathmandu,10,3,1,1,International,Online agency,Full,2720.0,0,0,0
+Kathmandu,2,141,1,1,Domestic,Online agency,Partial,5530.0,0,0,1
+Chitwan,5,0,5,5,Domestic,Walk-in,None,4400.0,0,1,0
+Pokhara,11,90,3,1,International,Trekking agency,Full,2800.0,0,0,0
+Pokhara,12,91,1,2,Domestic,Trekking agency,Full,9100.0,0,0,0
+Namche,11,17,1,1,International,Direct,None,5380.0,0,0,1
+Pokhara,11,0,4,1,Domestic,Walk-in,Partial,2870.0,0,0,0
+Chitwan,3,29,3,1,SAARC,Online agency,None,2380.0,0,0,0
+Kathmandu,3,289,2,1,Domestic,Direct,None,7510.0,0,1,1
+Kathmandu,11,48,2,1,SAARC,Online agency,Partial,3790.0,0,0,1
+Kathmandu,3,53,5,1,Domestic,Online agency,Full,12320.0,0,0,0
+Chitwan,3,33,3,2,International,Online agency,None,3190.0,0,0,0
+Lumbini,6,9,1,1,International,Online agency,Partial,7420.0,0,0,0
+Lumbini,10,26,1,1,SAARC,Direct,Partial,2100.0,0,0,0
+Kathmandu,8,59,5,1,SAARC,Direct,Partial,2130.0,0,0,1
+Lumbini,2,138,1,1,International,Online agency,None,9110.0,0,0,1
+Chitwan,2,58,1,1,Domestic,Online agency,None,3110.0,0,0,1
+Pokhara,8,73,1,1,Domestic,Trekking agency,None,10020.0,0,0,1
+Chitwan,5,15,1,2,SAARC,Direct,Partial,8090.0,0,0,0
+Pokhara,3,26,1,5,SAARC,Online agency,Partial,1530.0,0,0,1
+Pokhara,11,58,4,1,Domestic,Online agency,Full,1700.0,0,0,0
+Pokhara,9,7,2,1,Domestic,Trekking agency,None,8670.0,0,0,0
+Pokhara,5,169,1,3,Domestic,Direct,Partial,5520.0,0,0,0
+Pokhara,3,0,3,5,SAARC,Walk-in,Partial,4660.0,0,0,0
+Kathmandu,4,16,3,2,SAARC,Trekking agency,Partial,3270.0,0,0,1
+Pokhara,11,66,1,4,SAARC,Direct,None,3600.0,0,0,0
+Chitwan,8,13,1,3,Domestic,Online agency,Partial,4230.0,0,1,1
+Lumbini,1,106,3,3,SAARC,Direct,Full,1200.0,0,0,0
+Lumbini,5,24,1,4,International,Direct,None,1390.0,0,0,0
+Pokhara,11,17,1,2,International,Online agency,None,4170.0,0,0,0
+Pokhara,10,165,1,3,International,Online agency,None,4560.0,0,0,1
+Lumbini,3,21,1,4,Domestic,Online agency,None,8800.0,0,0,0
+Kathmandu,4,257,1,2,SAARC,Trekking agency,Partial,5730.0,0,0,1
+Chitwan,12,56,1,1,International,Direct,Partial,12290.0,0,0,0
+Lumbini,3,53,2,3,International,Trekking agency,Full,3970.0,0,1,0
+Lumbini,9,25,1,2,SAARC,Trekking agency,None,2920.0,0,0,0
+Pokhara,11,49,1,3,International,Online agency,None,4120.0,1,0,0
+Chitwan,3,18,1,2,Domestic,Online agency,Full,4690.0,0,0,0
+Pokhara,4,63,2,1,Domestic,Direct,None,3350.0,0,1,1
+Pokhara,11,69,1,1,SAARC,Online agency,Partial,1670.0,0,0,0
+Kathmandu,10,46,3,2,Domestic,Trekking agency,Partial,7710.0,0,0,0
+Chitwan,11,47,5,2,Domestic,Direct,None,3320.0,0,0,0
+Pokhara,12,120,2,4,International,Online agency,None,4060.0,0,1,1
+Namche,10,6,2,1,SAARC,Online agency,None,2880.0,0,0,1
+Kathmandu,8,5,2,2,SAARC,Online agency,None,6390.0,0,0,1
+Kathmandu,1,72,2,1,Domestic,Online agency,None,7260.0,0,0,1
+Pokhara,1,30,3,4,International,Online agency,Partial,13450.0,0,0,0
+Namche,4,27,3,2,Domestic,Online agency,None,3670.0,0,0,1
+Lumbini,11,132,4,4,Domestic,Online agency,Partial,3960.0,1,0,1
+Kathmandu,10,46,1,3,Domestic,Online agency,None,4580.0,0,0,0
+Kathmandu,10,35,3,3,SAARC,Direct,None,5500.0,1,0,0
+Pokhara,2,10,2,1,International,Direct,None,5660.0,0,0,0
+Chitwan,8,0,1,1,International,Walk-in,Partial,1200.0,0,0,0
+Lumbini,4,0,1,3,International,Trekking agency,None,3830.0,0,0,0
+Pokhara,1,7,1,1,International,Trekking agency,Full,3070.0,0,0,1
+Kathmandu,3,1,1,4,International,Trekking agency,None,3980.0,0,0,0
+Pokhara,8,5,2,1,SAARC,Online agency,None,5240.0,0,0,1
+Pokhara,10,31,2,1,International,Direct,Partial,2780.0,0,0,0
+Chitwan,10,6,1,2,SAARC,Trekking agency,None,12890.0,0,0,0
+Lumbini,9,145,3,1,SAARC,Trekking agency,None,3580.0,0,0,1
+Chitwan,12,17,1,1,Domestic,Direct,Partial,7650.0,0,0,0
+Pokhara,10,72,3,2,Domestic,Direct,None,2890.0,0,0,0
+Kathmandu,10,232,1,1,Domestic,Online agency,None,7360.0,0,0,1
+Kathmandu,4,10,1,4,Domestic,Online agency,None,5060.0,0,0,0
+Kathmandu,12,57,3,1,Domestic,Direct,Partial,5450.0,0,0,0
+Pokhara,4,14,3,2,SAARC,Trekking agency,Partial,3750.0,0,0,0
+Namche,2,52,4,3,International,Online agency,Partial,5790.0,0,0,0
+Chitwan,3,62,2,5,International,Direct,Full,5600.0,0,0,0
+Kathmandu,3,39,3,3,International,Trekking agency,None,11380.0,0,0,0
+Chitwan,4,14,3,1,International,Direct,Partial,5970.0,0,0,0
+Chitwan,9,64,2,1,Domestic,Online agency,Partial,4240.0,0,0,0
+Namche,11,98,2,1,International,Trekking agency,None,8180.0,0,0,1
+Pokhara,11,21,5,2,International,Trekking agency,None,2560.0,1,0,1
+Pokhara,11,0,3,2,Domestic,Walk-in,None,9250.0,1,0,0
+Chitwan,11,5,3,1,International,Direct,None,3680.0,0,0,0
+Kathmandu,5,13,1,3,International,Direct,None,4140.0,0,0,0
+Kathmandu,12,0,5,1,SAARC,Trekking agency,Full,4030.0,0,0,0
+Pokhara,5,7,6,3,Domestic,Online agency,None,7550.0,0,0,0
+Pokhara,11,21,5,2,SAARC,Online agency,Full,7810.0,0,0,0
+Pokhara,4,5,3,1,Domestic,Online agency,None,7720.0,0,0,0
+Chitwan,5,60,2,1,Domestic,Trekking agency,Partial,1820.0,0,1,0
+Pokhara,8,5,5,3,International,Direct,None,5440.0,0,0,1
+Lumbini,9,31,5,2,SAARC,Online agency,Partial,3730.0,0,0,0
+Pokhara,3,171,1,4,Domestic,Trekking agency,Partial,5700.0,0,1,1
+Pokhara,11,59,4,2,International,Online agency,Partial,10680.0,0,1,1
+Kathmandu,10,0,1,2,Domestic,Walk-in,Partial,4190.0,0,0,0
+Pokhara,5,13,1,1,Domestic,Direct,Partial,3370.0,0,0,0
+Pokhara,9,43,1,2,SAARC,Online agency,None,3920.0,0,0,1
+Chitwan,10,79,5,2,SAARC,Online agency,None,3620.0,0,0,1
+Lumbini,4,5,3,1,International,Direct,None,2430.0,0,0,0
+Kathmandu,5,32,5,3,International,Direct,None,3680.0,0,0,1
+Kathmandu,3,13,1,2,Domestic,Online agency,None,4430.0,0,0,1
+Kathmandu,8,69,4,1,International,Trekking agency,Partial,1770.0,0,1,1
+Pokhara,5,51,1,2,Domestic,Trekking agency,None,1710.0,0,0,1
+Pokhara,9,42,3,1,Domestic,Direct,Partial,4030.0,0,0,0
+Namche,11,36,1,3,Domestic,Direct,Full,4000.0,0,0,0
+Kathmandu,11,155,1,2,SAARC,Online agency,Full,11090.0,0,0,0
+Kathmandu,8,0,4,4,International,Walk-in,None,3750.0,0,0,0
+Kathmandu,11,65,1,4,SAARC,Online agency,Partial,4030.0,0,0,0
+Chitwan,11,64,1,2,Domestic,Direct,Partial,3680.0,0,0,0
+Kathmandu,4,33,1,1,International,Online agency,None,6910.0,0,0,1
+Chitwan,11,15,1,1,International,Online agency,None,5280.0,0,0,0
+Pokhara,11,9,5,2,International,Online agency,Full,4970.0,0,0,0
+Chitwan,7,15,3,1,Domestic,Online agency,None,2250.0,0,0,1
+Kathmandu,11,36,3,1,SAARC,Trekking agency,None,4450.0,0,0,1
+Chitwan,3,12,4,2,Domestic,Online agency,None,5590.0,0,0,0
+Pokhara,10,86,3,1,SAARC,Online agency,None,5050.0,0,0,0
+Chitwan,3,13,2,1,Domestic,Online agency,None,2720.0,0,0,0
+Chitwan,4,24,2,3,Domestic,Direct,Partial,5910.0,0,0,0
+Chitwan,11,0,2,1,Domestic,Walk-in,None,6420.0,0,0,0
+Pokhara,2,66,3,1,Domestic,Trekking agency,None,2640.0,1,1,1
+Chitwan,7,152,2,1,SAARC,Trekking agency,None,3990.0,0,0,1
+Chitwan,5,41,2,2,Domestic,Online agency,Partial,14290.0,0,0,0
+Pokhara,4,30,1,3,International,Direct,None,6800.0,0,0,0
+Chitwan,4,9,3,2,SAARC,Trekking agency,None,3230.0,1,0,0
+Pokhara,2,7,7,3,SAARC,Trekking agency,Full,4520.0,1,0,0
+Pokhara,10,16,5,1,International,Direct,None,3580.0,0,0,0
+Kathmandu,10,131,3,2,International,Online agency,Partial,3530.0,0,0,0
+Lumbini,10,77,1,2,SAARC,Online agency,None,5620.0,0,0,0
+Lumbini,9,46,2,2,Domestic,Online agency,None,4500.0,0,0,0
+Kathmandu,5,17,5,3,International,Online agency,None,4860.0,0,0,1
+Kathmandu,10,76,2,2,International,Trekking agency,None,9240.0,0,0,0
+Kathmandu,4,66,1,1,Domestic,Trekking agency,Partial,3220.0,0,0,0
+Pokhara,9,74,2,4,Domestic,Online agency,None,14510.0,0,0,0
+Lumbini,11,127,5,1,SAARC,Online agency,None,6980.0,0,0,1
+Chitwan,7,34,3,1,International,Online agency,Partial,3400.0,0,0,1
+Kathmandu,9,16,3,1,Domestic,Trekking agency,Partial,4920.0,0,0,0
+Kathmandu,11,38,1,1,International,Direct,Partial,2830.0,0,1,1
+Kathmandu,5,34,3,2,International,Online agency,Full,5240.0,1,1,0
+Pokhara,1,140,1,1,International,Trekking agency,None,2330.0,0,0,1
+Kathmandu,11,34,2,2,International,Online agency,None,4740.0,0,0,0
+Kathmandu,12,0,3,1,Domestic,Walk-in,Full,6530.0,0,0,0
+Namche,11,27,2,1,International,Trekking agency,Partial,5540.0,0,0,0
+Chitwan,11,15,1,3,Domestic,Direct,Partial,7890.0,0,0,0
+Pokhara,12,9,3,2,SAARC,Trekking agency,None,1200.0,0,0,0
+Pokhara,7,45,2,2,Domestic,Online agency,None,2910.0,0,0,1
+Chitwan,10,7,2,3,Domestic,Trekking agency,Partial,3120.0,0,0,0
+Chitwan,9,7,3,3,Domestic,Online agency,None,6300.0,0,0,1
+Chitwan,7,0,1,2,International,Walk-in,Partial,14960.0,0,0,0
+Pokhara,7,0,3,3,International,Walk-in,Partial,5030.0,0,1,0
+Chitwan,1,1,1,5,International,Online agency,Partial,1480.0,0,0,0
+Namche,11,21,2,1,SAARC,Online agency,Full,3400.0,0,1,1
+Pokhara,4,90,3,1,Domestic,Direct,Full,2200.0,0,0,0
+Kathmandu,10,27,2,3,Domestic,Direct,Partial,5690.0,0,1,1
+Kathmandu,5,15,2,2,SAARC,Trekking agency,Partial,2890.0,1,0,0
+Lumbini,1,42,4,1,Domestic,Direct,None,3660.0,0,0,1
+Pokhara,9,3,7,3,Domestic,Online agency,None,3970.0,0,0,1
+Lumbini,5,49,1,3,Domestic,Trekking agency,None,8230.0,0,0,0
+Kathmandu,12,58,1,1,International,Online agency,Partial,3580.0,0,0,0
+Kathmandu,2,38,2,2,Domestic,Online agency,None,4470.0,0,0,0
+Kathmandu,7,202,2,2,Domestic,Trekking agency,Partial,11300.0,0,0,0
+Chitwan,3,74,2,5,Domestic,Online agency,Partial,4060.0,0,1,1
+Kathmandu,12,100,3,2,International,Online agency,None,6200.0,0,0,0
+Chitwan,12,30,2,4,International,Online agency,None,4030.0,0,0,0
+Kathmandu,1,16,3,1,International,Online agency,None,7980.0,0,0,1
+Kathmandu,9,0,3,4,Domestic,Trekking agency,None,4480.0,0,0,1
+Kathmandu,10,167,3,3,SAARC,Trekking agency,None,4840.0,0,0,1
+Pokhara,9,30,2,1,Domestic,Trekking agency,None,1680.0,0,0,0
+Kathmandu,5,66,2,1,Domestic,Trekking agency,Partial,3050.0,0,0,0
+Namche,2,136,3,5,SAARC,Online agency,None,3200.0,0,0,0
+Kathmandu,11,111,1,1,Domestic,Online agency,None,6750.0,0,0,0
+Chitwan,3,57,2,5,SAARC,Trekking agency,None,3930.0,0,0,0
+Chitwan,11,200,1,4,International,Online agency,None,3720.0,0,0,1
+Chitwan,10,0,2,1,Domestic,Direct,None,4940.0,0,0,1
+Namche,4,21,1,1,Domestic,Online agency,Partial,2350.0,1,0,0
+Namche,12,41,3,2,Domestic,Trekking agency,None,4750.0,0,1,1
+Lumbini,4,10,2,1,SAARC,Trekking agency,Full,7470.0,0,0,1
+Kathmandu,4,55,6,5,SAARC,Direct,Partial,4720.0,0,0,1
+Pokhara,3,24,4,1,International,Direct,Partial,5550.0,0,0,0
+Kathmandu,11,84,2,1,International,Online agency,None,4650.0,0,0,0
+Chitwan,2,4,2,2,International,Trekking agency,Full,6780.0,1,0,0
+Chitwan,3,22,1,3,Domestic,Online agency,None,2390.0,0,1,1
+Chitwan,4,9,1,1,International,Direct,Full,10510.0,0,0,0
+Kathmandu,11,60,1,1,Domestic,Direct,Partial,4550.0,0,0,0
+Kathmandu,7,0,1,1,International,Walk-in,Partial,2620.0,0,0,0
+Chitwan,10,13,2,5,Domestic,Online agency,Partial,13040.0,0,0,0
+Pokhara,10,26,3,2,SAARC,Direct,Full,1670.0,0,0,0
+Pokhara,2,4,2,3,Domestic,Direct,Partial,2020.0,0,0,0
+Kathmandu,2,96,1,2,SAARC,Online agency,None,7270.0,0,2,1
+Kathmandu,1,160,3,1,SAARC,Direct,Full,5320.0,0,0,0
+Kathmandu,10,44,2,1,SAARC,Direct,None,4280.0,0,0,1
+Kathmandu,10,35,2,1,International,Online agency,None,3450.0,0,0,1
+Pokhara,11,0,4,1,International,Walk-in,None,4300.0,1,0,0
+Pokhara,4,46,8,3,International,Online agency,None,7780.0,0,1,1
+Pokhara,5,33,3,4,SAARC,Online agency,Partial,5420.0,0,0,1
+Pokhara,8,31,3,3,Domestic,Online agency,None,5150.0,0,0,0
+Namche,3,45,1,3,International,Online agency,None,2690.0,0,0,0
+Kathmandu,10,12,2,2,International,Online agency,None,2540.0,0,0,1
+Pokhara,2,0,4,1,Domestic,Walk-in,None,3540.0,0,0,0
+Namche,12,29,1,1,International,Direct,None,8650.0,0,0,0
+Kathmandu,5,69,1,1,Domestic,Trekking agency,None,1950.0,1,0,0
+Kathmandu,12,110,2,1,International,Online agency,None,5950.0,0,0,0
+Pokhara,4,33,2,4,Domestic,Online agency,None,5440.0,0,0,0
+Chitwan,9,3,2,4,International,Trekking agency,Full,1450.0,1,0,0
+Chitwan,9,72,1,2,SAARC,Trekking agency,None,2110.0,0,0,0
+Pokhara,10,83,3,1,Domestic,Online agency,None,3240.0,0,0,0
+Namche,6,8,1,5,International,Online agency,Partial,3160.0,0,1,0
+Lumbini,5,43,4,4,SAARC,Online agency,None,4710.0,0,0,0
+Lumbini,4,42,4,1,International,Online agency,None,5710.0,1,0,1
+Pokhara,4,32,3,4,Domestic,Online agency,None,4740.0,0,0,0
+Kathmandu,3,23,2,2,Domestic,Direct,None,2640.0,1,0,0
+Chitwan,11,22,1,2,International,Online agency,Partial,4670.0,0,0,0
+Pokhara,2,5,1,2,Domestic,Online agency,None,2490.0,0,0,0
+Pokhara,5,10,2,2,Domestic,Trekking agency,None,5960.0,0,0,1
+Pokhara,3,76,2,1,Domestic,Online agency,None,2980.0,1,1,1
+Kathmandu,9,0,3,2,SAARC,Walk-in,Full,7480.0,0,0,0
+Pokhara,1,45,3,2,International,Direct,Partial,4540.0,0,0,0
+Kathmandu,2,45,1,1,SAARC,Direct,Partial,3640.0,0,0,0
+Kathmandu,5,37,1,4,SAARC,Trekking agency,Full,2330.0,1,0,0
+Pokhara,2,5,1,1,Domestic,Trekking agency,None,4520.0,0,0,0
+Pokhara,5,12,2,1,International,Trekking agency,Partial,3260.0,0,0,0
+Chitwan,3,21,2,1,Domestic,Direct,Full,4400.0,0,0,0
+Pokhara,10,46,3,3,International,Online agency,Partial,4170.0,0,0,1
+Namche,10,18,2,1,International,Online agency,None,3210.0,1,0,0
+Kathmandu,7,43,1,1,Domestic,Online agency,Partial,3280.0,0,1,1
+Lumbini,12,22,1,1,Domestic,Online agency,Full,2160.0,1,0,0
+Chitwan,11,33,3,2,SAARC,Online agency,Partial,4910.0,0,0,0
+Kathmandu,6,21,2,2,Domestic,Direct,None,4290.0,0,0,0
+Lumbini,2,24,3,2,SAARC,Trekking agency,None,1530.0,0,0,0
+Chitwan,12,47,3,2,Domestic,Online agency,None,2090.0,0,0,1
+Lumbini,5,67,2,1,International,Trekking agency,Full,3750.0,0,0,0
+Kathmandu,4,18,4,1,SAARC,Trekking agency,None,4440.0,0,1,1
+Pokhara,4,40,2,4,Domestic,Online agency,Partial,3420.0,0,0,0
+Namche,11,2,3,1,Domestic,Online agency,Partial,4260.0,0,0,0
+Pokhara,1,137,4,1,International,Direct,Partial,2660.0,0,1,0
+Pokhara,9,57,1,2,SAARC,Online agency,None,3750.0,0,0,1
+Lumbini,4,43,1,1,International,Trekking agency,None,3180.0,0,0,0
+Kathmandu,11,52,4,1,SAARC,Online agency,Partial,6080.0,0,0,0
+Pokhara,10,107,1,1,SAARC,Trekking agency,Partial,4860.0,0,0,1
+Kathmandu,3,41,2,1,Domestic,Trekking agency,Partial,5520.0,1,0,0
+Chitwan,8,17,4,4,SAARC,Trekking agency,None,2930.0,0,0,0
+Kathmandu,12,68,1,1,Domestic,Trekking agency,None,7300.0,0,0,1
+Lumbini,9,4,1,1,SAARC,Online agency,None,3600.0,1,0,1
+Kathmandu,10,8,2,4,Domestic,Direct,None,6170.0,0,0,0
+Namche,10,1,4,1,Domestic,Online agency,None,3080.0,0,0,0
+Kathmandu,4,71,2,2,SAARC,Trekking agency,None,3180.0,0,0,1
+Lumbini,3,11,1,4,SAARC,Trekking agency,Partial,3810.0,0,0,0
+Namche,10,3,1,1,Domestic,Direct,Full,8170.0,0,0,0
+Pokhara,7,55,3,1,SAARC,Trekking agency,None,3800.0,0,0,0
+Kathmandu,3,7,2,2,Domestic,Direct,Full,5000.0,0,1,0
+Kathmandu,12,130,2,1,SAARC,Online agency,Partial,8320.0,0,0,0
+Kathmandu,6,92,2,1,SAARC,Online agency,Partial,3130.0,0,0,0
+Kathmandu,10,6,1,1,SAARC,Online agency,None,3680.0,0,0,1
+Pokhara,5,19,4,3,Domestic,Online agency,Partial,1700.0,0,1,0
+Lumbini,12,15,2,1,SAARC,Trekking agency,Partial,2710.0,0,0,0
+Chitwan,10,89,1,1,International,Online agency,None,2980.0,0,0,0
+Namche,3,34,1,4,SAARC,Online agency,Partial,3680.0,0,0,0
+Kathmandu,9,85,2,2,Domestic,Direct,None,3540.0,0,0,0
+Lumbini,3,82,1,3,Domestic,Trekking agency,None,3500.0,0,0,1
+Lumbini,5,46,2,4,International,Trekking agency,None,5510.0,0,1,1
+Namche,11,0,4,1,International,Walk-in,None,5920.0,0,0,1
+Kathmandu,10,96,1,3,International,Trekking agency,Partial,4740.0,1,0,0
+Pokhara,11,103,2,2,Domestic,Online agency,None,17350.0,0,0,1
+Pokhara,4,9,2,1,SAARC,Direct,None,5260.0,0,0,0
+Pokhara,1,34,2,1,SAARC,Online agency,None,3810.0,0,1,1
+Kathmandu,5,23,3,5,International,Online agency,None,5140.0,0,0,1
+Kathmandu,3,11,3,1,Domestic,Online agency,None,4570.0,0,0,1
+Kathmandu,4,19,3,1,SAARC,Direct,Partial,3310.0,0,0,0
+Pokhara,8,117,3,2,Domestic,Trekking agency,Partial,7140.0,0,0,1
+Kathmandu,10,31,2,1,International,Trekking agency,None,3920.0,0,0,0
+Kathmandu,10,2,4,2,SAARC,Direct,None,4660.0,0,0,0
+Pokhara,11,9,1,1,International,Online agency,None,7090.0,0,1,0
+Namche,12,27,3,2,SAARC,Online agency,None,2970.0,0,0,1
+Kathmandu,6,104,3,3,International,Online agency,None,2730.0,0,0,1
+Pokhara,11,30,1,2,Domestic,Trekking agency,None,4950.0,0,0,0
+Kathmandu,8,10,7,4,Domestic,Trekking agency,Partial,5850.0,0,0,1
+Kathmandu,3,24,1,1,Domestic,Online agency,None,10550.0,0,0,1
+Chitwan,12,69,3,3,Domestic,Direct,Partial,6750.0,1,0,0
+Pokhara,4,54,3,1,International,Online agency,Partial,2370.0,1,0,0
+Kathmandu,5,27,2,1,SAARC,Online agency,None,7820.0,0,1,1
+Kathmandu,4,110,1,1,SAARC,Trekking agency,None,1200.0,0,0,0
+Kathmandu,11,24,1,1,Domestic,Trekking agency,None,3110.0,0,0,1
+Pokhara,10,184,2,2,Domestic,Trekking agency,Partial,10510.0,0,0,1
+Kathmandu,9,0,1,2,Domestic,Walk-in,None,6000.0,0,0,0
+Pokhara,12,60,3,2,Domestic,Online agency,None,8090.0,0,1,1
+Kathmandu,7,82,3,2,SAARC,Online agency,Full,6440.0,0,0,0
+Lumbini,11,1,5,3,SAARC,Trekking agency,Partial,3710.0,0,0,1
+Kathmandu,12,27,2,1,Domestic,Direct,Full,2870.0,0,0,0
+Kathmandu,5,38,1,2,Domestic,Online agency,None,12620.0,0,0,1
+Kathmandu,5,18,6,1,Domestic,Trekking agency,Partial,4160.0,0,0,0
+Pokhara,12,48,5,2,Domestic,Trekking agency,None,3610.0,0,0,0
+Kathmandu,6,61,2,2,Domestic,Trekking agency,None,7880.0,0,0,0
+Kathmandu,10,25,1,1,Domestic,Online agency,Partial,4620.0,0,0,0
+Kathmandu,11,21,2,1,Domestic,Online agency,None,5580.0,0,0,0
+Namche,11,21,1,2,Domestic,Online agency,Partial,4310.0,0,0,0
+Chitwan,3,29,1,1,Domestic,Trekking agency,Partial,13840.0,0,0,0
+Kathmandu,3,45,3,3,Domestic,Direct,None,1370.0,0,1,0
+Kathmandu,12,43,3,3,Domestic,Direct,None,3360.0,1,0,0
+Pokhara,10,35,1,1,Domestic,Online agency,Full,6080.0,1,0,0
+Namche,12,35,1,2,Domestic,Trekking agency,None,1430.0,0,0,1
+Pokhara,2,18,2,3,Domestic,Trekking agency,Full,6050.0,0,0,0
+Kathmandu,9,162,2,2,International,Trekking agency,None,9930.0,0,0,0
+Kathmandu,4,40,2,3,Domestic,Trekking agency,None,5610.0,0,0,0
+Kathmandu,4,15,4,1,Domestic,Online agency,None,6370.0,0,0,0
+Kathmandu,11,20,2,2,International,Online agency,None,3250.0,0,0,0
+Namche,8,25,2,3,Domestic,Trekking agency,None,4400.0,0,1,1
+Lumbini,3,35,2,1,International,Direct,Full,10390.0,0,0,0
+Pokhara,1,3,1,1,Domestic,Online agency,None,3290.0,0,0,1
+Kathmandu,4,3,1,1,Domestic,Direct,None,6790.0,0,0,0
+Kathmandu,3,61,1,4,Domestic,Direct,None,8840.0,0,0,1
+Chitwan,10,1,1,2,Domestic,Online agency,None,4510.0,0,0,0
+Lumbini,2,43,2,7,SAARC,Trekking agency,Partial,4530.0,0,0,0
+Lumbini,10,9,1,1,International,Online agency,None,4460.0,0,0,0
+Pokhara,4,20,2,3,Domestic,Direct,Full,6450.0,1,0,0
+Kathmandu,5,3,1,2,International,Direct,Full,5910.0,0,0,0
+Kathmandu,12,22,3,2,International,Trekking agency,None,2360.0,0,0,1
+Kathmandu,2,16,1,5,SAARC,Online agency,None,2870.0,0,0,0
+Kathmandu,4,5,2,2,Domestic,Direct,Full,5100.0,0,0,0
+Kathmandu,9,52,4,1,Domestic,Direct,Partial,3350.0,0,0,0
+Kathmandu,2,56,1,6,SAARC,Trekking agency,None,4130.0,0,0,0
+Chitwan,10,53,2,1,SAARC,Online agency,None,6940.0,1,1,1
+Kathmandu,10,1,3,1,Domestic,Direct,None,5130.0,0,0,1
+Lumbini,4,89,1,3,SAARC,Trekking agency,None,5390.0,0,0,0
+Pokhara,9,0,2,5,Domestic,Online agency,None,8310.0,0,1,1
+Pokhara,11,48,3,5,Domestic,Online agency,Partial,3500.0,0,0,1
+Lumbini,11,45,3,1,Domestic,Online agency,Partial,7660.0,0,0,0
+Pokhara,2,7,2,2,Domestic,Direct,Partial,2600.0,0,0,0
+Kathmandu,11,2,6,3,Domestic,Online agency,Partial,5120.0,0,0,0
+Kathmandu,4,16,2,2,Domestic,Online agency,Partial,2580.0,0,1,0
+Pokhara,11,28,2,3,Domestic,Online agency,None,7800.0,0,2,1
+Kathmandu,5,43,3,1,SAARC,Online agency,None,13900.0,1,1,0
+Kathmandu,11,62,2,5,SAARC,Trekking agency,Partial,4590.0,0,0,0
+Namche,8,19,4,5,Domestic,Online agency,Full,6310.0,0,0,0
+Namche,12,51,1,1,Domestic,Online agency,None,5400.0,0,0,1
+Kathmandu,9,21,1,1,SAARC,Direct,None,7720.0,0,0,0
+Pokhara,11,35,4,5,SAARC,Online agency,None,12030.0,0,0,0
+Chitwan,4,20,4,2,Domestic,Online agency,None,10310.0,1,0,0
+Kathmandu,12,5,2,1,SAARC,Trekking agency,None,8980.0,0,0,0
+Namche,4,7,1,1,Domestic,Trekking agency,None,2930.0,0,0,0
+Kathmandu,7,28,3,1,Domestic,Online agency,Partial,3170.0,0,1,1
+Kathmandu,10,51,2,2,SAARC,Trekking agency,None,7430.0,0,1,0
+Chitwan,10,15,4,2,SAARC,Online agency,None,2460.0,0,0,1
+Chitwan,3,1,1,1,SAARC,Online agency,Partial,6460.0,0,1,0
+Lumbini,3,47,1,1,Domestic,Direct,Full,3350.0,0,0,0
+Kathmandu,12,80,1,1,Domestic,Trekking agency,Partial,4410.0,0,0,1
+Pokhara,4,24,3,3,SAARC,Online agency,Full,4780.0,0,0,0
+Kathmandu,9,13,1,2,Domestic,Online agency,Partial,2790.0,0,1,1
+Lumbini,12,0,5,3,Domestic,Walk-in,Partial,5340.0,0,0,0
+Namche,11,16,1,1,International,Online agency,Full,4410.0,0,0,0
+Kathmandu,9,161,1,1,SAARC,Online agency,Full,4650.0,0,0,1
+Pokhara,9,151,1,2,SAARC,Direct,None,3470.0,0,0,1
+Pokhara,10,8,1,6,SAARC,Online agency,None,4980.0,0,0,0
+Kathmandu,11,100,1,3,SAARC,Direct,None,5160.0,0,1,1
+Pokhara,2,42,1,2,International,Online agency,None,5030.0,0,1,0
+Namche,10,11,4,3,International,Direct,Partial,4790.0,0,0,0
+Namche,11,22,1,6,International,Trekking agency,None,9870.0,0,0,0
+Pokhara,2,0,3,1,SAARC,Walk-in,None,5060.0,0,0,0
+Pokhara,7,27,3,2,Domestic,Direct,None,8880.0,0,0,0
+Namche,6,47,2,3,Domestic,Online agency,Full,3530.0,0,0,0
+Kathmandu,11,101,6,1,SAARC,Online agency,None,7310.0,0,0,0
+Chitwan,10,90,1,1,Domestic,Direct,Full,3090.0,0,0,0
+Kathmandu,10,15,1,1,Domestic,Trekking agency,Full,8960.0,0,0,0
+Pokhara,1,0,1,2,SAARC,Walk-in,Partial,3060.0,0,0,0
+Kathmandu,3,38,5,4,Domestic,Trekking agency,Partial,4950.0,0,0,1
+Namche,6,2,4,1,Domestic,Online agency,Partial,1960.0,0,0,0
+Lumbini,11,38,3,2,Domestic,Online agency,Full,6350.0,0,1,1
+Kathmandu,11,0,4,1,International,Walk-in,Full,8210.0,0,0,0
+Pokhara,6,106,3,3,SAARC,Direct,None,4500.0,0,0,1
+Pokhara,12,81,2,2,Domestic,Direct,None,7500.0,0,1,1
+Kathmandu,11,157,2,1,International,Online agency,None,3710.0,0,0,0
+Chitwan,10,13,5,2,Domestic,Online agency,Full,5680.0,0,0,0
+Kathmandu,7,39,1,1,SAARC,Online agency,None,3560.0,0,0,1
+Kathmandu,3,0,2,1,Domestic,Walk-in,Partial,4370.0,0,0,0
+Chitwan,3,11,4,2,International,Trekking agency,None,5480.0,0,0,0
+Kathmandu,3,18,2,1,SAARC,Online agency,Partial,6240.0,0,0,1
+Namche,3,23,3,4,Domestic,Trekking agency,None,2980.0,0,0,1
+Chitwan,12,36,2,1,Domestic,Online agency,Partial,4620.0,0,0,1
+Kathmandu,12,94,2,1,SAARC,Trekking agency,Partial,3030.0,0,1,1
+Pokhara,10,0,2,4,SAARC,Walk-in,None,2400.0,0,0,0
+Chitwan,3,32,1,1,International,Online agency,None,3080.0,0,1,1
+Kathmandu,5,183,1,1,Domestic,Trekking agency,Partial,4750.0,0,0,1
+Kathmandu,10,3,3,2,Domestic,Online agency,None,3450.0,1,0,0
+Namche,12,3,1,3,International,Online agency,Partial,5540.0,0,1,0
+Chitwan,10,15,1,3,International,Online agency,None,10400.0,0,0,1
+Pokhara,9,0,1,2,International,Walk-in,None,4320.0,0,0,0
+Pokhara,1,79,1,1,Domestic,Direct,None,4900.0,0,0,1
+Chitwan,3,13,2,2,Domestic,Direct,None,8990.0,1,0,0
+Pokhara,4,0,1,1,SAARC,Walk-in,None,10230.0,0,0,0
+Lumbini,4,0,3,5,International,Walk-in,None,4400.0,0,1,0
+Kathmandu,5,10,1,3,Domestic,Online agency,Partial,2520.0,0,0,0
+Kathmandu,12,27,1,1,Domestic,Trekking agency,Full,2050.0,0,1,0
+Kathmandu,3,63,2,2,SAARC,Online agency,None,6450.0,0,0,0
+Kathmandu,2,110,1,2,SAARC,Online agency,Partial,5380.0,0,0,0
+Chitwan,11,5,2,2,Domestic,Online agency,Full,2780.0,0,0,0
+Namche,5,1,1,2,International,Online agency,None,5220.0,0,0,1
+Chitwan,3,66,5,3,International,Trekking agency,Partial,3820.0,0,0,0
+Pokhara,7,6,3,1,SAARC,Direct,Partial,4160.0,0,0,0
+Namche,5,0,2,1,SAARC,Walk-in,Partial,5200.0,0,0,0
+Pokhara,11,3,2,2,SAARC,Online agency,None,4350.0,0,0,1
+Kathmandu,3,160,4,3,SAARC,Trekking agency,Partial,1600.0,1,1,1
+Pokhara,10,13,1,2,International,Trekking agency,Partial,4690.0,0,0,0
+Kathmandu,4,26,4,2,International,Trekking agency,None,2910.0,1,0,0
+Namche,3,80,2,3,International,Trekking agency,None,3930.0,1,0,0
+Kathmandu,3,44,2,1,SAARC,Online agency,None,9680.0,1,0,1
+Chitwan,10,14,1,1,SAARC,Direct,Partial,3070.0,0,0,0
+Pokhara,5,10,2,4,International,Online agency,None,6050.0,0,0,0
+Pokhara,5,19,2,1,Domestic,Trekking agency,None,7420.0,1,1,0
+Chitwan,10,28,1,1,Domestic,Trekking agency,None,5470.0,0,0,1
+Pokhara,10,12,4,1,Domestic,Trekking agency,Full,2110.0,0,0,0
+Kathmandu,9,30,1,3,Domestic,Trekking agency,None,8470.0,0,0,0
+Chitwan,3,10,2,2,International,Trekking agency,Full,9770.0,1,0,0
+Pokhara,12,1,3,1,International,Online agency,None,2250.0,0,0,0
+Pokhara,4,10,5,3,SAARC,Trekking agency,Full,3440.0,0,0,0
+Pokhara,1,12,1,3,International,Online agency,None,3270.0,0,0,1
+Kathmandu,11,2,1,2,SAARC,Direct,None,2960.0,0,0,0
+Kathmandu,3,86,4,3,Domestic,Trekking agency,None,8250.0,0,0,1
+Pokhara,11,12,2,3,Domestic,Direct,None,2010.0,0,0,0
+Kathmandu,7,5,3,4,Domestic,Trekking agency,Partial,3090.0,0,0,0
+Chitwan,11,34,2,3,SAARC,Online agency,None,4370.0,0,0,0
+Lumbini,2,12,2,2,Domestic,Direct,Full,2870.0,0,0,0
+Pokhara,9,40,5,1,Domestic,Online agency,None,10650.0,1,0,0
+Chitwan,3,0,4,1,SAARC,Walk-in,None,2510.0,0,0,0
+Pokhara,10,113,4,2,Domestic,Direct,Full,6120.0,1,0,0
+Kathmandu,11,1,5,2,International,Online agency,None,5210.0,0,1,1
+Pokhara,3,7,4,1,Domestic,Online agency,Partial,3770.0,0,0,1
+Kathmandu,10,1,3,3,Domestic,Online agency,Full,4670.0,0,0,0
+Pokhara,11,127,1,2,SAARC,Trekking agency,Full,5420.0,0,0,0
+Pokhara,3,0,1,3,SAARC,Walk-in,Full,7370.0,0,0,0
+Pokhara,12,211,1,1,International,Direct,None,2290.0,1,0,1
+Kathmandu,10,50,3,3,International,Online agency,Partial,5090.0,0,0,0
+Kathmandu,12,13,2,1,Domestic,Direct,Full,4000.0,0,0,0
+Kathmandu,11,35,4,4,International,Trekking agency,Partial,1320.0,0,0,0
+Pokhara,10,59,4,2,International,Direct,Full,3620.0,0,0,0
+Kathmandu,11,6,3,7,Domestic,Direct,None,2650.0,0,0,0
+Kathmandu,2,7,3,3,Domestic,Online agency,None,1490.0,0,0,0
+Pokhara,2,0,4,3,SAARC,Walk-in,None,3770.0,0,0,0
+Pokhara,9,0,5,5,International,Walk-in,Full,9610.0,1,0,0
+Chitwan,8,11,2,2,International,Online agency,None,9720.0,0,0,1
+Pokhara,10,1,2,2,Domestic,Direct,None,6090.0,0,0,0
+Namche,2,118,4,4,International,Trekking agency,None,9580.0,0,1,1
+Kathmandu,7,19,2,5,International,Direct,None,3760.0,0,0,0
+Kathmandu,9,20,1,5,International,Online agency,None,1980.0,0,0,0
+Kathmandu,11,118,1,2,International,Direct,None,9530.0,0,0,1
+Pokhara,10,11,3,2,International,Online agency,Partial,4870.0,0,0,0
+Kathmandu,2,3,1,3,Domestic,Direct,None,5060.0,0,0,0
+Pokhara,4,20,1,2,International,Online agency,Full,5300.0,0,0,0
+Kathmandu,9,32,2,4,International,Online agency,None,3470.0,0,0,1
+Kathmandu,12,36,4,3,Domestic,Online agency,None,2290.0,0,0,1
+Lumbini,4,146,1,2,International,Trekking agency,Partial,1590.0,0,0,1
+Chitwan,4,30,2,1,International,Online agency,Partial,15410.0,0,0,0
+Lumbini,11,0,3,3,Domestic,Trekking agency,None,4810.0,0,0,0
+Pokhara,9,0,2,1,International,Walk-in,None,6350.0,0,0,0
+Kathmandu,11,3,3,2,Domestic,Online agency,None,8160.0,0,1,0
+Kathmandu,10,24,4,1,SAARC,Trekking agency,None,4050.0,0,0,1
+Pokhara,3,53,1,4,International,Online agency,Partial,3470.0,0,0,1
+Chitwan,5,28,1,1,International,Trekking agency,Partial,1700.0,0,1,0
+Chitwan,7,58,4,2,International,Trekking agency,Full,6670.0,0,0,0
+Kathmandu,12,14,2,1,International,Online agency,Partial,6200.0,1,0,0
+Pokhara,12,112,5,3,Domestic,Trekking agency,None,3020.0,0,0,0
+Kathmandu,2,44,3,3,International,Online agency,None,2930.0,0,0,1
+Pokhara,8,15,3,2,International,Trekking agency,None,2740.0,0,1,1
+Kathmandu,3,13,3,1,Domestic,Trekking agency,None,3390.0,0,0,0
+Chitwan,11,20,6,1,Domestic,Direct,None,3510.0,0,0,0
+Pokhara,8,156,1,1,Domestic,Direct,None,3850.0,0,0,1
+Chitwan,9,17,2,1,Domestic,Direct,Partial,5360.0,0,0,0
+Lumbini,12,14,1,1,Domestic,Trekking agency,Full,4860.0,1,0,0
+Kathmandu,11,33,4,1,International,Trekking agency,Partial,1410.0,0,1,1
+Kathmandu,5,9,1,1,SAARC,Trekking agency,None,1840.0,0,0,0
+Namche,2,57,3,1,International,Direct,Partial,7150.0,0,0,0
+Kathmandu,6,69,1,2,Domestic,Trekking agency,Partial,7170.0,0,0,1
+Pokhara,1,5,3,1,SAARC,Trekking agency,Full,6300.0,1,0,0
+Chitwan,4,63,1,2,International,Direct,Full,4460.0,0,1,0
+Pokhara,7,0,1,3,Domestic,Walk-in,Full,3370.0,0,0,0
+Chitwan,5,11,3,2,SAARC,Direct,Partial,4070.0,0,0,0
+Lumbini,11,31,2,3,Domestic,Direct,Partial,9610.0,0,0,0
+Pokhara,10,20,2,2,Domestic,Online agency,None,8860.0,0,0,1
+Chitwan,5,0,3,4,International,Walk-in,Full,5600.0,0,0,0
+Pokhara,9,169,3,1,SAARC,Online agency,None,6010.0,0,0,1
+Kathmandu,11,170,1,2,International,Direct,None,3940.0,0,0,0
+Kathmandu,5,21,1,1,SAARC,Online agency,None,3610.0,0,0,0
+Lumbini,1,0,3,2,Domestic,Walk-in,Partial,7680.0,0,0,0
+Chitwan,2,94,3,1,Domestic,Online agency,Partial,4890.0,0,0,0
+Kathmandu,8,43,3,1,International,Online agency,Full,1610.0,0,0,0
+Namche,3,18,2,2,Domestic,Trekking agency,None,3100.0,1,0,1
+Chitwan,2,37,2,1,International,Trekking agency,Partial,4540.0,0,1,1
+Kathmandu,10,25,1,4,SAARC,Direct,None,5000.0,0,0,1
+Pokhara,3,17,1,3,International,Direct,Full,10450.0,0,0,0
+Pokhara,2,156,1,2,Domestic,Trekking agency,Partial,6580.0,0,1,1
+Pokhara,11,60,4,2,International,Direct,Partial,5520.0,1,0,0
+Kathmandu,12,38,1,3,International,Online agency,None,3950.0,0,0,1
+Chitwan,12,12,1,2,SAARC,Trekking agency,None,4510.0,0,0,0
+Pokhara,10,4,5,1,Domestic,Direct,Full,2850.0,0,0,0
+Kathmandu,6,26,2,2,Domestic,Trekking agency,Full,1630.0,0,0,0
+Lumbini,9,42,3,3,Domestic,Trekking agency,Full,4270.0,0,0,0
+Namche,2,19,2,4,SAARC,Direct,None,2620.0,0,0,1
+Chitwan,11,47,1,1,Domestic,Direct,None,2890.0,0,0,0
+Pokhara,3,45,4,4,International,Online agency,None,3620.0,0,0,1
+Kathmandu,10,29,1,2,International,Trekking agency,None,2040.0,1,1,0
+Pokhara,1,9,1,2,SAARC,Online agency,None,3260.0,0,0,0
+Kathmandu,6,18,5,2,International,Online agency,Partial,2610.0,0,0,0
+Kathmandu,11,23,4,1,International,Online agency,Partial,7530.0,0,0,1
+Pokhara,6,61,1,4,Domestic,Trekking agency,Full,5960.0,0,1,0
+Kathmandu,10,24,1,3,International,Online agency,None,8010.0,0,1,1
+Chitwan,8,0,1,1,Domestic,Walk-in,None,11090.0,0,1,1
+Kathmandu,4,65,4,2,International,Trekking agency,Partial,3680.0,0,0,1
+Chitwan,11,64,3,2,SAARC,Trekking agency,Partial,2230.0,0,0,0
+Chitwan,11,59,3,1,International,Online agency,Partial,2110.0,0,0,0
+Namche,4,69,3,1,SAARC,Trekking agency,Full,3230.0,0,0,0
+Pokhara,3,37,3,2,Domestic,Online agency,None,5180.0,1,0,1
+Kathmandu,11,6,2,1,Domestic,Online agency,None,1700.0,0,0,1
+Lumbini,5,330,1,1,Domestic,Online agency,None,4370.0,0,0,1
+Kathmandu,7,115,1,1,Domestic,Online agency,None,6010.0,0,1,1
+Pokhara,2,0,1,1,International,Walk-in,None,9830.0,0,0,0
+Kathmandu,4,6,3,1,International,Direct,Partial,3650.0,0,0,0
+Kathmandu,5,38,1,2,Domestic,Trekking agency,Full,3780.0,0,0,1
+Kathmandu,8,19,1,3,Domestic,Online agency,Full,13050.0,0,0,0
+Pokhara,9,75,2,2,International,Online agency,Partial,4360.0,0,0,0
+Kathmandu,3,14,2,4,Domestic,Direct,Partial,5220.0,0,1,0
+Chitwan,11,7,4,1,SAARC,Online agency,Full,4600.0,0,0,0
+Kathmandu,11,35,1,3,SAARC,Trekking agency,None,10950.0,0,0,1
+Chitwan,11,0,1,3,Domestic,Walk-in,Partial,3400.0,0,2,0
+Chitwan,10,26,4,1,SAARC,Trekking agency,None,3290.0,0,1,0
+Pokhara,10,112,1,3,Domestic,Trekking agency,None,3180.0,0,0,0
+Pokhara,4,63,2,3,Domestic,Trekking agency,Partial,1750.0,0,0,1
+Kathmandu,10,10,3,1,Domestic,Direct,Partial,5440.0,0,0,0
+Pokhara,11,42,5,2,Domestic,Direct,None,3110.0,0,0,1
+Kathmandu,5,113,1,3,Domestic,Online agency,None,2290.0,0,0,1
+Kathmandu,1,6,4,1,Domestic,Trekking agency,None,6290.0,0,0,1
+Lumbini,3,67,3,2,International,Online agency,Full,5300.0,0,1,0
+Lumbini,10,0,2,5,Domestic,Walk-in,Partial,14870.0,0,1,0
+Chitwan,9,70,4,1,SAARC,Trekking agency,None,2650.0,0,0,1
+Chitwan,9,22,1,3,Domestic,Direct,None,8550.0,0,0,0
+Chitwan,5,14,2,1,Domestic,Direct,Partial,3250.0,0,0,0
+Pokhara,10,22,1,1,SAARC,Online agency,None,2530.0,0,0,1
+Kathmandu,9,46,1,1,SAARC,Online agency,Full,5340.0,0,0,0
+Chitwan,2,27,1,2,International,Online agency,Partial,5270.0,0,0,0
+Pokhara,3,0,3,1,SAARC,Walk-in,None,1600.0,1,0,0
+Pokhara,5,61,1,2,Domestic,Trekking agency,Partial,1850.0,0,0,0
+Lumbini,10,167,3,1,SAARC,Online agency,None,5890.0,0,0,1
+Lumbini,9,11,2,3,Domestic,Trekking agency,Partial,5200.0,0,1,0
+Kathmandu,11,21,1,3,Domestic,Trekking agency,Partial,4340.0,0,0,0
+Kathmandu,10,120,1,2,SAARC,Online agency,None,9370.0,0,0,1
+Kathmandu,10,20,1,3,SAARC,Trekking agency,None,17310.0,0,0,0
+Chitwan,2,80,3,3,International,Trekking agency,Full,3750.0,0,0,1
+Kathmandu,10,36,1,1,International,Online agency,None,7380.0,0,0,0
+Chitwan,11,45,3,2,SAARC,Online agency,Partial,2480.0,1,0,0
+Pokhara,10,207,3,4,International,Online agency,Partial,4520.0,0,1,1
+Chitwan,12,4,3,2,International,Online agency,None,3470.0,0,0,0
+Lumbini,11,97,4,3,SAARC,Online agency,Partial,5790.0,0,0,0
+Chitwan,5,0,1,3,International,Walk-in,None,5910.0,0,0,0
+Chitwan,2,13,2,3,International,Online agency,None,8250.0,0,0,1
+Pokhara,11,4,3,2,Domestic,Online agency,None,5380.0,0,0,0
+Pokhara,2,17,1,2,International,Trekking agency,None,5370.0,0,0,0
+Kathmandu,3,75,3,1,Domestic,Online agency,None,5950.0,0,0,0
+Chitwan,9,60,2,1,International,Direct,Partial,4550.0,0,0,1
+Kathmandu,5,0,2,1,International,Walk-in,None,7590.0,0,0,0
+Kathmandu,12,52,1,1,Domestic,Online agency,None,6870.0,0,0,0
+Chitwan,6,2,1,1,SAARC,Online agency,None,7580.0,0,0,1
+Kathmandu,4,12,5,1,International,Direct,Partial,5490.0,0,0,0
+Pokhara,12,31,3,2,Domestic,Direct,Full,3560.0,0,0,0
+Lumbini,2,7,2,2,Domestic,Online agency,None,7810.0,0,1,1
+Pokhara,12,100,1,3,International,Online agency,Full,8680.0,0,1,1
+Pokhara,3,3,3,2,Domestic,Trekking agency,Partial,11150.0,0,1,1
+Kathmandu,3,1,2,3,SAARC,Direct,None,5470.0,0,0,0
+Pokhara,11,92,1,3,Domestic,Trekking agency,Partial,4330.0,0,0,0
+Pokhara,5,44,4,3,SAARC,Online agency,Partial,4580.0,0,0,0
+Lumbini,3,74,3,3,International,Direct,None,2970.0,0,0,0
+Pokhara,11,12,1,2,Domestic,Trekking agency,Partial,11690.0,0,0,0
+Kathmandu,11,80,1,1,Domestic,Online agency,Partial,4630.0,0,0,0
+Chitwan,10,7,2,1,SAARC,Online agency,Partial,2760.0,1,0,0
+Kathmandu,7,26,1,3,Domestic,Online agency,None,8930.0,0,0,0
+Chitwan,11,52,1,2,SAARC,Trekking agency,None,2360.0,0,0,1
+Kathmandu,4,56,1,1,SAARC,Direct,Partial,3470.0,0,0,0
+Pokhara,8,0,3,2,Domestic,Online agency,Full,4380.0,0,0,0
+Kathmandu,12,2,3,2,International,Direct,Full,1720.0,0,0,0
+Namche,6,96,5,1,Domestic,Trekking agency,Partial,6630.0,0,0,0
+Chitwan,12,80,2,1,SAARC,Online agency,None,1910.0,0,1,1
+Kathmandu,12,3,1,1,SAARC,Online agency,Partial,6890.0,0,0,0
+Kathmandu,4,33,1,2,International,Online agency,Full,3100.0,0,0,1
+Kathmandu,10,79,5,1,International,Online agency,None,8610.0,0,0,0
+Chitwan,10,129,1,1,SAARC,Online agency,None,6820.0,0,0,0
+Pokhara,10,29,3,3,International,Trekking agency,Partial,11920.0,0,1,0
+Kathmandu,12,0,5,4,Domestic,Walk-in,Full,10250.0,0,1,0
+Kathmandu,3,5,3,1,Domestic,Online agency,Full,3960.0,0,0,0
+Chitwan,4,21,4,1,International,Online agency,None,7820.0,0,0,1
+Lumbini,1,32,2,2,Domestic,Online agency,None,7540.0,0,0,0
+Pokhara,5,91,2,1,SAARC,Direct,Partial,3380.0,0,0,1
+Pokhara,1,65,1,5,Domestic,Trekking agency,Partial,5670.0,1,0,0
+Pokhara,10,43,1,3,International,Online agency,None,2530.0,0,1,1
+Lumbini,10,40,1,3,Domestic,Online agency,None,6420.0,0,0,0
+Pokhara,10,57,2,1,International,Online agency,Partial,3680.0,0,0,0
+Kathmandu,4,37,4,2,International,Direct,None,5520.0,0,0,0
+Pokhara,8,85,2,2,Domestic,Trekking agency,Partial,7100.0,0,0,1
+Pokhara,11,115,4,1,Domestic,Online agency,Partial,2540.0,0,0,0
+Kathmandu,4,40,2,1,International,Online agency,None,2500.0,0,0,0
+Kathmandu,4,16,1,6,SAARC,Online agency,None,5920.0,0,0,0
+Kathmandu,2,113,1,3,International,Direct,None,4490.0,0,0,1
+Namche,1,15,2,3,International,Online agency,None,8170.0,0,0,1
+Chitwan,11,59,1,1,Domestic,Online agency,None,4700.0,0,0,1
+Namche,3,0,1,2,Domestic,Walk-in,None,4980.0,0,1,0
+Namche,12,0,5,1,Domestic,Walk-in,None,4290.0,0,0,0
+Namche,6,19,1,3,SAARC,Trekking agency,Partial,3800.0,0,0,0
+Kathmandu,10,38,1,1,International,Online agency,Partial,4270.0,0,0,0
+Kathmandu,10,134,2,3,SAARC,Online agency,None,5500.0,1,0,0
+Chitwan,11,24,1,1,International,Online agency,Full,9090.0,1,0,0
+Lumbini,10,9,4,3,SAARC,Online agency,Partial,4760.0,0,0,0
+Namche,10,126,1,2,International,Online agency,Partial,4110.0,0,0,0
+Kathmandu,4,22,3,1,SAARC,Online agency,Partial,3670.0,1,1,1
+Pokhara,10,147,2,2,Domestic,Online agency,Partial,9810.0,0,0,1
+Pokhara,11,0,3,5,Domestic,Walk-in,Full,8850.0,0,0,0
+Kathmandu,10,6,2,1,Domestic,Online agency,None,2530.0,1,0,0
+Kathmandu,12,51,5,1,International,Trekking agency,None,2930.0,0,0,1
+Pokhara,12,59,3,2,International,Online agency,None,3020.0,0,0,0
+Namche,4,10,3,3,Domestic,Trekking agency,Partial,3540.0,0,0,1
+Lumbini,10,21,2,1,SAARC,Trekking agency,Full,3430.0,0,0,0
+Pokhara,8,257,3,3,Domestic,Trekking agency,None,7620.0,0,0,0
+Lumbini,9,44,2,1,SAARC,Online agency,None,3790.0,0,1,1
+Namche,7,17,3,2,International,Direct,Full,2750.0,0,0,0
+Kathmandu,2,116,2,2,Domestic,Direct,None,2940.0,0,0,0
+Chitwan,6,4,3,1,Domestic,Online agency,Partial,3830.0,0,0,0
+Pokhara,1,10,6,2,International,Online agency,Partial,4760.0,0,0,0
+Pokhara,11,40,1,1,Domestic,Direct,Full,3090.0,1,0,0
+Chitwan,12,241,5,2,SAARC,Online agency,Full,5270.0,0,0,0
+Chitwan,4,34,2,1,Domestic,Trekking agency,None,4820.0,0,1,0
+Lumbini,3,95,6,4,Domestic,Direct,Partial,1450.0,0,0,1
+Pokhara,12,33,1,6,International,Direct,None,9120.0,0,0,0
+Pokhara,4,53,3,3,SAARC,Trekking agency,Partial,9480.0,0,0,0
+Kathmandu,2,15,3,1,SAARC,Direct,Partial,6770.0,0,0,1
+Kathmandu,1,15,1,2,Domestic,Online agency,None,5440.0,0,0,0
+Kathmandu,9,16,2,4,SAARC,Trekking agency,Full,7580.0,0,2,1
+Kathmandu,12,81,4,2,SAARC,Online agency,Full,4460.0,0,0,0
+Pokhara,11,56,4,1,International,Online agency,None,3150.0,0,0,1
+Kathmandu,2,10,3,1,International,Online agency,None,7980.0,0,0,1
+Pokhara,8,18,1,1,SAARC,Direct,Partial,2760.0,0,0,0
+Chitwan,2,63,1,1,SAARC,Online agency,Partial,5700.0,0,0,0
+Chitwan,4,64,2,1,International,Online agency,Partial,4510.0,0,0,0
+Pokhara,11,22,1,1,International,Trekking agency,None,3070.0,0,0,1
+Kathmandu,4,6,2,2,SAARC,Online agency,None,7220.0,0,0,0
+Chitwan,4,11,3,1,SAARC,Direct,None,3230.0,0,0,0
+Pokhara,11,0,2,3,SAARC,Walk-in,Full,4230.0,1,0,0
+Lumbini,2,33,4,2,SAARC,Trekking agency,Partial,1790.0,1,0,0
+Kathmandu,12,31,3,1,International,Direct,Full,2670.0,0,0,0
+Kathmandu,4,42,1,4,Domestic,Online agency,Partial,6440.0,0,0,0
+Kathmandu,9,6,2,4,International,Direct,Full,7660.0,0,0,0
+Chitwan,10,0,3,3,International,Walk-in,None,2910.0,0,0,0
+Chitwan,12,11,1,2,SAARC,Online agency,Full,2460.0,0,0,0
+Kathmandu,2,12,1,3,SAARC,Trekking agency,None,3440.0,0,0,1
+Pokhara,11,23,3,2,SAARC,Direct,None,5910.0,0,0,1
+Chitwan,10,3,1,3,SAARC,Direct,None,5120.0,0,0,0
+Kathmandu,4,0,1,1,Domestic,Walk-in,None,5390.0,0,0,0
+Pokhara,3,1,2,2,Domestic,Trekking agency,Full,6520.0,0,0,0
+Chitwan,11,112,1,1,Domestic,Trekking agency,None,7050.0,0,0,0
+Pokhara,10,46,3,6,Domestic,Online agency,None,6870.0,0,1,1
+Kathmandu,9,16,1,1,International,Trekking agency,Full,6050.0,0,0,0
+Pokhara,5,74,2,1,SAARC,Trekking agency,None,3330.0,1,0,0
+Pokhara,1,6,3,1,SAARC,Online agency,Partial,3430.0,0,0,0
+Pokhara,7,4,1,1,International,Online agency,None,2180.0,0,0,1
+Kathmandu,11,0,3,1,SAARC,Walk-in,Full,4050.0,0,1,0
+Kathmandu,11,76,4,1,SAARC,Online agency,None,2810.0,0,0,1
+Chitwan,5,8,1,2,International,Trekking agency,None,11950.0,0,0,0
+Chitwan,12,31,2,1,Domestic,Online agency,None,7930.0,0,0,0
+Kathmandu,10,0,4,2,Domestic,Walk-in,None,4330.0,0,0,0
+Chitwan,11,39,1,2,SAARC,Direct,None,7970.0,0,0,0
+Pokhara,10,6,1,1,Domestic,Online agency,None,12480.0,0,0,1
+Kathmandu,10,0,1,4,Domestic,Walk-in,Full,7010.0,0,0,0
+Chitwan,12,36,3,2,International,Online agency,Partial,6720.0,0,0,0
+Chitwan,10,63,3,2,Domestic,Direct,None,3870.0,1,1,0
+Pokhara,8,34,3,1,SAARC,Online agency,None,7780.0,0,0,1
+Pokhara,7,1,1,1,International,Online agency,None,3990.0,0,1,0
+Pokhara,4,2,1,2,Domestic,Online agency,None,6840.0,1,0,0
+Kathmandu,2,18,1,2,SAARC,Direct,None,5240.0,0,0,0
+Pokhara,11,107,2,2,SAARC,Direct,None,6240.0,1,0,0
+Kathmandu,9,2,2,2,International,Direct,None,3140.0,0,1,0
+Kathmandu,11,37,1,2,International,Online agency,Partial,10530.0,0,0,0
+Pokhara,12,10,1,2,SAARC,Trekking agency,None,3960.0,1,0,0
+Lumbini,4,22,4,1,Domestic,Trekking agency,None,4170.0,0,0,0
+Pokhara,10,59,3,2,International,Online agency,Partial,2880.0,0,0,1
+Kathmandu,10,118,1,2,International,Online agency,None,4390.0,1,1,0
+Chitwan,8,23,4,1,SAARC,Direct,Partial,4040.0,0,0,1
+Namche,2,24,3,1,SAARC,Online agency,None,16040.0,1,0,1
+Chitwan,10,2,2,1,Domestic,Trekking agency,Partial,2110.0,0,0,0
+Kathmandu,12,29,3,1,SAARC,Online agency,None,3010.0,0,0,1
+Lumbini,9,98,1,1,Domestic,Direct,None,5800.0,0,0,1
+Pokhara,5,0,1,3,Domestic,Walk-in,Full,4030.0,0,0,0
+Chitwan,2,109,1,3,Domestic,Trekking agency,Partial,3910.0,1,1,0
+Pokhara,3,92,2,1,Domestic,Online agency,None,2150.0,0,1,1
+Chitwan,3,116,1,1,International,Trekking agency,None,12400.0,0,1,1
+Kathmandu,11,67,2,2,International,Direct,Partial,3050.0,1,0,0
+Pokhara,12,18,1,2,SAARC,Trekking agency,None,4670.0,1,0,1
+Pokhara,12,26,1,2,Domestic,Direct,Partial,8020.0,1,0,0
+Pokhara,11,239,2,3,SAARC,Online agency,Partial,4300.0,0,0,1
+Kathmandu,3,7,1,1,International,Online agency,None,8770.0,0,0,0
+Pokhara,3,48,1,1,Domestic,Online agency,Full,5300.0,0,0,0
+Pokhara,10,6,2,1,Domestic,Direct,Partial,5910.0,0,0,0
+Pokhara,1,39,2,1,International,Trekking agency,None,3090.0,0,0,0
+Pokhara,10,70,5,3,Domestic,Trekking agency,Partial,4490.0,0,0,0
+Chitwan,1,68,2,3,Domestic,Direct,Partial,3580.0,0,0,0
+Kathmandu,3,81,1,2,Domestic,Online agency,Full,2870.0,1,0,0
+Kathmandu,3,24,2,2,SAARC,Direct,None,1330.0,0,0,0
+Pokhara,4,0,3,1,Domestic,Walk-in,Partial,10940.0,0,0,0
+Namche,10,18,2,1,Domestic,Direct,Full,3550.0,0,0,0
+Kathmandu,4,1,3,2,International,Online agency,None,8710.0,0,0,0
+Pokhara,10,27,4,1,Domestic,Direct,None,1910.0,0,0,0
+Pokhara,11,13,1,1,International,Trekking agency,None,6410.0,1,0,0
+Chitwan,3,96,4,3,Domestic,Trekking agency,None,3710.0,0,1,1
+Pokhara,4,15,3,2,Domestic,Online agency,None,5430.0,0,0,1
+Kathmandu,11,55,2,1,SAARC,Trekking agency,None,4400.0,0,0,1
+Kathmandu,3,23,2,2,International,Trekking agency,Full,8880.0,0,1,0
+Pokhara,4,22,4,1,SAARC,Online agency,Full,8620.0,0,0,0
+Pokhara,3,56,1,3,SAARC,Trekking agency,Full,3720.0,0,0,0
+Kathmandu,10,99,3,4,Domestic,Online agency,None,10890.0,0,0,0
+Kathmandu,11,6,1,2,International,Trekking agency,Partial,3820.0,0,0,0
+Pokhara,4,52,3,3,Domestic,Trekking agency,None,3060.0,0,0,1
+Pokhara,11,15,2,1,International,Trekking agency,None,3550.0,0,1,0
+Pokhara,5,20,2,3,SAARC,Online agency,Partial,2570.0,0,0,0
+Chitwan,6,87,5,1,Domestic,Trekking agency,None,6710.0,0,0,1
+Kathmandu,6,0,1,1,Domestic,Trekking agency,Partial,10280.0,0,0,0
+Chitwan,9,49,3,3,Domestic,Online agency,None,2800.0,0,0,1
+Chitwan,11,4,2,2,SAARC,Online agency,None,6980.0,0,0,0
+Kathmandu,3,100,3,1,International,Trekking agency,None,1480.0,0,0,0
+Kathmandu,10,18,1,2,Domestic,Online agency,Full,4700.0,0,0,1
+Kathmandu,10,59,1,1,SAARC,Trekking agency,None,7930.0,0,0,0
+Chitwan,10,8,4,1,International,Direct,None,2380.0,0,0,0
+Kathmandu,7,6,6,3,International,Trekking agency,None,3890.0,0,0,0
+Namche,10,0,1,2,Domestic,Walk-in,None,7290.0,0,0,0
+Chitwan,4,4,2,1,Domestic,Online agency,None,4850.0,0,0,1
+Kathmandu,4,37,1,1,Domestic,Direct,None,2460.0,0,0,0
+Pokhara,1,15,1,2,Domestic,Trekking agency,Full,7060.0,0,0,0
+Kathmandu,10,16,6,1,International,Trekking agency,Full,5910.0,0,0,0
+Kathmandu,4,19,1,2,Domestic,Online agency,Full,4750.0,1,0,0
+Kathmandu,3,41,2,5,Domestic,Online agency,None,3220.0,0,0,0
+Kathmandu,12,65,1,3,Domestic,Online agency,None,4940.0,0,0,0
+Chitwan,4,29,1,3,SAARC,Online agency,None,4180.0,0,0,0
+Chitwan,3,26,1,1,International,Online agency,Partial,9870.0,0,0,1
+Kathmandu,12,14,1,2,SAARC,Trekking agency,Partial,2060.0,0,0,0
+Kathmandu,10,23,5,1,International,Direct,Full,4850.0,1,0,0
+Kathmandu,2,23,2,1,SAARC,Trekking agency,Partial,6440.0,0,0,0
+Kathmandu,6,70,1,4,Domestic,Direct,Full,4870.0,0,0,1
+Chitwan,9,17,3,2,International,Online agency,Full,3340.0,1,1,0
+Namche,4,83,1,1,SAARC,Online agency,Partial,3310.0,0,0,1
+Kathmandu,12,0,1,2,International,Walk-in,Partial,4110.0,0,2,0
+Lumbini,1,3,4,1,Domestic,Online agency,Partial,4420.0,0,0,1
+Lumbini,10,65,2,1,SAARC,Direct,Full,6820.0,0,0,0
+Kathmandu,10,0,3,1,Domestic,Trekking agency,None,4030.0,0,0,0
+Chitwan,6,109,2,1,SAARC,Trekking agency,None,2830.0,0,0,0
+Chitwan,3,3,4,1,SAARC,Direct,Full,6340.0,0,1,0
+Kathmandu,4,0,1,1,International,Walk-in,Full,5050.0,1,0,0
+Kathmandu,6,50,2,2,Domestic,Trekking agency,None,6420.0,1,0,0
+Pokhara,4,4,1,3,SAARC,Direct,Partial,5780.0,0,1,1
+Namche,2,8,2,3,International,Online agency,Partial,1440.0,0,0,0
+Kathmandu,12,8,2,2,International,Trekking agency,None,3460.0,0,0,1
+Chitwan,3,54,1,1,Domestic,Trekking agency,Full,5020.0,0,0,1
+Chitwan,10,0,1,2,SAARC,Walk-in,None,5940.0,0,0,0
+Kathmandu,3,10,2,1,International,Online agency,Full,3420.0,0,0,0
+Chitwan,10,26,4,3,Domestic,Trekking agency,None,6010.0,0,1,0
+Kathmandu,11,44,4,1,Domestic,Online agency,Full,6910.0,0,0,1
+Namche,11,16,1,1,Domestic,Direct,None,8100.0,0,0,0
+Pokhara,11,3,2,2,SAARC,Trekking agency,None,9440.0,0,0,0
+Kathmandu,11,76,4,1,SAARC,Direct,None,13720.0,0,0,0
+Kathmandu,10,35,2,1,Domestic,Online agency,Partial,3950.0,0,0,0
+Kathmandu,11,60,4,1,International,Online agency,Partial,8110.0,0,0,0
+Kathmandu,10,59,1,1,International,Online agency,Partial,5320.0,0,0,0
+Kathmandu,10,36,2,2,SAARC,Trekking agency,None,7650.0,0,0,0
+Chitwan,4,33,2,3,Domestic,Online agency,Partial,2510.0,0,0,0
+Pokhara,4,123,4,1,International,Trekking agency,None,8700.0,0,0,1
+Kathmandu,12,14,2,1,SAARC,Online agency,Partial,2030.0,0,0,0
+Kathmandu,10,87,2,1,Domestic,Online agency,None,2230.0,0,0,1
+Kathmandu,1,1,2,1,Domestic,Trekking agency,Full,3470.0,0,0,0
+Pokhara,7,6,2,1,Domestic,Online agency,Partial,5130.0,0,0,0
+Pokhara,12,0,1,5,SAARC,Walk-in,Partial,3570.0,0,0,0
+Lumbini,10,3,3,2,Domestic,Direct,Partial,5550.0,0,0,0
+Chitwan,2,40,2,2,Domestic,Online agency,None,5130.0,0,0,0
+Kathmandu,11,18,2,1,Domestic,Direct,None,3140.0,0,0,0
+Pokhara,2,27,2,1,International,Trekking agency,Full,2690.0,0,0,0
+Chitwan,3,17,1,2,International,Trekking agency,None,4830.0,1,0,0
+Kathmandu,3,8,1,3,International,Online agency,None,12960.0,0,0,1
+Chitwan,12,24,2,1,Domestic,Online agency,None,2600.0,0,0,1
+Pokhara,12,59,4,2,Domestic,Trekking agency,None,4000.0,0,1,1
+Pokhara,11,18,1,1,Domestic,Direct,None,2010.0,0,0,1
+Kathmandu,12,0,4,1,International,Walk-in,Full,12200.0,0,0,0
+Chitwan,1,4,3,1,SAARC,Direct,Full,8840.0,0,0,0
+Pokhara,3,28,2,5,International,Trekking agency,None,3410.0,0,0,0
+Pokhara,3,45,4,2,International,Trekking agency,None,8020.0,0,1,1
+Pokhara,9,46,3,1,Domestic,Trekking agency,None,4460.0,0,0,1
+Kathmandu,11,89,1,2,SAARC,Online agency,Full,4040.0,0,1,0
+Chitwan,3,2,1,3,International,Direct,None,10670.0,0,1,0
+Chitwan,10,87,2,2,International,Online agency,Partial,5080.0,0,0,1
+Kathmandu,3,0,1,2,International,Walk-in,None,2610.0,0,0,0
+Pokhara,4,0,3,4,Domestic,Walk-in,Partial,2490.0,0,0,0
+Lumbini,9,4,2,1,SAARC,Trekking agency,None,2540.0,0,1,1
+Chitwan,1,32,1,4,International,Online agency,Partial,4550.0,0,0,0
+Namche,2,32,1,3,Domestic,Online agency,None,3130.0,0,0,1
+Kathmandu,10,34,4,4,SAARC,Online agency,Partial,3940.0,0,0,1
+Chitwan,11,46,1,3,International,Trekking agency,Partial,7480.0,0,0,0
+Kathmandu,10,164,5,2,Domestic,Online agency,None,2250.0,0,0,1
+Pokhara,10,49,2,1,SAARC,Trekking agency,Partial,7030.0,0,0,0
+Kathmandu,5,0,1,3,Domestic,Walk-in,Partial,6430.0,0,0,0
+Namche,7,0,1,3,International,Trekking agency,Partial,4250.0,1,0,0
+Pokhara,4,57,2,1,International,Trekking agency,None,4020.0,1,0,0
+Kathmandu,11,16,1,3,Domestic,Direct,Partial,1540.0,0,0,0
+Chitwan,1,117,1,1,International,Trekking agency,Full,4380.0,0,0,0
+Pokhara,3,13,1,2,SAARC,Direct,Partial,9830.0,0,0,0
+Pokhara,10,123,1,1,SAARC,Trekking agency,None,5230.0,0,0,0
+Chitwan,3,95,4,2,Domestic,Online agency,Partial,2560.0,0,0,1
+Namche,11,161,4,2,SAARC,Online agency,None,2980.0,0,0,1
+Chitwan,2,98,1,1,SAARC,Trekking agency,None,2600.0,0,0,0
+Pokhara,2,66,1,2,SAARC,Online agency,None,1990.0,1,0,1
+Kathmandu,8,20,2,3,Domestic,Online agency,None,2270.0,0,1,1
+Kathmandu,8,0,1,3,International,Walk-in,None,2470.0,0,0,0
+Chitwan,11,13,3,1,Domestic,Online agency,None,5440.0,0,0,0
+Pokhara,10,3,2,1,International,Trekking agency,None,6110.0,0,0,0
+Chitwan,1,3,4,2,Domestic,Trekking agency,Full,2480.0,0,0,0
+Kathmandu,12,15,3,1,International,Direct,Full,2100.0,0,0,0
+Chitwan,12,71,4,2,Domestic,Online agency,None,8600.0,0,0,1
+Kathmandu,9,1,1,5,SAARC,Direct,None,3930.0,0,0,0
+Pokhara,10,7,3,3,Domestic,Online agency,None,3850.0,0,1,0
+Pokhara,7,44,1,1,SAARC,Direct,None,5930.0,0,0,1
+Pokhara,3,1,1,1,Domestic,Trekking agency,None,1720.0,0,0,0
+Kathmandu,5,98,1,6,Domestic,Trekking agency,Partial,2680.0,0,0,0
+Pokhara,10,53,1,2,International,Online agency,None,5030.0,0,0,0
+Chitwan,12,33,3,2,SAARC,Trekking agency,None,4780.0,0,0,0
+Kathmandu,6,53,1,1,Domestic,Trekking agency,Full,4610.0,0,0,1
+Kathmandu,10,3,1,1,Domestic,Trekking agency,None,3490.0,0,0,0
+Kathmandu,10,113,1,4,SAARC,Direct,Partial,2450.0,0,1,0
+Chitwan,12,61,1,3,Domestic,Online agency,None,7440.0,1,0,0
+Namche,1,0,3,2,SAARC,Direct,Partial,2610.0,0,0,0
+Pokhara,3,0,2,4,Domestic,Online agency,None,4770.0,0,0,0
+Kathmandu,4,2,3,1,Domestic,Direct,Full,3020.0,0,0,0
+Pokhara,5,0,4,3,Domestic,Walk-in,None,3810.0,0,0,0
+Pokhara,6,0,2,3,SAARC,Walk-in,Partial,1960.0,0,0,0
+Pokhara,11,21,2,3,SAARC,Trekking agency,None,5510.0,1,0,0
+Kathmandu,8,0,1,1,Domestic,Walk-in,None,3470.0,0,0,1
+Pokhara,11,27,3,1,International,Direct,None,2260.0,0,0,1
+Chitwan,9,63,1,4,SAARC,Online agency,None,10350.0,1,0,0
+Kathmandu,12,53,1,1,SAARC,Online agency,None,2280.0,0,0,0
+Chitwan,7,6,3,1,International,Direct,Partial,3450.0,0,0,0
+Pokhara,3,43,1,2,Domestic,Direct,Partial,4100.0,0,0,1
+Pokhara,8,26,1,1,Domestic,Trekking agency,None,3960.0,0,0,0
+Lumbini,2,95,2,1,Domestic,Direct,Partial,8420.0,1,0,0
+Kathmandu,12,31,5,1,SAARC,Online agency,Full,3090.0,0,0,0
+Kathmandu,9,5,5,1,Domestic,Online agency,Full,4780.0,0,1,0
+Pokhara,4,3,2,2,Domestic,Online agency,None,5350.0,0,0,0
+Kathmandu,2,102,4,1,SAARC,Direct,Partial,6180.0,0,0,1
+Chitwan,9,0,1,1,Domestic,Walk-in,Partial,3210.0,0,0,0
+Pokhara,10,19,2,2,International,Trekking agency,None,6960.0,0,0,0
+Chitwan,3,2,2,3,Domestic,Online agency,None,2730.0,0,0,0
+Pokhara,9,113,1,1,SAARC,Online agency,Partial,3080.0,0,0,1
+Namche,1,100,2,1,Domestic,Trekking agency,Partial,2520.0,0,0,0
+Pokhara,4,164,2,1,Domestic,Online agency,None,5700.0,0,0,1
+Pokhara,7,58,1,2,SAARC,Direct,Full,3340.0,0,1,1
+Pokhara,10,125,6,1,International,Trekking agency,None,2350.0,0,0,1
+Namche,4,41,1,3,International,Online agency,None,4470.0,0,0,0
+Pokhara,10,17,1,4,SAARC,Trekking agency,None,4490.0,0,0,0
+Lumbini,4,67,6,5,International,Trekking agency,None,4660.0,0,0,1
+Pokhara,10,18,1,4,Domestic,Trekking agency,None,3790.0,1,0,0
+Chitwan,9,4,3,1,SAARC,Direct,Full,7030.0,0,0,0
+Pokhara,10,61,1,2,SAARC,Online agency,Partial,6590.0,0,0,1
+Kathmandu,3,25,5,4,Domestic,Direct,Partial,5560.0,0,0,0
+Chitwan,11,7,1,1,Domestic,Online agency,None,3590.0,0,0,0
+Kathmandu,4,330,2,1,Domestic,Trekking agency,None,7660.0,0,0,1
+Chitwan,3,3,2,1,SAARC,Online agency,None,3860.0,0,0,0
+Pokhara,9,75,1,1,Domestic,Online agency,Partial,3350.0,0,0,0
+Kathmandu,9,12,4,1,SAARC,Online agency,None,3800.0,0,0,0
+Kathmandu,1,11,2,2,Domestic,Trekking agency,None,4290.0,0,0,0
+Lumbini,7,22,1,1,Domestic,Direct,None,2640.0,0,0,1
+Kathmandu,11,108,1,1,SAARC,Online agency,None,3620.0,0,0,0
+Chitwan,7,44,1,4,International,Online agency,None,4180.0,1,1,1
+Kathmandu,9,37,2,3,SAARC,Direct,None,3960.0,0,0,1
+Chitwan,8,75,1,1,International,Online agency,Partial,4250.0,0,1,1
+Lumbini,9,27,1,2,Domestic,Direct,Full,2400.0,1,0,0
+Kathmandu,11,5,1,2,International,Online agency,Partial,4550.0,0,0,0
+Pokhara,7,98,3,1,SAARC,Direct,None,3600.0,0,0,1
+Kathmandu,5,51,1,1,SAARC,Online agency,None,3980.0,1,0,1
+Chitwan,1,133,1,2,International,Online agency,Partial,6430.0,0,0,0
+Kathmandu,3,146,2,2,Domestic,Direct,None,4760.0,0,0,0
+Chitwan,12,65,3,3,Domestic,Trekking agency,Partial,3300.0,0,0,0
+Chitwan,4,1,4,2,SAARC,Online agency,Full,5200.0,1,0,0
+Namche,10,26,1,2,Domestic,Direct,None,2820.0,0,0,0
+Pokhara,4,0,1,2,Domestic,Walk-in,Full,4500.0,0,0,0
+Kathmandu,10,56,2,2,SAARC,Direct,None,5530.0,1,0,1
+Kathmandu,11,18,1,1,International,Online agency,None,3840.0,0,1,1
+Pokhara,2,0,3,1,International,Walk-in,Full,6660.0,0,0,0
+Pokhara,1,2,1,1,SAARC,Direct,None,7910.0,0,0,0
+Chitwan,12,53,1,1,SAARC,Online agency,Full,3020.0,0,0,0
+Lumbini,11,12,3,3,Domestic,Online agency,None,8950.0,0,0,1
+Kathmandu,10,0,4,1,SAARC,Walk-in,None,7850.0,0,0,0
+Lumbini,11,35,1,2,International,Online agency,None,7950.0,0,0,1
+Kathmandu,2,111,1,5,Domestic,Online agency,None,7780.0,0,0,1
+Kathmandu,12,48,5,1,Domestic,Online agency,None,6760.0,0,0,1
+Kathmandu,12,6,3,1,International,Online agency,Full,2730.0,0,0,0
+Lumbini,8,129,2,4,International,Online agency,Partial,8550.0,0,0,1
+Chitwan,11,283,4,4,SAARC,Trekking agency,None,5990.0,0,0,1
+Pokhara,9,51,6,1,Domestic,Trekking agency,Full,1900.0,0,0,0
+Pokhara,9,33,2,3,SAARC,Trekking agency,None,3040.0,0,0,1
+Lumbini,4,87,1,1,International,Online agency,Partial,2550.0,0,0,0
+Chitwan,10,0,1,2,Domestic,Walk-in,None,2660.0,0,0,0
+Namche,4,2,1,4,SAARC,Trekking agency,Partial,4680.0,0,1,0
+Chitwan,1,25,1,2,Domestic,Online agency,None,3650.0,0,0,1
+Pokhara,11,89,2,3,International,Direct,None,6600.0,0,0,1
+Pokhara,4,5,2,1,International,Trekking agency,None,2960.0,0,0,0
+Pokhara,10,83,2,1,SAARC,Direct,None,5150.0,0,0,0
+Chitwan,11,97,6,3,SAARC,Online agency,Partial,4390.0,0,0,0
+Chitwan,12,171,1,1,International,Online agency,Partial,7120.0,0,0,0
+Kathmandu,5,47,6,4,Domestic,Trekking agency,None,8040.0,1,0,0
+Kathmandu,9,6,1,1,International,Trekking agency,None,2970.0,0,0,0
+Pokhara,10,28,1,4,International,Online agency,Partial,5560.0,0,0,1
+Namche,10,30,1,2,Domestic,Direct,Full,9550.0,0,0,0
+Pokhara,10,30,1,1,SAARC,Online agency,Full,9280.0,0,0,0
+Chitwan,4,24,1,4,SAARC,Direct,Partial,2360.0,0,0,0
+Kathmandu,3,40,1,2,SAARC,Trekking agency,None,3790.0,0,0,0
+Kathmandu,11,111,2,3,SAARC,Online agency,Full,3860.0,0,0,0
+Chitwan,12,18,3,1,Domestic,Direct,None,4260.0,0,0,0
+Chitwan,2,20,1,1,Domestic,Trekking agency,None,5900.0,0,1,0
+Kathmandu,11,79,5,5,International,Direct,Partial,4740.0,0,0,0
+Lumbini,9,40,5,1,SAARC,Direct,None,3610.0,1,0,0
+Kathmandu,3,86,3,2,SAARC,Online agency,Partial,11220.0,0,0,0
+Kathmandu,3,33,1,5,Domestic,Online agency,None,2050.0,0,0,0
+Namche,5,0,1,2,Domestic,Walk-in,Partial,5960.0,0,0,0
+Pokhara,2,0,2,2,SAARC,Walk-in,None,3200.0,0,0,0
+Kathmandu,10,27,2,1,International,Trekking agency,Partial,4650.0,0,0,0
+Pokhara,10,90,4,3,SAARC,Direct,Partial,8130.0,1,0,0
+Kathmandu,10,5,1,1,International,Direct,None,4730.0,0,0,1
+Pokhara,10,18,1,3,International,Direct,None,3290.0,0,0,0
+Lumbini,10,18,3,4,SAARC,Direct,Full,12430.0,0,0,0
+Chitwan,8,43,3,1,International,Online agency,Full,3280.0,1,0,0
+Kathmandu,1,92,3,1,SAARC,Online agency,None,6510.0,0,0,1
+Kathmandu,10,56,3,3,International,Direct,Partial,2570.0,0,0,1
+Kathmandu,10,30,3,1,Domestic,Direct,None,5030.0,0,0,0
+Pokhara,9,24,5,6,Domestic,Trekking agency,Full,7960.0,0,0,0
+Namche,10,27,2,3,SAARC,Online agency,None,2350.0,0,0,1
+Pokhara,5,75,1,4,Domestic,Trekking agency,Full,4020.0,0,0,0
+Kathmandu,3,1,1,4,International,Direct,None,2980.0,0,0,1
+Pokhara,11,31,2,1,International,Trekking agency,None,6570.0,0,0,0
+Pokhara,3,0,3,8,International,Walk-in,None,3110.0,1,0,0
+Kathmandu,5,51,1,2,Domestic,Online agency,None,3590.0,0,0,0
+Kathmandu,10,10,1,1,Domestic,Direct,Partial,3820.0,0,0,0
+Namche,3,41,4,2,SAARC,Trekking agency,Partial,2280.0,0,0,0
+Lumbini,4,33,3,2,International,Online agency,None,10500.0,1,1,0
+Kathmandu,11,6,2,1,Domestic,Direct,Partial,2990.0,0,0,0
+Pokhara,9,158,1,2,Domestic,Online agency,Partial,11420.0,0,0,0
+Chitwan,10,25,2,4,SAARC,Direct,Partial,10220.0,0,0,0
+Kathmandu,10,7,1,2,Domestic,Trekking agency,Full,1650.0,0,1,0
+Kathmandu,9,20,1,1,International,Trekking agency,None,9670.0,0,1,1
+Pokhara,3,68,4,1,SAARC,Direct,Partial,13760.0,0,0,1
+Pokhara,11,36,1,3,International,Online agency,None,3390.0,0,0,1
+Kathmandu,10,25,4,1,International,Direct,None,3120.0,0,1,0
+Pokhara,10,62,3,1,Domestic,Direct,None,3540.0,0,1,1
+Kathmandu,11,19,5,4,Domestic,Online agency,None,9440.0,0,0,0
+Pokhara,5,24,1,1,Domestic,Trekking agency,None,5330.0,0,0,1
+Pokhara,3,94,5,2,International,Trekking agency,None,3880.0,0,1,1
+Lumbini,9,123,4,1,Domestic,Trekking agency,None,1860.0,0,1,0
+Kathmandu,4,62,1,2,SAARC,Trekking agency,None,2980.0,0,0,0
+Pokhara,11,53,1,3,Domestic,Direct,Full,3950.0,0,0,0
+Pokhara,2,15,2,4,Domestic,Direct,Partial,3170.0,0,0,0
+Pokhara,3,32,2,3,Domestic,Online agency,Partial,4400.0,0,0,0
+Kathmandu,10,32,1,2,Domestic,Online agency,Partial,1560.0,0,1,1
+Lumbini,6,75,5,1,SAARC,Online agency,Partial,8770.0,0,0,1
+Kathmandu,4,49,1,1,Domestic,Direct,Partial,4020.0,0,0,0
+Namche,10,47,1,3,International,Trekking agency,None,12990.0,0,0,0
+Lumbini,10,35,1,1,International,Online agency,None,4260.0,0,0,1
+Kathmandu,11,30,1,1,Domestic,Trekking agency,None,5530.0,0,1,1
+Namche,4,22,1,3,SAARC,Online agency,Partial,1810.0,0,0,0
+Pokhara,12,16,1,3,International,Online agency,Partial,2890.0,0,0,0
+Pokhara,3,55,3,4,Domestic,Online agency,None,5450.0,0,0,1
+Pokhara,11,39,4,1,SAARC,Online agency,Full,1460.0,0,0,0
+Lumbini,4,11,4,1,International,Online agency,None,4570.0,0,0,1
+Namche,3,70,3,1,Domestic,Online agency,Partial,1910.0,0,0,0
+Lumbini,7,37,2,2,Domestic,Online agency,Full,4380.0,0,0,0
+Lumbini,8,6,1,4,SAARC,Direct,None,5360.0,0,0,0
+Kathmandu,9,18,3,1,International,Trekking agency,None,1350.0,0,0,0
+Pokhara,2,86,4,1,International,Direct,None,1650.0,1,0,0
+Kathmandu,4,29,3,2,Domestic,Online agency,Full,3460.0,0,0,0
+Lumbini,10,7,5,2,Domestic,Direct,None,7230.0,0,0,0
+Lumbini,2,22,1,1,International,Trekking agency,None,2150.0,0,0,0
+Pokhara,3,56,1,3,Domestic,Direct,Partial,4600.0,0,1,1
+Kathmandu,4,76,2,3,International,Online agency,Full,3740.0,0,0,1
+Kathmandu,4,33,4,3,SAARC,Online agency,None,1960.0,0,0,0
+Pokhara,10,90,4,3,Domestic,Trekking agency,None,10550.0,0,0,0
+Chitwan,10,138,1,3,SAARC,Trekking agency,None,9770.0,0,0,0
+Pokhara,11,52,4,1,SAARC,Online agency,Partial,1640.0,0,0,0
+Pokhara,8,0,2,2,Domestic,Online agency,Partial,4550.0,0,1,0
+Kathmandu,11,10,2,1,International,Online agency,None,7180.0,0,0,0
+Kathmandu,9,10,2,1,International,Direct,None,1200.0,0,0,0
+Kathmandu,10,0,4,3,Domestic,Walk-in,Partial,8550.0,0,0,0
+Pokhara,10,13,5,3,SAARC,Online agency,None,8300.0,1,0,0
+Chitwan,11,10,1,3,International,Online agency,None,4690.0,1,0,1
+Namche,4,49,1,2,Domestic,Online agency,Full,3110.0,0,0,0
+Pokhara,3,33,3,1,Domestic,Direct,Partial,3950.0,0,0,1
+Namche,5,54,2,2,SAARC,Online agency,None,6480.0,0,0,0
+Kathmandu,10,30,2,2,SAARC,Online agency,Partial,2270.0,0,0,0
+Kathmandu,4,31,1,5,SAARC,Online agency,None,4380.0,0,0,0
+Namche,3,35,1,6,SAARC,Direct,None,10930.0,0,0,0
+Pokhara,12,57,1,1,SAARC,Online agency,Partial,4070.0,0,0,0
+Kathmandu,3,0,3,5,SAARC,Walk-in,None,5430.0,0,0,0
+Namche,3,23,1,1,International,Online agency,Partial,8350.0,0,0,0
+Namche,4,36,4,1,SAARC,Trekking agency,Partial,3530.0,0,0,0
+Kathmandu,3,13,3,4,Domestic,Trekking agency,None,8630.0,0,0,0
+Namche,12,5,2,4,International,Trekking agency,Partial,3200.0,0,1,0
+Lumbini,3,15,1,1,Domestic,Online agency,None,14770.0,1,0,0
+Pokhara,2,20,2,1,Domestic,Online agency,Partial,9340.0,0,0,0
+Pokhara,8,4,1,4,SAARC,Trekking agency,None,4840.0,0,0,0
+Kathmandu,1,84,2,3,International,Online agency,Full,7090.0,0,0,0
+Pokhara,9,85,4,5,SAARC,Trekking agency,Partial,3500.0,0,0,0
+Pokhara,3,88,1,2,International,Trekking agency,Partial,6600.0,0,0,0
+Pokhara,3,70,2,1,Domestic,Trekking agency,Partial,2860.0,0,0,0
+Namche,3,6,1,2,Domestic,Trekking agency,None,7130.0,0,0,0
+Chitwan,11,85,4,1,Domestic,Direct,Full,2730.0,1,0,0
+Chitwan,8,30,2,3,Domestic,Trekking agency,None,2840.0,0,1,1
+Namche,5,4,1,1,Domestic,Direct,Full,1790.0,0,0,0
+Chitwan,10,48,1,1,International,Trekking agency,Partial,4100.0,0,0,0
+Lumbini,3,95,3,1,Domestic,Online agency,Partial,3590.0,0,0,0
+Kathmandu,2,164,6,1,Domestic,Trekking agency,Full,6180.0,0,1,0
+Kathmandu,3,1,1,1,SAARC,Direct,None,3480.0,0,0,0
+Pokhara,11,57,1,1,International,Trekking agency,Full,5330.0,1,0,0
+Pokhara,12,123,1,3,International,Trekking agency,None,7170.0,0,0,1
+Namche,12,62,1,1,Domestic,Direct,Partial,11840.0,0,1,0
+Lumbini,3,26,2,4,International,Online agency,None,6310.0,0,0,1
+Chitwan,10,1,3,1,Domestic,Trekking agency,Full,1200.0,0,0,0
+Kathmandu,10,19,4,1,International,Online agency,None,3850.0,0,0,1
+Kathmandu,9,75,2,3,International,Trekking agency,Partial,5170.0,0,0,0
+Pokhara,2,115,2,1,Domestic,Direct,None,3500.0,0,0,1
+Lumbini,5,42,2,2,SAARC,Trekking agency,Partial,7340.0,0,0,0
+Kathmandu,7,0,3,3,Domestic,Walk-in,Partial,5860.0,0,0,0
+Namche,1,100,2,1,SAARC,Direct,None,2550.0,0,0,1
+Kathmandu,11,181,1,2,International,Trekking agency,Full,4090.0,0,0,0
+Pokhara,4,13,3,1,SAARC,Direct,None,4290.0,0,0,0
+Kathmandu,3,20,3,3,International,Trekking agency,Full,8610.0,1,1,0
+Kathmandu,11,49,3,1,Domestic,Direct,Partial,12150.0,0,0,1
+Pokhara,11,25,1,5,International,Online agency,None,3010.0,0,0,1
+Lumbini,12,34,4,5,International,Direct,None,3290.0,1,0,0
+Kathmandu,11,10,1,1,SAARC,Trekking agency,None,3100.0,0,0,0
+Chitwan,12,59,2,1,Domestic,Online agency,None,3620.0,0,1,1
+Kathmandu,12,0,2,2,Domestic,Walk-in,None,3340.0,0,0,0
+Pokhara,10,0,2,2,Domestic,Walk-in,None,4730.0,1,0,0
+Chitwan,11,3,2,3,International,Trekking agency,Full,3690.0,1,0,0
+Chitwan,2,0,1,2,International,Walk-in,Full,2120.0,0,0,0
+Pokhara,7,26,1,1,Domestic,Direct,None,3140.0,0,0,0
+Kathmandu,10,70,3,2,International,Online agency,None,2590.0,0,0,0
+Kathmandu,4,12,1,2,International,Direct,None,2770.0,0,0,0
+Kathmandu,10,10,2,1,SAARC,Direct,None,4400.0,0,1,1
+Kathmandu,4,28,1,2,International,Online agency,Partial,1910.0,0,0,0
+Kathmandu,2,1,1,2,International,Direct,Partial,3240.0,0,0,0
+Kathmandu,10,65,5,4,Domestic,Online agency,Full,4470.0,0,0,0
+Pokhara,8,7,5,3,Domestic,Online agency,Full,3190.0,0,0,0
+Kathmandu,10,106,3,5,Domestic,Online agency,Full,10580.0,0,0,0
+Chitwan,10,27,2,5,Domestic,Direct,Full,9890.0,0,0,0
+Kathmandu,11,4,1,4,Domestic,Online agency,Partial,10000.0,0,0,1
+Chitwan,2,12,1,4,International,Trekking agency,None,5030.0,0,1,0
+Kathmandu,8,117,2,1,Domestic,Direct,Partial,4400.0,0,0,1
+Kathmandu,3,31,3,4,International,Online agency,Partial,9280.0,0,0,0
+Pokhara,2,0,1,4,International,Online agency,None,5560.0,0,0,0
+Chitwan,9,27,3,3,SAARC,Trekking agency,None,3490.0,0,0,0
+Pokhara,4,19,1,3,International,Online agency,Full,6630.0,0,0,0
+Chitwan,3,31,3,3,International,Online agency,Full,5960.0,1,0,0
+Kathmandu,9,111,2,2,Domestic,Direct,Partial,8100.0,0,0,1
+Kathmandu,2,24,3,1,SAARC,Online agency,Partial,7340.0,0,0,0
+Chitwan,10,57,1,3,SAARC,Trekking agency,Partial,3210.0,0,0,0
+Chitwan,12,45,1,1,Domestic,Trekking agency,None,2540.0,1,0,0
+Kathmandu,11,71,4,3,SAARC,Online agency,None,1710.0,1,0,0
+Chitwan,2,46,2,3,International,Trekking agency,None,1680.0,0,0,1
+Lumbini,2,90,1,3,Domestic,Online agency,None,5000.0,0,0,1
+Lumbini,3,3,4,1,International,Trekking agency,None,5790.0,1,0,0
+Kathmandu,10,19,1,6,International,Trekking agency,None,4420.0,0,0,0
+Lumbini,11,10,2,1,International,Trekking agency,None,5520.0,0,0,1
+Lumbini,9,0,1,1,SAARC,Walk-in,Partial,6710.0,0,1,0
+Pokhara,5,20,1,1,Domestic,Direct,None,3930.0,0,0,1
+Kathmandu,11,47,1,1,SAARC,Trekking agency,Partial,2370.0,0,0,0
+Kathmandu,12,39,1,2,Domestic,Online agency,None,6340.0,0,0,0
+Pokhara,9,14,4,2,SAARC,Direct,None,4280.0,0,0,1
+Kathmandu,9,201,3,3,International,Online agency,None,7930.0,0,0,1
+Lumbini,4,14,4,3,International,Trekking agency,None,7640.0,0,0,0
+Namche,5,9,3,4,Domestic,Direct,Partial,4380.0,0,0,0
+Chitwan,5,51,2,2,SAARC,Direct,Partial,11660.0,0,0,0
+Pokhara,10,140,1,1,Domestic,Online agency,None,5680.0,1,0,0
+Kathmandu,5,58,3,5,Domestic,Trekking agency,Full,11040.0,0,0,0
+Pokhara,4,22,1,1,SAARC,Direct,None,9110.0,0,0,0
+Lumbini,10,19,4,2,SAARC,Trekking agency,None,1520.0,0,1,1
+Chitwan,12,56,3,1,International,Online agency,None,2830.0,0,0,0
+Chitwan,4,28,3,1,Domestic,Online agency,None,9000.0,0,0,1
+Kathmandu,4,230,4,2,Domestic,Trekking agency,None,3750.0,1,0,0
+Chitwan,11,40,2,1,SAARC,Direct,None,3610.0,1,0,0
+Chitwan,10,73,1,4,SAARC,Online agency,None,3490.0,0,0,1
+Kathmandu,10,108,3,1,Domestic,Direct,None,9170.0,0,0,1
+Kathmandu,9,0,4,5,Domestic,Walk-in,None,4680.0,0,1,0
+Pokhara,6,33,1,1,SAARC,Direct,Partial,6530.0,0,0,1
+Pokhara,6,0,3,2,International,Walk-in,Full,9290.0,0,0,0
+Pokhara,11,11,2,3,SAARC,Trekking agency,None,6240.0,0,0,0
+Kathmandu,11,25,1,1,Domestic,Trekking agency,None,1200.0,0,0,0
+Pokhara,12,25,1,2,SAARC,Online agency,None,2260.0,0,1,0
+Kathmandu,5,50,2,3,Domestic,Online agency,None,5240.0,0,0,0
+Pokhara,4,12,1,1,Domestic,Direct,Full,7970.0,0,0,0
+Namche,11,14,4,1,International,Online agency,None,1950.0,0,0,1
+Chitwan,5,5,4,1,International,Trekking agency,None,3960.0,0,0,0
+Kathmandu,8,13,2,3,Domestic,Online agency,Partial,3280.0,0,1,0
+Kathmandu,4,16,1,4,International,Online agency,None,3320.0,0,0,0
+Pokhara,6,28,3,3,Domestic,Direct,Partial,3630.0,1,1,0
+Kathmandu,3,58,1,1,SAARC,Online agency,None,3110.0,0,0,0
+Chitwan,10,82,5,1,SAARC,Direct,Partial,2070.0,0,0,1
+Kathmandu,10,0,3,2,SAARC,Walk-in,None,7670.0,0,0,0
+Chitwan,8,10,2,5,Domestic,Trekking agency,None,3040.0,0,0,1
+Chitwan,2,30,4,2,Domestic,Online agency,None,6320.0,0,1,0
+Pokhara,3,2,5,3,SAARC,Trekking agency,Full,2560.0,0,0,0
+Kathmandu,3,34,7,2,International,Trekking agency,Partial,5840.0,0,0,0
+Lumbini,1,53,2,1,Domestic,Trekking agency,None,13890.0,0,0,0
+Namche,6,24,2,1,International,Online agency,None,1200.0,0,0,1
+Lumbini,2,48,3,3,International,Online agency,Partial,3600.0,0,0,0
+Chitwan,12,17,1,1,SAARC,Online agency,Full,6110.0,0,0,0
+Chitwan,3,5,5,5,International,Online agency,Partial,5040.0,0,0,1
+Pokhara,5,8,2,1,International,Online agency,Partial,1560.0,0,0,0
+Kathmandu,8,60,2,1,International,Online agency,Partial,5190.0,0,0,0
+Namche,11,19,1,2,Domestic,Online agency,Partial,1250.0,0,0,1
+Kathmandu,10,37,3,3,Domestic,Trekking agency,None,8480.0,0,1,1
+Chitwan,9,27,5,1,International,Direct,None,7400.0,0,0,0
+Pokhara,1,51,3,2,International,Direct,Full,5930.0,1,0,0
+Pokhara,11,12,2,1,International,Online agency,Partial,4770.0,0,0,1
+Lumbini,6,16,1,1,International,Online agency,Full,2880.0,1,0,0
+Namche,12,6,1,2,SAARC,Direct,None,2810.0,0,0,0
+Kathmandu,2,95,1,1,Domestic,Online agency,Partial,7100.0,0,0,0
+Kathmandu,7,50,1,1,International,Online agency,Partial,4020.0,0,0,1
+Pokhara,11,39,3,1,International,Direct,None,3380.0,0,1,1
+Chitwan,4,8,3,1,International,Online agency,Partial,5430.0,0,0,0
+Chitwan,7,0,3,3,SAARC,Walk-in,Partial,3280.0,1,0,0
+Pokhara,10,43,3,4,International,Online agency,Full,4630.0,1,0,0
+Kathmandu,4,6,3,2,SAARC,Online agency,None,5580.0,0,0,1
+Pokhara,5,120,2,1,SAARC,Direct,None,2270.0,0,0,0
+Kathmandu,3,34,1,1,International,Online agency,None,4670.0,0,0,0
+Chitwan,4,8,2,3,International,Online agency,Partial,4540.0,0,1,0
+Chitwan,6,22,2,1,International,Trekking agency,None,3020.0,0,0,0
+Pokhara,4,157,3,2,Domestic,Online agency,None,5460.0,0,1,1
+Lumbini,1,64,2,1,Domestic,Direct,None,4140.0,0,0,1
+Kathmandu,6,9,3,1,Domestic,Online agency,Partial,6560.0,0,0,0
+Kathmandu,4,118,3,1,Domestic,Online agency,Partial,2660.0,0,0,1
+Lumbini,8,46,3,2,International,Trekking agency,Full,7140.0,0,0,0
+Kathmandu,3,13,1,5,Domestic,Online agency,None,10250.0,0,0,0
+Kathmandu,1,61,3,3,Domestic,Online agency,Partial,3670.0,0,0,0
+Kathmandu,1,42,1,2,Domestic,Online agency,Partial,8830.0,0,0,0
+Pokhara,2,0,1,1,SAARC,Walk-in,None,4070.0,0,0,0
+Kathmandu,7,49,1,3,Domestic,Online agency,Partial,7850.0,0,0,0
+Kathmandu,12,0,2,1,Domestic,Walk-in,None,5430.0,0,0,0
+Pokhara,12,55,1,2,International,Online agency,None,4590.0,0,0,1
+Namche,3,27,1,5,Domestic,Online agency,None,2060.0,1,0,0
+Chitwan,12,175,5,1,International,Online agency,None,2950.0,0,0,0
+Kathmandu,11,17,3,2,SAARC,Online agency,None,17660.0,0,1,0
+Kathmandu,5,3,1,2,Domestic,Direct,Full,3750.0,0,0,0
+Pokhara,3,33,4,2,SAARC,Online agency,None,1200.0,0,0,0
+Lumbini,5,119,2,2,International,Direct,None,4360.0,0,0,0
+Kathmandu,10,28,2,1,Domestic,Online agency,None,6020.0,0,0,0
+Kathmandu,12,199,1,1,International,Online agency,Full,2860.0,0,0,0
+Kathmandu,11,37,2,2,Domestic,Online agency,None,3740.0,0,0,0
+Chitwan,11,62,5,1,Domestic,Direct,Full,4170.0,1,0,0
+Pokhara,7,17,5,1,Domestic,Trekking agency,None,7610.0,0,0,1
+Chitwan,6,23,1,2,Domestic,Trekking agency,Partial,2500.0,0,0,0
+Namche,12,10,2,3,International,Trekking agency,Full,4050.0,0,0,0
+Namche,11,156,2,1,Domestic,Direct,Partial,4100.0,0,0,0
+Lumbini,8,117,4,2,SAARC,Direct,Partial,6900.0,0,0,0
+Pokhara,5,9,1,1,International,Online agency,Full,3860.0,0,0,0
+Kathmandu,5,39,5,3,SAARC,Online agency,None,6530.0,0,0,0
+Chitwan,8,28,4,3,International,Online agency,Partial,3780.0,0,0,0
+Chitwan,5,27,3,1,SAARC,Direct,None,5200.0,0,0,1
+Kathmandu,1,9,1,1,Domestic,Trekking agency,Partial,2970.0,0,0,0
+Pokhara,3,15,1,1,International,Online agency,None,14500.0,0,0,0
+Pokhara,10,17,1,3,SAARC,Trekking agency,None,2870.0,0,0,1
+Kathmandu,10,19,5,1,International,Direct,None,7090.0,0,1,0
+Lumbini,4,43,1,1,Domestic,Direct,Partial,4760.0,0,0,0
+Pokhara,10,64,1,3,Domestic,Online agency,Full,1690.0,0,0,0
+Pokhara,3,8,3,4,SAARC,Trekking agency,None,2850.0,0,0,1
+Pokhara,2,53,1,1,Domestic,Online agency,Partial,2360.0,0,0,1
+Kathmandu,12,62,2,3,International,Direct,None,9390.0,0,0,0
+Kathmandu,5,25,1,2,International,Online agency,None,7970.0,0,0,1
+Namche,7,150,4,2,International,Trekking agency,None,5220.0,0,1,0
+Kathmandu,10,15,4,2,SAARC,Online agency,None,6790.0,1,0,1
+Namche,10,22,5,2,SAARC,Online agency,Full,11130.0,0,0,0
+Chitwan,4,48,4,2,Domestic,Direct,Partial,4170.0,0,0,0
+Kathmandu,10,32,4,1,International,Online agency,None,6770.0,0,1,1
+Chitwan,1,14,2,1,Domestic,Trekking agency,Full,2580.0,0,0,0
+Pokhara,3,28,2,1,International,Online agency,None,8640.0,1,0,0
+Pokhara,3,21,1,1,Domestic,Online agency,Partial,3270.0,0,0,0
+Lumbini,3,5,2,7,SAARC,Trekking agency,Partial,5080.0,0,1,1
+Kathmandu,7,31,1,2,Domestic,Online agency,Full,4550.0,1,0,0
+Pokhara,2,6,1,1,Domestic,Direct,None,4490.0,1,1,0
+Kathmandu,1,6,2,2,International,Trekking agency,None,11160.0,0,0,1
+Pokhara,2,2,1,1,Domestic,Trekking agency,Full,6250.0,0,0,0
+Kathmandu,12,23,2,2,International,Trekking agency,None,5970.0,0,1,1
+Lumbini,7,27,2,3,International,Direct,Partial,4010.0,0,0,1
+Pokhara,4,61,3,2,SAARC,Trekking agency,None,3620.0,0,0,0
+Chitwan,9,17,1,1,Domestic,Trekking agency,None,2250.0,1,0,0
+Pokhara,3,20,2,1,Domestic,Online agency,Partial,3120.0,1,1,0
+Kathmandu,10,73,4,4,Domestic,Online agency,Partial,7700.0,0,0,0
+Pokhara,9,58,4,2,SAARC,Trekking agency,None,4290.0,0,0,0
+Chitwan,10,1,4,2,SAARC,Online agency,Partial,1610.0,0,0,0
+Chitwan,3,100,3,2,Domestic,Direct,None,8040.0,0,1,1
+Kathmandu,10,123,1,2,Domestic,Direct,Partial,1940.0,0,0,1
+Kathmandu,3,4,3,1,International,Online agency,Full,2660.0,0,0,0
+Kathmandu,11,20,3,2,Domestic,Trekking agency,None,2260.0,0,0,0
+Kathmandu,2,12,3,2,SAARC,Online agency,Full,7940.0,0,0,0
+Pokhara,6,183,1,3,Domestic,Online agency,None,4970.0,0,0,1
+Namche,6,0,1,2,Domestic,Walk-in,Partial,2450.0,0,0,0
+Pokhara,8,56,2,2,Domestic,Trekking agency,Partial,12880.0,0,0,0
+Pokhara,11,5,1,2,International,Direct,None,5820.0,0,0,1
+Chitwan,4,3,1,2,SAARC,Online agency,Partial,2800.0,0,1,0
+Kathmandu,12,92,1,1,Domestic,Online agency,None,5370.0,0,0,0
+Kathmandu,1,112,3,1,International,Online agency,None,4490.0,1,0,0
+Pokhara,1,31,3,1,Domestic,Direct,None,5570.0,0,2,0
+Kathmandu,11,20,2,3,Domestic,Trekking agency,None,5850.0,0,0,1
+Pokhara,8,146,3,1,Domestic,Direct,None,7410.0,0,0,1
+Kathmandu,9,24,1,1,International,Online agency,None,6550.0,1,0,0
+Chitwan,11,193,2,1,SAARC,Online agency,Partial,2370.0,0,0,1
+Kathmandu,11,7,2,1,Domestic,Online agency,None,6820.0,0,1,1
+Pokhara,5,71,5,3,Domestic,Trekking agency,Full,3140.0,0,0,0
+Kathmandu,5,28,3,2,International,Online agency,None,3290.0,0,0,0
+Pokhara,4,35,1,1,SAARC,Trekking agency,None,4040.0,0,0,0
+Pokhara,11,89,4,2,SAARC,Direct,None,6430.0,1,0,1
+Kathmandu,12,39,5,2,SAARC,Online agency,None,5590.0,1,0,0
+Kathmandu,10,158,3,3,Domestic,Online agency,None,2920.0,0,0,1
+Pokhara,6,21,1,1,SAARC,Trekking agency,Full,18640.0,0,0,0
+Pokhara,11,87,2,4,International,Trekking agency,None,5160.0,0,0,1
+Pokhara,1,90,3,3,Domestic,Online agency,None,4270.0,0,0,1
+Namche,12,33,1,1,International,Trekking agency,None,5130.0,0,1,1
+Pokhara,7,44,5,2,Domestic,Direct,None,3810.0,0,0,0
+Pokhara,3,45,1,4,Domestic,Trekking agency,Partial,10820.0,0,0,1
+Kathmandu,7,140,3,2,Domestic,Online agency,None,1880.0,0,0,1
+Lumbini,8,2,1,1,Domestic,Online agency,Partial,5350.0,0,0,1
+Kathmandu,10,14,1,4,SAARC,Trekking agency,Partial,3600.0,0,0,1
+Kathmandu,9,13,3,1,International,Direct,None,5210.0,0,0,1
+Pokhara,3,25,4,4,Domestic,Direct,None,3190.0,0,0,0
+Lumbini,5,10,1,3,SAARC,Trekking agency,None,5360.0,0,0,0
+Pokhara,11,22,5,1,Domestic,Direct,None,3130.0,0,0,1
+Chitwan,11,17,2,1,Domestic,Trekking agency,None,4660.0,0,0,0
+Namche,4,145,1,3,International,Online agency,Partial,3930.0,1,1,0
+Pokhara,12,82,1,1,SAARC,Online agency,Partial,3580.0,0,0,1
+Lumbini,10,56,1,2,Domestic,Online agency,None,4900.0,1,1,1
+Kathmandu,2,61,3,1,International,Trekking agency,None,7400.0,0,1,0
+Pokhara,11,41,4,1,SAARC,Online agency,None,2900.0,0,0,0
+Lumbini,10,122,1,2,Domestic,Trekking agency,Partial,3090.0,0,0,0
+Chitwan,8,42,3,2,International,Online agency,None,5610.0,0,0,1
+Chitwan,12,77,2,1,International,Direct,Full,7910.0,0,0,0
+Pokhara,5,91,3,2,SAARC,Direct,None,4860.0,0,0,1
+Namche,3,38,5,3,International,Direct,None,2190.0,0,0,0
+Pokhara,3,44,1,2,International,Online agency,None,3380.0,0,1,0
+Lumbini,4,48,4,2,International,Trekking agency,Partial,3810.0,0,0,1
+Pokhara,3,10,1,1,International,Online agency,None,6560.0,0,1,0
+Pokhara,2,11,1,2,SAARC,Online agency,Partial,3490.0,0,0,0
+Namche,11,161,1,2,Domestic,Trekking agency,None,3350.0,0,0,1
+Kathmandu,5,62,1,3,Domestic,Trekking agency,Full,2100.0,0,0,1
+Chitwan,7,6,7,2,Domestic,Direct,None,3490.0,1,0,1
+Pokhara,7,19,2,1,Domestic,Online agency,Partial,5030.0,0,0,0
+Namche,8,88,4,2,Domestic,Online agency,Partial,10830.0,1,0,0
+Pokhara,4,32,2,1,SAARC,Online agency,Partial,7190.0,0,0,0
+Namche,3,6,1,1,SAARC,Online agency,None,7070.0,1,0,1
+Chitwan,4,91,2,5,Domestic,Trekking agency,Full,2520.0,0,1,0
+Kathmandu,7,34,2,1,SAARC,Trekking agency,None,2980.0,0,0,0
+Kathmandu,3,10,4,3,SAARC,Online agency,None,3290.0,0,0,0
+Kathmandu,4,31,5,1,SAARC,Online agency,Partial,3950.0,0,0,0
+Pokhara,11,4,3,4,International,Online agency,Partial,5170.0,0,0,0
+Kathmandu,11,18,1,2,International,Direct,None,6040.0,0,0,1
+Kathmandu,6,22,1,4,Domestic,Trekking agency,None,9330.0,0,0,1
+Kathmandu,11,6,4,2,International,Online agency,Partial,4260.0,0,0,0
+Kathmandu,11,56,5,3,International,Trekking agency,Full,3220.0,0,0,0
+Pokhara,10,16,3,2,Domestic,Online agency,None,3740.0,0,0,0
+Chitwan,11,68,1,1,International,Direct,None,4020.0,0,1,0
+Pokhara,4,131,4,1,International,Online agency,None,3340.0,0,0,1
+Namche,10,4,4,2,Domestic,Direct,None,4030.0,0,0,0
+Lumbini,4,29,1,1,SAARC,Trekking agency,Full,6770.0,0,0,0
+Kathmandu,6,45,11,1,Domestic,Trekking agency,None,3240.0,0,0,1
+Pokhara,1,33,2,1,International,Online agency,Partial,4640.0,0,0,0
+Pokhara,10,73,3,3,Domestic,Online agency,Partial,5540.0,0,0,1
+Pokhara,6,100,1,2,SAARC,Online agency,None,2730.0,0,0,1
+Kathmandu,6,10,1,1,Domestic,Trekking agency,Full,3860.0,1,0,0
+Pokhara,3,0,4,4,International,Walk-in,None,3540.0,0,0,0
+Kathmandu,7,48,1,1,Domestic,Online agency,Full,5300.0,1,0,0
+Kathmandu,5,66,1,6,International,Online agency,None,10300.0,0,0,1
+Pokhara,5,1,3,1,Domestic,Online agency,None,2770.0,0,0,0
+Pokhara,4,77,1,1,Domestic,Online agency,None,3380.0,0,0,1
+Pokhara,12,13,3,1,SAARC,Online agency,Partial,4030.0,1,0,0
+Pokhara,11,1,4,2,Domestic,Online agency,Partial,1730.0,0,0,0
+Kathmandu,5,37,5,2,International,Trekking agency,Partial,5800.0,1,0,0
+Kathmandu,8,0,1,1,SAARC,Walk-in,None,2550.0,0,0,0
+Pokhara,11,63,1,1,International,Online agency,None,3280.0,0,0,0
+Chitwan,1,23,4,1,SAARC,Online agency,Full,6650.0,0,0,0
+Pokhara,11,18,4,2,SAARC,Trekking agency,None,5820.0,0,0,0
+Namche,3,68,3,2,SAARC,Online agency,None,2070.0,0,0,1
+Kathmandu,4,0,3,4,SAARC,Walk-in,None,1790.0,0,0,0
+Kathmandu,12,1,3,3,SAARC,Trekking agency,Partial,2300.0,0,0,0
+Lumbini,11,52,3,2,Domestic,Online agency,None,2080.0,0,2,1
+Kathmandu,2,7,2,1,SAARC,Online agency,None,5330.0,0,0,0
+Pokhara,10,41,1,2,Domestic,Direct,None,6160.0,0,0,0
+Chitwan,8,2,4,2,SAARC,Online agency,None,2240.0,0,0,1
+Kathmandu,10,2,1,4,International,Online agency,Full,4800.0,1,0,0
+Lumbini,11,125,2,3,Domestic,Direct,None,3600.0,0,0,1
+Chitwan,6,0,1,4,SAARC,Walk-in,Partial,3400.0,0,0,0
+Pokhara,3,117,1,2,International,Trekking agency,Partial,7050.0,0,0,1
+Lumbini,11,153,1,3,Domestic,Direct,Partial,5680.0,0,0,0
+Pokhara,4,65,4,2,SAARC,Online agency,Partial,6790.0,0,0,1
+Pokhara,8,2,1,1,SAARC,Direct,None,8190.0,0,0,0
+Kathmandu,11,31,3,4,SAARC,Trekking agency,Partial,8450.0,0,0,1
+Kathmandu,8,35,2,2,SAARC,Online agency,None,8160.0,0,0,1
+Kathmandu,9,1,1,2,SAARC,Direct,None,3720.0,0,0,1
+Chitwan,2,27,3,2,SAARC,Trekking agency,None,5190.0,0,0,0
+Kathmandu,11,26,2,1,Domestic,Trekking agency,None,7480.0,0,0,0
+Namche,2,6,1,1,SAARC,Online agency,None,3270.0,1,0,0
+Kathmandu,9,15,1,1,Domestic,Online agency,Full,2450.0,0,0,0
+Chitwan,4,38,3,1,Domestic,Online agency,Partial,1930.0,0,1,0
+Chitwan,11,104,3,3,International,Trekking agency,Partial,6570.0,0,0,1
+Kathmandu,10,183,5,1,SAARC,Trekking agency,None,2720.0,0,0,1
+Pokhara,10,3,1,1,International,Online agency,Partial,4580.0,0,0,0
+Pokhara,12,77,1,3,International,Direct,Partial,12730.0,1,0,0
+Kathmandu,12,9,2,4,International,Online agency,Full,5420.0,0,0,0
+Lumbini,11,0,5,2,SAARC,Walk-in,None,3020.0,0,0,0
+Kathmandu,12,10,2,1,International,Trekking agency,Full,5950.0,1,0,0
+Kathmandu,12,4,1,3,SAARC,Online agency,Partial,1460.0,0,0,0
+Namche,11,158,1,2,Domestic,Online agency,Full,2650.0,0,0,1
+Chitwan,6,15,2,3,International,Direct,None,4080.0,0,0,0
+Chitwan,10,67,1,2,Domestic,Direct,None,2720.0,1,0,1
+Pokhara,10,157,3,2,Domestic,Direct,None,4140.0,0,1,1
+Kathmandu,10,46,4,1,SAARC,Trekking agency,None,4650.0,0,0,0
+Pokhara,9,56,3,1,Domestic,Online agency,None,2310.0,0,0,1
+Kathmandu,7,1,5,2,International,Online agency,None,9020.0,0,1,1
+Lumbini,11,29,1,4,Domestic,Trekking agency,None,4350.0,0,0,0
+Kathmandu,8,0,1,3,Domestic,Walk-in,None,3630.0,0,0,0
+Kathmandu,2,158,1,1,International,Online agency,None,3060.0,0,1,1
+Pokhara,4,38,2,2,International,Trekking agency,None,4370.0,0,0,1
+Kathmandu,12,0,2,2,SAARC,Walk-in,None,5870.0,0,0,0
+Kathmandu,10,90,6,2,Domestic,Online agency,None,2560.0,0,0,1
+Pokhara,10,0,3,1,Domestic,Walk-in,None,6610.0,1,0,0
+Lumbini,5,18,3,3,SAARC,Direct,None,3130.0,0,0,1
+Chitwan,6,128,2,2,SAARC,Online agency,None,3510.0,0,0,1
+Kathmandu,4,13,3,2,SAARC,Online agency,Full,3300.0,0,0,0
+Kathmandu,11,44,2,2,Domestic,Direct,None,4350.0,0,1,1
+Kathmandu,8,38,2,1,International,Trekking agency,Partial,4410.0,0,0,0
+Kathmandu,10,10,3,1,Domestic,Online agency,Full,5020.0,0,0,0
+Kathmandu,2,47,7,4,Domestic,Online agency,Partial,4240.0,0,1,0
+Pokhara,11,33,1,1,Domestic,Online agency,None,8890.0,1,1,0
+Chitwan,10,40,4,1,International,Trekking agency,Full,3380.0,0,0,0
+Namche,8,3,1,1,SAARC,Trekking agency,None,4070.0,0,0,1
+Pokhara,2,0,3,2,SAARC,Walk-in,None,4240.0,0,0,0
+Pokhara,2,88,2,2,Domestic,Online agency,Full,2370.0,0,0,0
+Kathmandu,4,42,2,2,International,Online agency,None,4150.0,1,0,0
+Chitwan,11,31,1,1,International,Direct,None,2640.0,1,0,0
+Pokhara,4,92,4,2,Domestic,Trekking agency,None,5350.0,0,0,0
+Kathmandu,10,3,1,2,Domestic,Online agency,None,4830.0,0,2,1
+Chitwan,12,29,2,3,Domestic,Online agency,Partial,4010.0,1,0,0
+Pokhara,3,84,2,1,Domestic,Online agency,None,4610.0,0,0,0
+Kathmandu,7,0,2,2,International,Walk-in,None,4880.0,0,0,0
+Pokhara,3,2,4,4,International,Online agency,Partial,7720.0,0,0,0
+Lumbini,3,151,2,4,Domestic,Trekking agency,None,3910.0,0,0,0
+Kathmandu,11,16,3,2,SAARC,Online agency,Partial,5880.0,0,0,0
+Namche,4,0,1,4,SAARC,Walk-in,None,12320.0,0,1,0
+Pokhara,10,6,4,6,SAARC,Trekking agency,None,4130.0,0,0,0
+Pokhara,5,25,1,3,International,Direct,Partial,3820.0,0,0,0
+Namche,3,30,3,1,SAARC,Online agency,Partial,2610.0,1,0,0
+Pokhara,11,127,1,3,International,Trekking agency,Partial,2110.0,0,0,0
+Namche,4,160,2,3,SAARC,Online agency,None,6190.0,0,0,1
+Pokhara,9,35,1,1,Domestic,Online agency,Partial,5440.0,0,0,0
+Kathmandu,12,9,1,3,SAARC,Trekking agency,Full,6920.0,0,0,0
+Kathmandu,10,13,4,2,SAARC,Trekking agency,None,7710.0,1,0,0
+Kathmandu,12,20,6,3,Domestic,Online agency,None,4400.0,0,0,1
+Namche,11,15,1,1,Domestic,Online agency,None,5740.0,0,1,1
