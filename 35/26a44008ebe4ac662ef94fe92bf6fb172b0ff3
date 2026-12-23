@@ -1,0 +1,90 @@
+.gitignore
+  h_11cb51d0ef6e84 1-147
+README.md
+  h_11cb51d0ef6e84 3-14
+datasets/README.md
+  h_11cb51d0ef6e84 1-35
+datasets/sample/nepal_energy.csv
+  h_11cb51d0ef6e84 1-195
+datasets/synthetic/hotel_bookings.csv
+  h_11cb51d0ef6e84 1-3001
+datasets/synthetic/hydropower_sensors.csv
+  h_11cb51d0ef6e84 1-6001
+datasets/synthetic/kathmandu_property.csv
+  h_11cb51d0ef6e84 1-1501
+datasets/synthetic/maize_yield.csv
+  h_11cb51d0ef6e84 1-1001
+datasets/synthetic/nepal_baskets.csv
+  h_11cb51d0ef6e84 1-9612
+datasets/synthetic/nepal_loans.csv
+  h_11cb51d0ef6e84 1-4001
+datasets/synthetic/nepal_retail_customers.csv
+  h_11cb51d0ef6e84 1-901
+datasets/synthetic/nepal_students.csv
+  h_11cb51d0ef6e84 1-1201
+datasets/synthetic/product_ratings.csv
+  h_11cb51d0ef6e84 1-4350
+datasets/synthetic/wallet_transactions.csv
+  h_11cb51d0ef6e84 1-20001
+interactive-labs/README.md
+  h_11cb51d0ef6e84 1-61
+interactive-labs/app.py
+  h_11cb51d0ef6e84 1-43
+interactive-labs/association-rules/app.py
+  h_11cb51d0ef6e84 1-150
+interactive-labs/classification/app.py
+  h_11cb51d0ef6e84 1-151
+interactive-labs/clustering/app.py
+  h_11cb51d0ef6e84 1-214
+interactive-labs/dimensionality-reduction/app.py
+  h_11cb51d0ef6e84 1-174
+interactive-labs/labs_in_colab.ipynb
+  h_11cb51d0ef6e84 1-73
+interactive-labs/model-evaluation/app.py
+  h_11cb51d0ef6e84 1-197
+interactive-labs/neural-networks/app.py
+  h_11cb51d0ef6e84 1-177
+interactive-labs/regression/app.py
+  h_11cb51d0ef6e84 1-170
+interactive-labs/requirements.txt
+  h_11cb51d0ef6e84 1-9
+src/dmml/__init__.py
+  h_11cb51d0ef6e84 1-13
+src/dmml/datasets.py
+  h_11cb51d0ef6e84 1-238
+src/dmml/evaluate.py
+  h_11cb51d0ef6e84 1-89
+src/dmml/labs.py
+  h_11cb51d0ef6e84 1-179
+src/dmml/paths.py
+  h_11cb51d0ef6e84 1-14
+src/dmml/scratch/__init__.py
+  h_11cb51d0ef6e84 1-28
+src/dmml/scratch/association.py
+  h_11cb51d0ef6e84 1-105
+src/dmml/scratch/clustering.py
+  h_11cb51d0ef6e84 1-114
+src/dmml/scratch/linear.py
+  h_11cb51d0ef6e84 1-102
+src/dmml/scratch/neural.py
+  h_11cb51d0ef6e84 1-146
+src/dmml/scratch/pca.py
+  h_11cb51d0ef6e84 1-33
+src/dmml/scratch/trees.py
+  h_11cb51d0ef6e84 1-188
+src/dmml/synthetic.py
+  h_11cb51d0ef6e84 1-377
+src/dmml/viz.py
+  h_11cb51d0ef6e84 1-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3526a44008ebe4ac662ef94fe92bf6fb172b0ff3",
+  "prompts": {},
+  "humans": {
+    "h_11cb51d0ef6e84": {
+      "author": "Prabin Silwal <silwalprabin@Prabins-MacBook-Pro-6.local>"
+    }
+  }
+}
